@@ -223,5 +223,9 @@
       "error": "An error occurred while sending the message.",
       "recaptchaFailed": "reCAPTCHA verification failed. Please try again."
     }
+  },
+  "nuxtSiteConfig": {
+    "name": "Portfolio",
+    "description": "Full-Stack developer specializing in modern, scalable web and mobile applications"
   }
 }
