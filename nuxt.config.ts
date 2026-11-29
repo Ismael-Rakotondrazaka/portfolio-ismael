@@ -19,6 +19,16 @@ export default defineNuxtConfig({
     },
   },
 
+  aiReady: {
+    // also serve Markdown to AI bots whose Accept header prefers HTML
+    botNegotiation: true,
+    contentSignal: {
+      aiInput: true,
+      aiTrain: true,
+      search: true,
+    },
+  },
+
   compatibilityDate: '2025-07-15',
 
   components: {
@@ -237,6 +247,10 @@ export default defineNuxtConfig({
       ],
     },
     zeroRuntime: true,
+  },
+
+  skewProtection: {
+    enabled: true,
   },
 
   sourcemap: {

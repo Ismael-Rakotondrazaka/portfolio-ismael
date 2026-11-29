@@ -12,7 +12,4 @@ Sentry.init({
   debug: false,
 
   dsn: useRuntimeConfig().public.sentryDsn,
-
-  // Enable logs to be sent to Sentry
-  enableLogs: true,
 });
