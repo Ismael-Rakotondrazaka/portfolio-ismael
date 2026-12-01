@@ -23,7 +23,7 @@
           <span class="text-highlight block text-base font-bold">
             {{ post }}
           </span>
-          <span class="block text-base">
+          <span class="mt-2 block text-base">
             <Icon name="mdi:map-marker" size="1rem" />
             {{ location }}
           </span>
