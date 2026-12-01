@@ -120,7 +120,6 @@ export default defineNuxtConfig({
     public: {
       contactEmail: '',
       contactFullName: '',
-      contactPhoneNumber: '',
       sentryDsn: '',
     },
     recaptchaSecretKey: '',

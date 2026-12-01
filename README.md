@@ -53,14 +53,12 @@ Copy-Item .env.example .env
 Required variables (from `.env.example`):
 
 - `APP_VERSION`
-- `NUXT_PUBLIC_APP_VERSION`
 - `NUXT_PUBLIC_APP_URL`
 - `NUXT_SITE_URL`
 - `NUXT_PUBLIC_SITE_URL`
 - `NUXT_BREVO_SMTP_KEY`
 - `NUXT_PUBLIC_CONTACT_EMAIL`
 - `NUXT_PUBLIC_CONTACT_FULL_NAME`
-- `NUXT_PUBLIC_CONTACT_PHONE_NUMBER`
 
 ### 3) Start the app
 
