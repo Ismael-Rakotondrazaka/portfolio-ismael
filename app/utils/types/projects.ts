@@ -1,7 +1,7 @@
 export interface Project {
   bullets: string[];
   context: string;
-  demo?: ProjectDemo;
+  demo?: string;
   description: string;
   id: string;
   image?: ProjectImage;
@@ -15,11 +15,6 @@ export interface Project {
 export interface ProjectData extends Omit<Project, 'years'> {
   endYear: null | number;
   startYear: number;
-}
-
-export interface ProjectDemo {
-  isSlow?: boolean;
-  url: string;
 }
 
 export interface ProjectImage {

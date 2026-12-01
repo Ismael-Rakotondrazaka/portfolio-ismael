@@ -17,9 +17,7 @@
       "alt": "projects.openMind.imgAlt"
     },
     "source": "https://github.com/Ismael-Rakotondrazaka/openmind",
-    "demo": {
-      "url": "https://openmind.ismaelrakoto.com"
-    }
+    "demo": "https://openmind.ismaelrakoto.com"
   },
   {
     "id": "campus-flow",
@@ -39,9 +37,7 @@
       "alt": "projects.campusFlow.imgAlt"
     },
     "source": "https://github.com/Ismael-Rakotondrazaka/campus-flow",
-    "demo": {
-      "url": "https://campus-flow.ismaelrakoto.com"
-    }
+    "demo": "https://campus-flow.ismaelrakoto.com"
   },
   {
     "id": "small-offices",
@@ -98,10 +94,7 @@
       "alt": "projects.miChat.imgAlt"
     },
     "source": "https://github.com/Ismael-Rakotondrazaka/mi-chat",
-    "demo": {
-      "url": "https://mi-chat.onrender.com",
-      "isSlow": true
-    }
+    "demo": "https://mi-chat.onrender.com"
   },
   {
     "id": "agendapp",
@@ -120,9 +113,6 @@
       "alt": "projects.agendapp.imgAlt"
     },
     "source": "https://github.com/Ismael-Rakotondrazaka/agendapp",
-    "demo": {
-      "url": "https://agendapp.onrender.com",
-      "isSlow": true
-    }
+    "demo": "https://agendapp.onrender.com"
   }
 ]

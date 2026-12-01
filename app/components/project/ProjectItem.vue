@@ -50,7 +50,7 @@
               </Button>
               <Button v-if="demo" variant="default" class="flex-1" as-child>
                 <NuxtLink
-                  :href="demo.url"
+                  :href="demo"
                   target="_blank"
                   class="text-base"
                   data-track="project_link_clicked"
@@ -62,9 +62,6 @@
                 </NuxtLink>
               </Button>
             </ButtonGroup>
-            <p v-if="demo?.isSlow" class="text-muted-foreground mt-2 text-sm">
-              {{ $t('projects.slowDemo') }}
-            </p>
           </div>
         </div>
       </CardContent>

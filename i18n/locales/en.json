@@ -69,7 +69,6 @@
     "source": "Source",
     "demo": "Demo",
     "present": "present",
-    "slowDemo": "Free hosting: the demo may take up to a minute to load the first time.",
     "contexts": {
       "personal": "Personal project",
       "school": "School project",
