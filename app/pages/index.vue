@@ -2,13 +2,13 @@
   <main class="min-h-screen">
     <WelcomeSection />
 
-    <AboutSection />
-
-    <SkillsSection />
+    <ExperienceSection />
 
     <ProjectsSection />
 
-    <ExperienceSection />
+    <SkillsSection />
+
+    <AboutSection />
 
     <EducationSection />
   </main>

@@ -281,7 +281,6 @@ export default defineNuxtConfig({
         '@lucide/vue',
         'reka-ui',
         'tailwind-merge',
-        'typed.js',
         'vee-validate',
         'vue-sonner',
         'zod',

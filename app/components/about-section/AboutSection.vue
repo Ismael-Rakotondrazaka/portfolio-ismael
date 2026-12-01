@@ -1,69 +1,21 @@
 <template>
-  <div
-    id="about"
-    class="bg-primary flex min-h-screen flex-col items-center justify-center px-3 py-20"
-  >
-    <div class="mb-12 max-w-2xl">
+  <div id="about" class="bg-primary px-3 py-20">
+    <div class="mx-auto w-full max-w-5xl">
       <SectionTitle>
         {{ $t('about.title') }}
       </SectionTitle>
 
-      <p class="mb-3 text-base tracking-wide text-white">
-        {{ $t('about.p1') }}
-      </p>
-
-      <p class="mb-3 text-base tracking-wide text-white">
-        <i18n-t
-          keypath="about.p2"
-          tag="span"
-          class="mb-3 text-base tracking-wide whitespace-pre-wrap text-white"
-          scope="global"
+      <div class="mb-8 max-w-3xl space-y-3">
+        <p
+          v-for="paragraphKey in ['about.p1', 'about.p2', 'about.p3']"
+          :key="paragraphKey"
+          class="text-base tracking-wide text-white"
         >
-          <template #helloWorld>
-            <span class="text-white italic">{{
-              $t('about.p2Args.helloWorld')
-            }}</span>
-          </template>
+          {{ $t(paragraphKey) }}
+        </p>
+      </div>
 
-          <template #codingStart>
-            <span class="text-white italic">{{
-              $t('about.p2Args.codingStart')
-            }}</span>
-          </template>
-        </i18n-t>
-      </p>
-
-      <p class="mb-3 text-base tracking-wide text-white">
-        {{ $t('about.p3') }}
-      </p>
-
-      <h2 class="text-gold mb-3 text-xl font-bold">
-        {{ $t('about.storyBegunTitle') }}
-      </h2>
-
-      <p class="mb-10 text-base tracking-wide text-white">
-        <i18n-t keypath="about.p4" tag="span" class="" scope="global">
-          <template #competitiveProgramming>
-            <span class="text-highlight underline">{{
-              $t('about.p4Args.competitiveProgramming')
-            }}</span>
-          </template>
-
-          <template #artificialIntelligence>
-            <span class="text-highlight underline">{{
-              $t('about.p4Args.artificialIntelligence')
-            }}</span>
-          </template>
-
-          <template #promises>
-            <span class="text-highlight underline">{{
-              $t('about.p4Args.promises')
-            }}</span>
-          </template>
-        </i18n-t>
-      </p>
-
-      <Button as-child variant="outline" class="mb-3">
+      <Button as-child variant="outline">
         <NuxtLink
           target="_blank"
           to="/documents/cv-rakotondrazaka-fitia-ismael.pdf"
@@ -75,10 +27,6 @@
         </NuxtLink>
       </Button>
     </div>
-
-    <AboutSectionQuote
-      class="mt-10 w-full max-w-2xl md:mt-14 md:w-auto lg:mt-0 lg:mr-5"
-    />
   </div>
 </template>
 

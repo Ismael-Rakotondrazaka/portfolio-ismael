@@ -27,7 +27,7 @@
       id="home"
       class="mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl grid-cols-1 items-center justify-items-center xl:grid-cols-2 xl:justify-items-stretch"
     >
-      <div class="mb-10 w-full p-3 md:mb-0 lg:w-auto">
+      <div class="relative mb-10 w-full p-3 md:mb-0 lg:w-auto">
         <div class="mb-5">
           <p
             id="welcome.greeting"
@@ -72,7 +72,19 @@
           </h1>
         </div>
 
-        <WelcomeProfessionAutoTyped />
+        <div class="mb-8 max-w-2xl space-y-3">
+          <p class="text-primary text-xl font-bold md:text-3xl">
+            {{ $t('author.status') }}
+          </p>
+
+          <p class="text-primary text-base md:text-xl">
+            {{ $t('author.pitch') }}
+          </p>
+
+          <p class="text-muted-foreground text-sm md:text-base">
+            {{ $t('author.availability') }}
+          </p>
+        </div>
 
         <div class="flex flex-wrap items-center justify-start gap-5">
           <Button

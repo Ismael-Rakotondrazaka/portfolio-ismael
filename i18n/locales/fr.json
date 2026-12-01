@@ -1,7 +1,9 @@
 {
   "author": {
-    "fullName": "RAKOTONDRAZAKA Fitia Ismael",
-    "status": "Un développeur Full-Stack"
+    "fullName": "Ismael RAKOTONDRAZAKA",
+    "status": "Développeur Full-Stack",
+    "pitch": "Je conçois et mets en production des applications web avec TypeScript, Vue/Nuxt et React/Next.js.",
+    "availability": "Antananarivo, Madagascar (UTC+3) · Télétravail, ouvert à la mobilité internationale · Ouvert à de nouvelles opportunités et missions"
   },
   "welcome": {
     "greeting": "Bonjour, je suis",
@@ -10,19 +12,6 @@
     },
     "cv": {
       "text": "Télécharger mon CV"
-    },
-    "professions": {
-      "list": [
-        "Un Développeur Web",
-        "Un Ingénieur en Informatique",
-        "Un Développeur Full Stack",
-        "Un Expert Backend",
-        "Un Spécialiste Frontend",
-        "Un Innovateur Technologique",
-        "Un Architecte de Solutions",
-        "Un Apprenant Continu",
-        "Un Collaborateur d'Équipe"
-      ]
     }
   },
   "header": {
@@ -33,9 +22,6 @@
     "experience": "Expérience",
     "education": "Éducation",
     "contact": "Contact"
-  },
-  "quote": {
-    "content": "Puisque les codes sont des arts,\nje suis aussi un artiste...\nC'est comme la peinture et la littérature, on crée quelque chose de beau à partir de pas grand-chose, d'une toile vide, de pages blanches, de fichiers vides."
   },
   "skills": {
     "title": "Compétences",
@@ -171,20 +157,9 @@
   },
   "about": {
     "title": "À Propos de Moi",
-    "p1": "Je suis un jeune développeur de Madagascar avec de solides compétences en développement backend et frontend. Mon objectif est de créer des services web robustes.",
-    "p2": "J'ai commencé avec les bases de HTML et CSS à l'âge de 15 ans et j'ai écrit mon premier {helloWorld} {codingStart}. Maintenant, je peux créer n'importe quelle application web avec facilité, quelle que soit sa complexité.",
-    "p2Args": {
-      "helloWorld": "\"Hello world\"",
-      "codingStart": "à 17 ans"
-    },
-    "p3": "Je suis ouvert à toute opportunité où je peux contribuer et évoluer. Si vous avez un emploi ou un stage correspondant à mes compétences, n'hésitez pas à me contacter.",
-    "storyBegunTitle": "L'Histoire Ne Fait Que Commencer...",
-    "p4": "J'ai développé une passion pour le développement web. Actuellement, je suis également attiré par la {competitiveProgramming}, l'{artificialIntelligence}, et leurs {promises}. J'en suis encore en train d'apprendre et je trouve intéressant de les combiner avec le développement web.",
-    "p4Args": {
-      "competitiveProgramming": "Programmation Compétitive",
-      "artificialIntelligence": "Intelligence Artificielle",
-      "promises": "promesses"
-    }
+    "p1": "Je suis développeur full-stack, basé à Antananarivo, à Madagascar. Je travaille actuellement en freelance pour Gando Solutions, sur une plateforme de cautions et de paiements.",
+    "p2": "J'ai réalisé seul une plateforme de formation pour enseignants, de la conception au déploiement. J'ai aussi travaillé sur des produits web et mobiles pour des startups, dont une application disponible sur l'App Store et Google Play. J'utilise surtout TypeScript avec Vue/Nuxt et React/Next.js, et je prends aussi en charge les bases de données et le déploiement.",
+    "p3": "Je recherche un poste full-stack, en télétravail ou avec mobilité internationale, ainsi que des missions freelance. Si vous avez un projet ou un poste à proposer, écrivez-moi."
   },
   "errors": {
     "default": "Quelque chose ne fonctionne pas correctement. Veuillez réessayer.",

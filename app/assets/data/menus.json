@@ -9,22 +9,13 @@
     "icon": "mdi:home"
   },
   {
-    "id": "about",
+    "id": "experience",
     "to": {
       "name": "index",
-      "hash": "#about"
+      "hash": "#experience"
     },
-    "textKey": "header.about",
-    "icon": "mdi:information"
-  },
-  {
-    "id": "skills",
-    "to": {
-      "name": "index",
-      "hash": "#skills"
-    },
-    "textKey": "header.skills",
-    "icon": "mdi:star"
+    "textKey": "header.experience",
+    "icon": "mdi:briefcase"
   },
   {
     "id": "projects",
@@ -36,13 +27,22 @@
     "icon": "mdi:folder"
   },
   {
-    "id": "experience",
+    "id": "skills",
     "to": {
       "name": "index",
-      "hash": "#experience"
+      "hash": "#skills"
     },
-    "textKey": "header.experience",
-    "icon": "mdi:briefcase"
+    "textKey": "header.skills",
+    "icon": "mdi:star"
+  },
+  {
+    "id": "about",
+    "to": {
+      "name": "index",
+      "hash": "#about"
+    },
+    "textKey": "header.about",
+    "icon": "mdi:information"
   },
   {
     "id": "education",
