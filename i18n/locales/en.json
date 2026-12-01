@@ -66,53 +66,71 @@
   },
   "projects": {
     "title": "Projects",
-    "OpenMind": {
-      "description": "OpenMind is a dynamic web blog application that transforms the way you share and engage with content. Create captivating articles on a wide range of topics and connect with a vibrant community. Save articles to read later, leave thoughtful comments, follow inspiring authors, and express your feelings with a variety of reactions (like, love, and more). OpenMind makes every interaction meaningful and every voice heard."
+    "source": "Source",
+    "demo": "Demo",
+    "present": "present",
+    "slowDemo": "Free hosting: the demo may take up to a minute to load the first time.",
+    "contexts": {
+      "personal": "Personal project",
+      "school": "School project",
+      "assessment": "Technical assessment, solo"
     },
-    "EduPay": {
-      "description": "EduPay is a comprehensive web application designed to streamline the management of university student scholarships. From tracking payments to generating PDF bills, EduPay handles it all with ease. The application also sends email reminders to students who haven't collected their payments on time, ensuring everyone stays informed and up-to-date."
+    "openMind": {
+      "name": "OpenMind",
+      "description": "A blogging platform to write, save, comment on and react to articles.",
+      "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
+      "bullets": {
+        "notifications": "Notifications go through a database queue, processed every minute and sent over WebSocket.",
+        "uploads": "Images are uploaded straight to S3 with presigned URLs, after a permission check.",
+        "ci": "GitHub Actions runs typecheck and lint, then builds the Docker images."
+      }
     },
-    "CampusFlow": {
-      "description": "CampusFlow is a comprehensive web application designed to enhance campus life management. It efficiently handles various student requests, including those who want to join campus lodgings and those seeking to renew their contracts. The app also supports maintenance management, allowing residents to report issues and admins to assign maintainers. Additionally, admins can create announcements, keeping residents informed and up-to-date."
+    "campusFlow": {
+      "name": "CampusFlow",
+      "description": "A campus housing platform for applications, contract renewals and maintenance requests.",
+      "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
+      "bullets": {
+        "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
+        "audit": "Status changes on applications are recorded in an audit log.",
+        "roles": "Several admin roles and a resident role, each with its own access."
+      }
+    },
+    "smallOffices": {
+      "name": "Small Offices",
+      "description": "A platform to find and rent office space, with a search page, a map and an admin area.",
+      "bullets": {
+        "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
+        "geo": "Finds the Paris district of an office from its coordinates.",
+        "tests": "Vitest tests for pages, API routes and shared code."
+      }
+    },
+    "portfolio": {
+      "name": "This portfolio",
+      "description": "The site you are reading, built with Nuxt and prerendered in French and English.",
+      "bullets": {
+        "validation": "The contact form shares its Zod schemas between client and server.",
+        "operations": "Structured logging, Sentry error monitoring and a Content Security Policy.",
+        "deployment": "GitHub Actions builds a Docker image and deploys it to a VPS behind Traefik.",
+        "agents": "Pages are also served as Markdown for AI agents, with an llms.txt file."
+      }
     },
     "miChat": {
-      "description": "mi-chat is an instant messaging web application. It has advanced features like sending text messages, videos, and images. Messages can be deleted. Users can send and receive friend requests. Creating group chats is another interesting feature, allowing many users to discuss together. A search function is available in each feature of the app."
+      "name": "Mi-Chat",
+      "description": "An instant messaging app with text, images, videos, friend requests and group chats.",
+      "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
+      "bullets": {
+        "tokens": "Reusing a rotated refresh token revokes every session of that user.",
+        "presence": "Presence tracks several connections per user, so closing one tab does not show them offline."
+      }
     },
     "agendapp": {
-      "description": "Agendapp is a web application that manages schedules. Users can create, update, and delete many events. It provides an overview per month and per year, along with statistics."
-    },
-    "portfolio-ismael": {
-      "description": "My portfolio is a showcase of my skills, projects, and professional journey as a developer. It highlights my expertise in development through various interactive and visually appealing projects. The portfolio also includes detailed descriptions of each project, my technical stack, and the technologies I am proficient in. It's designed to provide a comprehensive view of my capabilities and achievements in the field of development."
-    },
-    "quizwiz": {
-      "description": "QuizWiz is an engaging and educational web application that combines learning and enjoyment through the world of Vue.js, a popular JavaScript framework. Designed for both beginners and seasoned developers, QuizWiz offers an interactive and entertaining way to deepen your understanding of Vue.js concepts while having fun."
-    },
-    "minili": {
-      "description": "minili is a web app that provides a short version of any link. The given links can be reversed if needed."
-    },
-    "hackerrankBadge": {
-      "description": "The Hackerrank Badge API is a tool that allows users to obtain their Hackerrank badge images through a specific URL. Users can request badge images by providing their Hackerrank username and specifying the desired image format."
-    },
-    "carSalesManagement": {
-      "description": "This user-friendly web application simplifies car sales for dealerships and sales professionals. It efficiently handles car inventory, client data, and purchase transactions. The platform offers stock tracking, a customer database, and downloadable bills for each transaction. With easy-to-understand data analytics and mobile compatibility, the web app streamlines car sales and boosts customer satisfaction."
-    },
-    "materialsCrud": {
-      "description": "An efficient and practical application tailored for seamless material management. This powerful tool empowers you to add, modify, and remove data entries effortlessly. Stay organized with a structured table display of all material records. The application also provides a clear summary of the total material quantity, categorized for your convenience."
-    },
-    "DHTML2022": {
-      "description": "DHTML-2022 was created to practice the basics of JavaScript for the web: functions, event handlers, DOM manipulation, etc. It is responsive and has a trendy glassmorphism look."
-    },
-    "coffeeAroma": {
-      "description": "Inspired by a captivating monochrome design I discovered online, I brought it to life using React and Tailwind CSS. The project showcases the elegance of brown tones throughout the interface."
-    },
-    "foodies": {
-      "description": "This is an integration of a template I found on Dribble. The purpose is to test out Tailwind CSS, and it is very easy to associate with Vue's syntax."
-    },
-    "naturePortfolio": {
-      "description": "This website is an integration of a template from W3Schools. I used Bootstrap and Vue to create it."
-    },
-    "fiber": {
-      "description": "I liked the design, so I decided to integrate it with Vue and Bootstrap."
+      "name": "Agendapp",
+      "description": "A calendar to plan events, with monthly and yearly statistics.",
+      "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
+      "bullets": {
+        "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
+        "tests": "Jest tests cover the authentication, token and event endpoints."
+      }
     }
   },
   "experiences": {
@@ -225,6 +243,9 @@
       "error": "An error occurred while sending the message.",
       "recaptchaFailed": "reCAPTCHA verification failed. Please try again."
     }
+  },
+  "common": {
+    "imagePlaceholder": "Image coming soon"
   },
   "nuxtSiteConfig": {
     "name": "Portfolio",
