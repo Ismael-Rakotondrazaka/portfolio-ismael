@@ -118,7 +118,6 @@ export default defineNuxtConfig({
   runtimeConfig: {
     brevoSmtpKey: '',
     public: {
-      appVersion: '1.0.0',
       contactEmail: '',
       contactFullName: '',
       contactPhoneNumber: '',

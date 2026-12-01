@@ -32,8 +32,6 @@ const menuOptions = computed(() =>
     label: t(menu.textKey),
   }))
 );
-
-const config = useRuntimeConfig();
 </script>
 
 <template>
@@ -48,8 +46,8 @@ const config = useRuntimeConfig();
               <Icon name="internal:logo-ismael" size="1.5rem" />
             </div>
             <div class="flex flex-col gap-0.5 leading-none">
-              <span class="font-semibold">Portfolio</span>
-              <span class="">v{{ config.public.appVersion }}</span>
+              <span class="font-semibold">{{ $t('author.fullName') }}</span>
+              <span>{{ $t('author.status') }}</span>
             </div>
           </SidebarMenuButton>
         </SidebarMenuItem>

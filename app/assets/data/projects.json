@@ -23,7 +23,7 @@
     "id": "campus-flow",
     "name": "projects.campusFlow.name",
     "description": "projects.campusFlow.description",
-    "context": "projects.contexts.school",
+    "context": "projects.contexts.academic",
     "startYear": 2024,
     "endYear": 2026,
     "bullets": [
@@ -43,7 +43,7 @@
     "id": "small-offices",
     "name": "projects.smallOffices.name",
     "description": "projects.smallOffices.description",
-    "context": "projects.contexts.assessment",
+    "context": "projects.contexts.solo",
     "startYear": 2025,
     "endYear": 2025,
     "bullets": [

@@ -65,8 +65,8 @@
     "present": "aujourd'hui",
     "contexts": {
       "personal": "Projet personnel",
-      "school": "Projet scolaire",
-      "assessment": "Test technique, en solo"
+      "academic": "Projet universitaire",
+      "solo": "Projet solo"
     },
     "openMind": {
       "name": "OpenMind",
@@ -138,7 +138,7 @@
       "bullets": {
         "features": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements.",
         "observability": "Mise en place de logs structurés et du traçage des requêtes.",
-        "api": "Amélioration de la fiabilité et de la supervision des webhooks partenaires, et contribution à l'API REST partenaires.",
+        "api": "Mise en place de la supervision des webhooks partenaires et contribution à l'API REST partenaires.",
         "tests": "Extension de la couverture de tests avec Vitest et Playwright."
       }
     },
@@ -146,10 +146,10 @@
       "post": "Développeur Full-Stack, Freelance",
       "period": "Septembre 2025 – Juin 2026",
       "bullets": {
-        "kyol": "Développement de la quasi-totalité du backend Supabase et des paiements Stripe d'une plateforme de commande de repas, ainsi que d'une grande partie de son frontend Next.js.",
+        "kyol": "Développement du backend Supabase et des paiements Stripe d'une plateforme de commande de repas, ainsi que d'une bonne partie de son frontend Next.js.",
         "proKid": "Responsable du backend d'une plateforme de mise en relation entre professionnels et structures de la petite enfance : disponibilités récurrentes, Stripe et suite de tests backend couvrant les règles d'accès, les triggers et les fonctions.",
         "helloParents": "Développeur principal d'une application React Native disponible sur l'App Store et Google Play. Développement de son tableau de bord de modération.",
-        "fyndr": "Seul développeur d'un MVP utilisant un scoring par LLM et des traitements en file d'attente."
+        "fyndr": "Seul développeur d'un SaaS qui trouve des publications pertinentes sur les réseaux sociaux et les évalue avec un LLM, avec des traitements en file d'attente."
       }
     },
     "mit": {
@@ -159,8 +159,7 @@
         "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL).",
         "learning": "Développement d'un parcours d'apprentissage à déblocage progressif et d'un système de correction à plusieurs correcteurs avec échéances.",
         "features": "Ajout de discussions en temps réel, de médias privés via URL signées, de rappels par email/SMS, d'attestations et de la connexion avec Facebook.",
-        "handover": "Rédaction de la documentation d'administration et formation des administrateurs.",
-        "size": "Taille : 45 modèles de données, environ 140 endpoints d'API et 150 pages."
+        "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
       }
     },
     "oceantrade": {
@@ -188,7 +187,7 @@
       },
       {
         "title": "Obtention du baccalauréat",
-        "description": "Série C, mention \"Assez Bien\"",
+        "description": "Série C",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
