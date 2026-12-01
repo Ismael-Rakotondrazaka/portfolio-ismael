@@ -150,16 +150,50 @@
         "proKid": "Responsable du backend d'une plateforme de mise en relation entre professionnels et structures de la petite enfance : disponibilités récurrentes, Stripe et suite de tests backend couvrant les règles d'accès, les triggers et les fonctions.",
         "helloParents": "Développeur principal d'une application React Native disponible sur l'App Store et Google Play. Développement de son tableau de bord de modération.",
         "fyndr": "Seul développeur d'un SaaS qui trouve des publications pertinentes sur les réseaux sociaux et les évalue avec un LLM, avec des traitements en file d'attente."
+      },
+      "highlights": {
+        "kyol": {
+          "name": "Kyol",
+          "context": "Les clients commandent leurs repas en ligne, paient par carte et les retirent dans un point de distribution avec un QR code.",
+          "role": "Backend, base de données et paiements, ainsi qu'une bonne partie du frontend.",
+          "bullets": {
+            "orders": "Les prix et les remises sont calculés côté serveur, et le stock est vérifié, à la création de la commande.",
+            "payments": "La signature des webhooks Stripe est vérifiée et la commande confirmée, puis des triggers en base attribuent les points et les récompenses.",
+            "stock": "Le stock passe par les états réservé, prêt et non retiré grâce à des triggers Postgres."
+          }
+        },
+        "proKid": {
+          "name": "ProKid",
+          "context": "Les professionnels de la petite enfance partagent leurs disponibilités et acceptent des missions proposées par des structures d'accueil.",
+          "role": "Responsable du backend.",
+          "bullets": {
+            "availability": "Les disponibilités récurrentes suivent des règles de calendrier (RRULE) et sont découpées automatiquement quand une mission est acceptée.",
+            "reminders": "Les rappels passent par une file d'attente et les abonnements restent synchronisés grâce aux webhooks Stripe.",
+            "tests": "Une suite de tests Deno vérifie des politiques de sécurité au niveau des lignes (RLS), des triggers et des edge functions."
+          }
+        }
       }
     },
     "mit": {
       "post": "Développeur Full-Stack, Freelance",
       "period": "Septembre 2024 – Mars 2025",
       "bullets": {
-        "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL).",
-        "learning": "Développement d'un parcours d'apprentissage à déblocage progressif et d'un système de correction à plusieurs correcteurs avec échéances.",
-        "features": "Ajout de discussions en temps réel, de médias privés via URL signées, de rappels par email/SMS, d'attestations et de la connexion avec Facebook.",
-        "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
+        "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL)."
+      },
+      "highlights": {
+        "trainingPlatform": {
+          "name": "Plateforme de formation en ligne",
+          "context": "Les enseignants suivent un cours étape par étape et rendent leurs travaux pour obtenir une attestation.",
+          "role": "Seul développeur : conception, architecture, développement, déploiement, documentation et formation.",
+          "bullets": {
+            "learning": "Chaque étape s'ouvre seulement quand la précédente est terminée : cours, quiz d'entraînement, production guidée, quiz d'évaluation, évaluation finale.",
+            "reviews": "Plusieurs correcteurs évaluent le même travail avant une échéance, puis une tâche planifiée combine leurs évaluations en un résultat.",
+            "media": "Les commentaires arrivent en direct par WebSocket. Les vidéos et documents privés nécessitent une vérification des droits avant l'émission d'une URL signée.",
+            "access": "Les apprenants, les organisations et les administrateurs ont leur propre espace, avec plusieurs rôles d'administration et une connexion par email ou Facebook.",
+            "reminders": "Des rappels planifiés par email et SMS suivent les dates de chaque groupe.",
+            "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
+          }
+        }
       }
     },
     "oceantrade": {
@@ -168,7 +202,8 @@
       "bullets": {
         "redesign": "Refonte et déploiement des sites web du groupe Viseo et d'Oceantrade au sein d'une équipe de deux développeurs."
       }
-    }
+    },
+    "highlightRole": "Rôle :"
   },
   "educations": {
     "title": "Éducation",

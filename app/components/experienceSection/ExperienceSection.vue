@@ -57,6 +57,13 @@ const experiences: ComputedRef<Experience[]> = computed(() => {
       text: t(bullet.text),
     })),
     company: experience.company,
+    highlights: experience.highlights?.map(highlight => ({
+      bullets: highlight.bullets.map(bullet => t(bullet)),
+      context: t(highlight.context),
+      name: t(highlight.name),
+      role: t(highlight.role),
+      technos: highlight.technos,
+    })),
     location: t(experience.location),
     period: t(experience.period),
     post: t(experience.post),

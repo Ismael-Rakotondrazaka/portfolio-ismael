@@ -75,6 +75,44 @@
       "TypeScript",
       "Supabase",
       "Stripe"
+    ],
+    "highlights": [
+      {
+        "name": "experiences.elano.highlights.kyol.name",
+        "context": "experiences.elano.highlights.kyol.context",
+        "role": "experiences.elano.highlights.kyol.role",
+        "bullets": [
+          "experiences.elano.highlights.kyol.bullets.orders",
+          "experiences.elano.highlights.kyol.bullets.payments",
+          "experiences.elano.highlights.kyol.bullets.stock"
+        ],
+        "technos": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "PostgreSQL",
+          "Deno",
+          "Stripe"
+        ]
+      },
+      {
+        "name": "experiences.elano.highlights.proKid.name",
+        "context": "experiences.elano.highlights.proKid.context",
+        "role": "experiences.elano.highlights.proKid.role",
+        "bullets": [
+          "experiences.elano.highlights.proKid.bullets.availability",
+          "experiences.elano.highlights.proKid.bullets.reminders",
+          "experiences.elano.highlights.proKid.bullets.tests"
+        ],
+        "technos": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "PostgreSQL",
+          "Deno",
+          "Stripe"
+        ]
+      }
     ]
   },
   {
@@ -87,15 +125,6 @@
     "bullets": [
       {
         "text": "experiences.mit.bullets.ownership"
-      },
-      {
-        "text": "experiences.mit.bullets.learning"
-      },
-      {
-        "text": "experiences.mit.bullets.features"
-      },
-      {
-        "text": "experiences.mit.bullets.handover"
       }
     ],
     "technos": [
@@ -105,6 +134,29 @@
       "Prisma",
       "PostgreSQL",
       "Google Cloud"
+    ],
+    "highlights": [
+      {
+        "name": "experiences.mit.highlights.trainingPlatform.name",
+        "context": "experiences.mit.highlights.trainingPlatform.context",
+        "role": "experiences.mit.highlights.trainingPlatform.role",
+        "bullets": [
+          "experiences.mit.highlights.trainingPlatform.bullets.learning",
+          "experiences.mit.highlights.trainingPlatform.bullets.reviews",
+          "experiences.mit.highlights.trainingPlatform.bullets.media",
+          "experiences.mit.highlights.trainingPlatform.bullets.access",
+          "experiences.mit.highlights.trainingPlatform.bullets.reminders",
+          "experiences.mit.highlights.trainingPlatform.bullets.handover"
+        ],
+        "technos": [
+          "Nuxt",
+          "TypeScript",
+          "Prisma",
+          "PostgreSQL",
+          "WebSocket",
+          "Google Cloud"
+        ]
+      }
     ]
   },
   {

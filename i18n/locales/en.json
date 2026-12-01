@@ -156,16 +156,50 @@
         "proKid": "Led the backend of a childcare staffing platform: recurring availability, Stripe, and a backend test suite covering access rules, triggers and functions.",
         "helloParents": "Main developer on a React Native app available on the App Store and Google Play. Built its moderation dashboard.",
         "fyndr": "Sole developer of a SaaS that finds relevant social posts and scores them with an LLM, using queued processing."
+      },
+      "highlights": {
+        "kyol": {
+          "name": "Kyol",
+          "context": "Customers order meals online, pay by card and pick them up at a distribution point with a QR code.",
+          "role": "Backend, database and payments, plus much of the frontend.",
+          "bullets": {
+            "orders": "Prices and discounts are calculated on the server, and stock is checked, when an order is created.",
+            "payments": "Stripe webhooks have their signature verified and confirm the order, then database triggers award points and rewards.",
+            "stock": "Stock moves through reserved, ready and not picked up states with Postgres triggers."
+          }
+        },
+        "proKid": {
+          "name": "ProKid",
+          "context": "Early-childhood professionals share their availability and accept missions from childcare facilities.",
+          "role": "Backend lead.",
+          "bullets": {
+            "availability": "Recurring availability follows calendar rules (RRULE) and is split automatically when a mission is accepted.",
+            "reminders": "Reminders go through a queue, and subscriptions are kept in sync through Stripe webhooks.",
+            "tests": "A Deno test suite exercises row-level security policies, triggers and edge functions."
+          }
+        }
       }
     },
     "mit": {
       "post": "Full-Stack Developer, Freelance",
       "period": "September 2024 – March 2025",
       "bullets": {
-        "ownership": "Sole developer of an online training platform for Malagasy teachers, from design to deployment on Google Cloud (App Engine, Cloud SQL).",
-        "learning": "Built a gated learning path and a correction workflow with several reviewers and deadlines.",
-        "features": "Added real-time discussion, private media through signed URLs, email/SMS reminders, certificates and Facebook login.",
-        "handover": "Wrote the admin documentation and trained the administrators."
+        "ownership": "Sole developer of an online training platform for Malagasy teachers, from design to deployment on Google Cloud (App Engine, Cloud SQL)."
+      },
+      "highlights": {
+        "trainingPlatform": {
+          "name": "Online training platform",
+          "context": "Teachers follow a course step by step and submit their work to earn a certificate.",
+          "role": "Sole developer: design, architecture, development, deployment, documentation and training.",
+          "bullets": {
+            "learning": "Each step opens only when the previous one is done: course, practice quiz, guided production, assessment quiz, final assessment.",
+            "reviews": "Several reviewers assess the same work before a deadline, and a scheduled job combines their reviews into a result.",
+            "media": "Comments arrive live over WebSocket. Private videos and documents need a permission check before a signed URL is issued.",
+            "access": "Learners, organizations and administrators have their own areas, with several admin roles and email or Facebook login.",
+            "reminders": "Scheduled email and SMS reminders follow the dates of each group.",
+            "handover": "Wrote the admin documentation and trained the administrators."
+          }
+        }
       }
     },
     "oceantrade": {
@@ -174,7 +208,8 @@
       "bullets": {
         "redesign": "Redesigned and deployed the Viseo Group and Oceantrade websites in a team of two developers."
       }
-    }
+    },
+    "highlightRole": "Role:"
   },
   "educations": {
     "title": "Education",

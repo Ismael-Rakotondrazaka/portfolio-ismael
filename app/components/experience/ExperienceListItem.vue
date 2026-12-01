@@ -57,6 +57,14 @@
             {{ bullet.text }}
           </li>
         </ul>
+
+        <ul v-if="highlights" class="mt-6 space-y-6">
+          <ExperienceHighlightItem
+            v-for="highlight in highlights"
+            :key="highlight.name"
+            v-bind="highlight"
+          />
+        </ul>
       </CardContent>
 
       <CardFooter>
