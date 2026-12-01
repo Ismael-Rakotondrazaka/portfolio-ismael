@@ -1,10 +1,18 @@
 export type Experience = {
-  company: {
-    name: string;
-    website?: string;
-  };
-  description: string;
+  bullets: ExperienceBullet[];
+  company: LinkedName;
+  location: string;
   period: string;
   post: string;
   technos: string[];
+};
+
+export type ExperienceBullet = {
+  project?: LinkedName;
+  text: string;
+};
+
+export type LinkedName = {
+  name: string;
+  website?: string;
 };

@@ -3,9 +3,9 @@
     <Card>
       <CardHeader>
         <CardTitle>
-          <h2 class="text-primary inline-block text-xl font-bold">
+          <span class="text-primary inline-block text-xl font-bold">
             {{ company.name }}
-          </h2>
+          </span>
           <template v-if="company.website">
             &nbsp;
             <NuxtLink
@@ -20,9 +20,13 @@
         </CardTitle>
 
         <CardDescription>
-          <p class="text-highlight text-base font-bold">
+          <span class="text-highlight block text-base font-bold">
             {{ post }}
-          </p>
+          </span>
+          <span class="block text-base">
+            <Icon name="mdi:map-marker" size="1rem" />
+            {{ location }}
+          </span>
         </CardDescription>
 
         <CardAction>
@@ -35,9 +39,24 @@
       </CardHeader>
 
       <CardContent>
-        <p class="text-primary text-base">
-          {{ description }}
-        </p>
+        <ul class="text-primary list-disc space-y-2 pl-5 text-base">
+          <li v-for="(bullet, i) in bullets" :key="i">
+            <template v-if="bullet.project">
+              <NuxtLink
+                v-if="bullet.project.website"
+                :to="bullet.project.website"
+                target="_blank"
+                :external="true"
+                class="font-bold underline"
+              >
+                {{ bullet.project.name }}
+              </NuxtLink>
+              <strong v-else>{{ bullet.project.name }}</strong>
+              –
+            </template>
+            {{ bullet.text }}
+          </li>
+        </ul>
       </CardContent>
 
       <CardFooter>

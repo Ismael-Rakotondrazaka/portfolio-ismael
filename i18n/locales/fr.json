@@ -111,25 +111,47 @@
   },
   "experiences": {
     "title": "Expériences",
+    "locations": {
+      "remote": "Télétravail",
+      "antananarivo": "Antananarivo, Madagascar"
+    },
     "gando": {
-      "description": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements. Mise en place de logs structurés et du traçage des requêtes, fiabilisation et supervision des webhooks partenaires, contribution à l'API REST partenaires et extension des tests Vitest et Playwright.",
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2026 – Présent"
+      "period": "Septembre 2026 – Présent",
+      "bullets": {
+        "features": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements.",
+        "observability": "Mise en place de logs structurés et du traçage des requêtes.",
+        "api": "Amélioration de la fiabilité et de la supervision des webhooks partenaires, et contribution à l'API REST partenaires.",
+        "tests": "Extension de la couverture de tests avec Vitest et Playwright."
+      }
     },
     "elano": {
-      "description": "En tant que développeur Full-Stack, j'ai aidé des startups et des scaleups à transformer leurs idées en solutions concrètes.",
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2025 – Juin 2026"
+      "period": "Septembre 2025 – Juin 2026",
+      "bullets": {
+        "kyol": "Développement de la quasi-totalité du backend Supabase et des paiements Stripe d'une plateforme de commande de repas, ainsi que d'une grande partie de son frontend Next.js.",
+        "proKid": "Responsable du backend d'une plateforme de mise en relation entre professionnels et structures de la petite enfance : disponibilités récurrentes, Stripe et suite de tests backend couvrant les règles d'accès, les triggers et les fonctions.",
+        "helloParents": "Développeur principal d'une application React Native disponible sur l'App Store et Google Play. Développement de son tableau de bord de modération.",
+        "fyndr": "Seul développeur d'un MVP utilisant un scoring par LLM et des traitements en file d'attente."
+      }
     },
     "mit": {
-      "description": "Projet réalisé en autonomie, de la conception à la mise en production. Plateforme complète de formation en ligne pour les enseignants malgaches avec gestion des modules, quiz, productions guidées, évaluations corrigées, attestations, discussions en temps réel et rappels par email/SMS.",
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2024 – Mars 2025"
+      "period": "Septembre 2024 – Mars 2025",
+      "bullets": {
+        "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL).",
+        "learning": "Développement d'un parcours d'apprentissage à déblocage progressif et d'un système de correction à plusieurs correcteurs avec échéances.",
+        "features": "Ajout de discussions en temps réel, de médias privés via URL signées, de rappels par email/SMS, d'attestations et de la connexion avec Facebook.",
+        "handover": "Rédaction de la documentation d'administration et formation des administrateurs.",
+        "size": "Taille : 45 modèles de données, environ 140 endpoints d'API et 150 pages."
+      }
     },
     "oceantrade": {
-      "description": "Refonte des sites web du groupe Viseo et d'Oceantrade, de la conception initiale au déploiement final.",
       "post": "Développeur web stagiaire",
-      "period": "Septembre 2023 – Décembre 2023"
+      "period": "Septembre 2023 – Décembre 2023",
+      "bullets": {
+        "redesign": "Refonte et déploiement des sites web du groupe Viseo et d'Oceantrade au sein d'une équipe de deux développeurs."
+      }
     }
   },
   "educations": {

@@ -48,10 +48,16 @@ const { t } = useI18n({
   useScope: 'global',
 });
 
+const experiencesData: Experience[] = experiencesRaw;
+
 const experiences: ComputedRef<Experience[]> = computed(() => {
-  return experiencesRaw.map(experience => ({
+  return experiencesData.map(experience => ({
+    bullets: experience.bullets.map(bullet => ({
+      project: bullet.project,
+      text: t(bullet.text),
+    })),
     company: experience.company,
-    description: t(experience.description),
+    location: t(experience.location),
     period: t(experience.period),
     post: t(experience.post),
     technos: experience.technos,

@@ -4,8 +4,23 @@
       "name": "Gando Solutions",
       "website": "https://gando.app"
     },
+    "post": "experiences.gando.post",
     "period": "experiences.gando.period",
-    "description": "experiences.gando.description",
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.gando.bullets.features"
+      },
+      {
+        "text": "experiences.gando.bullets.observability"
+      },
+      {
+        "text": "experiences.gando.bullets.api"
+      },
+      {
+        "text": "experiences.gando.bullets.tests"
+      }
+    ],
     "technos": [
       "Next.js",
       "TypeScript",
@@ -16,35 +31,98 @@
       "Sentry",
       "Vitest",
       "Playwright"
-    ],
-    "post": "experiences.gando.post"
+    ]
   },
   {
     "company": {
       "name": "Elano Tech"
     },
+    "post": "experiences.elano.post",
     "period": "experiences.elano.period",
-    "description": "experiences.elano.description",
-    "technos": ["Supabase", "Next.js", "React", "Stripe", "React Native"],
-    "post": "experiences.elano.post"
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.elano.bullets.kyol",
+        "project": {
+          "name": "Kyol",
+          "website": "https://kyol-group.com"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.proKid",
+        "project": {
+          "name": "ProKid"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.helloParents",
+        "project": {
+          "name": "HelloParents",
+          "website": "https://helloparents.fr"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.fyndr",
+        "project": {
+          "name": "Fyndr"
+        }
+      }
+    ],
+    "technos": [
+      "Next.js",
+      "React",
+      "React Native",
+      "TypeScript",
+      "Supabase",
+      "Stripe"
+    ]
   },
   {
     "company": {
       "name": "Malagasy Innovative Teachers"
     },
+    "post": "experiences.mit.post",
     "period": "experiences.mit.period",
-    "description": "experiences.mit.description",
-    "technos": ["Nuxt.js", "Vue.js", "PostgreSQL", "Google Cloud Platform"],
-    "post": "experiences.mit.post"
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.mit.bullets.ownership"
+      },
+      {
+        "text": "experiences.mit.bullets.learning"
+      },
+      {
+        "text": "experiences.mit.bullets.features"
+      },
+      {
+        "text": "experiences.mit.bullets.handover"
+      },
+      {
+        "text": "experiences.mit.bullets.size"
+      }
+    ],
+    "technos": [
+      "Nuxt",
+      "Vue",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Google Cloud"
+    ]
   },
   {
     "company": {
       "name": "Viseo, Oceantrade",
       "website": "https://oceantrade.mg"
     },
+    "post": "experiences.oceantrade.post",
     "period": "experiences.oceantrade.period",
-    "description": "experiences.oceantrade.description",
-    "technos": ["Nuxt.js", "Vue.js", "MySQL"],
-    "post": "experiences.oceantrade.post"
+    "location": "experiences.locations.antananarivo",
+    "bullets": [
+      {
+        "text": "experiences.oceantrade.bullets.redesign"
+      }
+    ],
+    "technos": ["Nuxt", "Vue", "MySQL"]
   }
 ]

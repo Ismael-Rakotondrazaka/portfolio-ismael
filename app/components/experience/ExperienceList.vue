@@ -3,11 +3,7 @@
     <ExperienceListItem
       v-for="(experience, i) in experiences"
       :key="i"
-      :period="experience.period"
-      :company="experience.company"
-      :description="experience.description"
-      :technos="experience.technos"
-      :post="experience.post"
+      v-bind="experience"
     />
   </ul>
 </template>
