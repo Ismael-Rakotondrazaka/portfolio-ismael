@@ -71,7 +71,7 @@
 
 <script lang="ts" setup>
 import { ButtonGroup } from '~/components/ui/button-group';
-import type { Project } from '~/utils';
+import type { Project } from '~/utils/types/projects';
 
 const props = defineProps<{ rank: number } & Project>();
 

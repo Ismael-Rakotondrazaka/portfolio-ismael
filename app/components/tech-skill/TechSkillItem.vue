@@ -37,7 +37,7 @@
 <script lang="ts" setup>
 import { useWindowSize } from '@vueuse/core';
 
-import type { TechSkill } from '~/utils';
+import type { TechSkill } from '~/utils/types/skills';
 
 const { width } = useWindowSize();
 const isMobileOrTablet = computed(() => width.value <= 1280);

@@ -34,7 +34,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Education } from '~/utils';
+import type { Education } from '~/utils/types/educations';
 
 withDefaults(defineProps<Education>(), {
   description: null,

@@ -27,7 +27,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { ExperienceHighlight } from '~/utils';
+import type { ExperienceHighlight } from '~/utils/types/experiences';
 
 defineProps<ExperienceHighlight>();
 </script>
