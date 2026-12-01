@@ -6,15 +6,17 @@
           <h2 class="text-primary inline-block text-xl font-bold">
             {{ company.name }}
           </h2>
-          &nbsp;
-          <NuxtLink
-            :to="company.website"
-            target="_blank"
-            :external="true"
-            class="text-primary font-light hover:underline"
-          >
-            {{ company.website }}
-          </NuxtLink>
+          <template v-if="company.website">
+            &nbsp;
+            <NuxtLink
+              :to="company.website"
+              target="_blank"
+              :external="true"
+              class="text-primary font-light hover:underline"
+            >
+              {{ company.website }}
+            </NuxtLink>
+          </template>
         </CardTitle>
 
         <CardDescription>
@@ -46,16 +48,9 @@
 </template>
 
 <script lang="ts" setup>
-defineProps<{
-  company: {
-    name: string;
-    website: string;
-  };
-  description: string;
-  period: string;
-  post: string;
-  technos: string[];
-}>();
+import type { Experience } from '~/utils';
+
+defineProps<Experience>();
 </script>
 
 <style scoped></style>

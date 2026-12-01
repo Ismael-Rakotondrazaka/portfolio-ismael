@@ -30,7 +30,7 @@
     "about": "À propos",
     "skills": "Compétences",
     "projects": "Projets",
-    "experience": "Éxperience",
+    "experience": "Expérience",
     "education": "Éducation",
     "contact": "Contact"
   },
@@ -124,21 +124,26 @@
     }
   },
   "experiences": {
-    "title": "Experiences",
-    "elano": {
-      "description": "En tant que développeur Full-Stack, je contribue à des projets à impact réel, aidant des startups et des scaleups à transformer leurs idées en solutions concrètes.",
+    "title": "Expériences",
+    "gando": {
+      "description": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements. Mise en place de logs structurés et du traçage des requêtes, fiabilisation et supervision des webhooks partenaires, contribution à l'API REST partenaires et extension des tests Vitest et Playwright.",
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2025 – Présent"
+      "period": "Septembre 2026 – Présent"
+    },
+    "elano": {
+      "description": "En tant que développeur Full-Stack, j'ai aidé des startups et des scaleups à transformer leurs idées en solutions concrètes.",
+      "post": "Développeur Full-Stack, Freelance",
+      "period": "Septembre 2025 – Juin 2026"
     },
     "mit": {
-      "description": "Projet réalisé en autonomie, de la conception à la mise en production. Plateforme complète de formation en ligne pour les enseignants malgaches avec gestion des modules, quizz, productions guidées, évaluations corrigées, attestations automatiques, forum instantané et rappels par email/SMS.",
+      "description": "Projet réalisé en autonomie, de la conception à la mise en production. Plateforme complète de formation en ligne pour les enseignants malgaches avec gestion des modules, quiz, productions guidées, évaluations corrigées, attestations, discussions en temps réel et rappels par email/SMS.",
       "post": "Développeur Full-Stack, Freelance",
       "period": "Septembre 2024 – Mars 2025"
     },
     "oceantrade": {
       "description": "Refonte des sites web du groupe Viseo et d'Oceantrade, de la conception initiale au déploiement final.",
-      "post": "Développeur stagiaire",
-      "period": "Septembre 2023 - Décembre 2023"
+      "post": "Développeur web stagiaire",
+      "period": "Septembre 2023 – Décembre 2023"
     }
   },
   "educations": {
@@ -146,19 +151,19 @@
     "list": [
       {
         "title": "Master professionnel",
-        "description": "\"Software Engineering and Database\" course",
-        "location": "École Nationale d'Informatique - University of Fianarantsoa",
-        "period": "2024 - Present"
+        "description": "Parcours Génie Logiciel et Base de Données",
+        "location": "École Nationale d'Informatique - Université de Fianarantsoa",
+        "period": "2024 – 2026"
       },
       {
         "title": "Licence professionnelle",
-        "description": "Génie Logicielle et Base de Données",
+        "description": "Parcours Génie Logiciel et Base de Données, mention \"Très Bien\"",
         "location": "École Nationale d'Informatique - Université de Fianarantsoa",
-        "period": "2022 - 2024"
+        "period": "2021 – 2024"
       },
       {
         "title": "Obtention du baccalauréat",
-        "description": "Série C avec mention \"Assez-Bien\"",
+        "description": "Série C, mention \"Assez Bien\"",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }

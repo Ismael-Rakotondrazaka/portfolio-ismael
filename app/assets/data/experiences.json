@@ -1,8 +1,27 @@
 [
   {
     "company": {
-      "name": "Elano Tech",
-      "website": "https://elano.io"
+      "name": "Gando Solutions",
+      "website": "https://gando.app"
+    },
+    "period": "experiences.gando.period",
+    "description": "experiences.gando.description",
+    "technos": [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "Supabase",
+      "Stripe",
+      "Pino",
+      "Sentry",
+      "Vitest",
+      "Playwright"
+    ],
+    "post": "experiences.gando.post"
+  },
+  {
+    "company": {
+      "name": "Elano Tech"
     },
     "period": "experiences.elano.period",
     "description": "experiences.elano.description",
@@ -11,12 +30,11 @@
   },
   {
     "company": {
-      "name": "MALAGASY INNOVATIVE TEACHERS",
-      "website": "https://www.innovativeteachers.net"
+      "name": "Malagasy Innovative Teachers"
     },
     "period": "experiences.mit.period",
     "description": "experiences.mit.description",
-    "technos": ["Nuxt.js", "Vue.js", "PostgreSQL", "Google Cloud Platforme"],
+    "technos": ["Nuxt.js", "Vue.js", "PostgreSQL", "Google Cloud Platform"],
     "post": "experiences.mit.post"
   },
   {

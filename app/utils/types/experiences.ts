@@ -1,7 +1,7 @@
 export type Experience = {
   company: {
     name: string;
-    website: string;
+    website?: string;
   };
   description: string;
   period: string;

@@ -141,41 +141,46 @@
     }
   },
   "experiences": {
-    "title": "Experiences",
-    "elano": {
-      "description": "As a Full-Stack Developer, I contribute to impactful projects, helping startups and scaleups transform their ideas into concrete solutions.",
+    "title": "Experience",
+    "gando": {
+      "description": "Full-stack feature development for a deposit and payment platform. Built structured logging and request tracing, improved the reliability and monitoring of partner webhooks, contributed to the REST Partner API, and extended Vitest and Playwright coverage.",
       "post": "Full-Stack Developer, Freelance",
-      "period": "September 2025 – Present"
+      "period": "September 2026 – Present"
+    },
+    "elano": {
+      "description": "As a Full-Stack Developer, I helped startups and scaleups turn their ideas into concrete solutions.",
+      "post": "Full-Stack Developer, Freelance",
+      "period": "September 2025 – June 2026"
     },
     "mit": {
-      "description": "Project carried out independently, from design to production. Complete online training platform for Malagasy teachers with module management, quizzes, guided productions, corrected assessments, automatic attestations, instant forum and email/SMS reminders.",
-      "post": "Web Developer, Freelance",
+      "description": "Project carried out independently, from design to production. Complete online training platform for Malagasy teachers with module management, quizzes, guided productions, corrected assessments, certificates, real-time discussions and email/SMS reminders.",
+      "post": "Full-Stack Developer, Freelance",
       "period": "September 2024 – March 2025"
     },
     "oceantrade": {
       "description": "Redesign of the websites for the Viseo Group and Oceantrade, from initial conception to final deployment.",
-      "post": "Intern Developer",
-      "period": "September 2023 - December 2023"
+      "post": "Web Developer Intern",
+      "period": "September 2023 – December 2023"
     }
   },
   "educations": {
     "title": "Education",
     "list": [
       {
-        "title": "Master professionnel",
-        "description": "\"Software Engineering and Database\" course",
+        "title": "Professional Master's degree",
+        "description": "Software Engineering and Databases",
         "location": "École Nationale d'Informatique - University of Fianarantsoa",
-        "period": "2024 - Present"
+        "period": "2024 – 2026"
       },
       {
-        "title": "Professional license",
-        "description": "\"Software Engineering and Database\" course",
+        "title": "Professional Bachelor's degree (Licence)",
+        "description": "Software Engineering and Databases, mention \"Très Bien\"",
         "location": "École Nationale d'Informatique - University of Fianarantsoa",
-        "period": "2020 - 2024"
+        "period": "2021 – 2024"
       },
       {
-        "title": "Graduate from high school",
-        "description": "Serie C with honors",
+        "title": "Baccalauréat (high school diploma)",
+        "description": "Series C, mention \"Assez Bien\"",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
