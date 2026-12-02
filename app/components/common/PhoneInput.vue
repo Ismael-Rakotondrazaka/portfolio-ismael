@@ -10,8 +10,9 @@
     >
       <template #selector="{ inputValue, updateInputValue, countries }">
         <Popover v-model:open="open">
-          <PopoverTrigger>
+          <PopoverTrigger as-child>
             <Button
+              type="button"
               variant="outline"
               class="flex gap-1 rounded-s-lg rounded-e-none px-3"
             >
