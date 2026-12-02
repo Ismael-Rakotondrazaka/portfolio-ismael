@@ -1,5 +1,5 @@
 <template>
-  <ul class="space-y-5">
+  <ul class="space-y-4">
     <EducationItem
       v-for="(education, i) in educations"
       :key="i"

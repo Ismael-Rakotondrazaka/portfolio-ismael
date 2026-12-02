@@ -1,41 +1,9 @@
 <template>
-  <div
-    id="education"
-    class="relative flex min-h-screen flex-row items-center justify-center py-20"
-  >
-    <div
-      class="absolute top-[5%] left-[20%] w-7 md:w-12 lg:right-[20%] lg:left-auto lg:w-20"
-    >
-      <Icon
-        name="mdi:school"
-        class="text-highlight text-3xl hover:animate-spin md:text-5xl"
-      />
-    </div>
+  <PageSection id="education">
+    <SectionHeading>{{ $t('educations.title') }}</SectionHeading>
 
-    <div class="absolute right-[30%] bottom-[10%] w-7 md:w-12 lg:w-20">
-      <Icon
-        name="mdi-teach"
-        class="text-highlight text-3xl hover:animate-bounce md:text-5xl"
-      />
-    </div>
-
-    <div
-      class="absolute top-[40%] right-[3%] w-7 md:w-12 lg:right-auto lg:left-[3%] lg:w-20"
-    >
-      <Icon
-        name="mdi:office-building"
-        class="text-highlight text-3xl hover:animate-ping md:text-5xl"
-      />
-    </div>
-
-    <div class="w-full max-w-5xl">
-      <SectionTitle>
-        {{ $t('educations.title') }}
-      </SectionTitle>
-
-      <EducationList :educations="educations" />
-    </div>
-  </div>
+    <EducationList :educations="educations" />
+  </PageSection>
 </template>
 
 <script lang="ts" setup>

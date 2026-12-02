@@ -1,62 +1,38 @@
 <template>
-  <div id="skills" class="relative min-h-screen py-20">
-    <div class="absolute top-[1%] left-[10%] w-7 md:w-12 lg:w-20">
-      <Icon
-        name="mdi:star"
-        class="text-highlight text-3xl hover:animate-spin md:text-5xl"
-      />
-    </div>
+  <PageSection id="skills">
+    <SectionHeading>{{ $t('skills.title') }}</SectionHeading>
 
-    <div class="absolute top-[40%] right-[10%] w-7 md:w-12 lg:w-20">
-      <Icon
-        name="mdi:code-tags"
-        class="text-highlight text-3xl hover:animate-spin md:text-5xl"
-      />
-    </div>
-
-    <div class="absolute bottom-0 left-[3%] w-7 md:w-12 lg:w-20">
-      <Icon
-        name="mdi:card-account-details"
-        class="text-highlight text-3xl hover:animate-ping md:text-5xl"
-      />
-    </div>
-
-    <div class="mx-auto w-full max-w-5xl">
-      <SectionTitle>
-        {{ $t('skills.title') }}
-      </SectionTitle>
-    </div>
-
-    <div class="mx-auto w-full max-w-5xl space-y-5">
-      <Card v-for="group in skillGroups" :key="group.title">
+    <div class="grid gap-4 md:grid-cols-2">
+      <Card v-for="group in skillGroups" :key="group.title" class="gap-4">
         <CardHeader>
-          <h2 class="text-primary text-xl font-bold">
+          <h3 class="text-foreground text-lg font-bold">
             {{ group.title }}
-          </h2>
+          </h3>
         </CardHeader>
 
         <CardContent>
-          <TechSkillList :skills="group.skills" />
+          <TechnoList :technos="group.skills" />
         </CardContent>
       </Card>
 
-      <Card>
+      <Card class="gap-4">
         <CardHeader>
-          <h2 class="text-primary text-xl font-bold">
+          <h3 class="text-foreground text-lg font-bold">
             {{ $t('skills.languages.title') }}
-          </h2>
+          </h3>
         </CardHeader>
 
         <CardContent>
-          <ul class="text-primary space-y-2 text-base">
+          <ul class="space-y-1.5 text-base">
             <li v-for="language in languages" :key="language.name">
-              <strong>{{ language.name }}</strong> – {{ language.level }}
+              <span class="font-semibold">{{ language.name }}</span>
+              <span class="text-muted-foreground"> – {{ language.level }}</span>
             </li>
           </ul>
         </CardContent>
       </Card>
     </div>
-  </div>
+  </PageSection>
 </template>
 
 <script lang="ts" setup>

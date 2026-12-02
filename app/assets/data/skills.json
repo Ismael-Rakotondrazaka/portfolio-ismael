@@ -2,242 +2,57 @@
   {
     "title": "skills.groups.frontend",
     "skills": [
-      {
-        "title": "TypeScript",
-        "iconName": "simple-icons:typescript",
-        "bgColor": "#007acc",
-        "color": "#fff"
-      },
-      {
-        "title": "JavaScript",
-        "iconName": "simple-icons:javascript",
-        "bgColor": "#F0DB4F",
-        "color": "#000"
-      },
-      {
-        "title": "Vue",
-        "iconName": "simple-icons:vuedotjs",
-        "bgColor": "#41b883",
-        "color": "#000"
-      },
-      {
-        "title": "Nuxt",
-        "iconName": "simple-icons:nuxt",
-        "bgColor": "#00c58e",
-        "color": "#000"
-      },
-      {
-        "title": "React",
-        "iconName": "simple-icons:react",
-        "bgColor": "#61DAFB",
-        "color": "#000"
-      },
-      {
-        "title": "Next.js",
-        "iconName": "simple-icons:nextdotjs",
-        "bgColor": "#000",
-        "color": "#fff"
-      },
-      {
-        "title": "React Native",
-        "iconName": "simple-icons:react",
-        "bgColor": "#61dafb",
-        "color": "#000"
-      },
-      {
-        "title": "Tailwind CSS",
-        "iconName": "simple-icons:tailwindcss",
-        "bgColor": "#0ea5e9",
-        "color": "#000"
-      }
+      "TypeScript",
+      "JavaScript",
+      "Vue",
+      "Nuxt",
+      "React",
+      "Next.js",
+      "React Native",
+      "Tailwind CSS"
     ]
   },
   {
     "title": "skills.groups.backend",
     "skills": [
-      {
-        "title": "Node.js",
-        "iconName": "simple-icons:nodedotjs",
-        "bgColor": "#83CD29",
-        "color": "#000"
-      },
-      {
-        "title": "Express",
-        "iconName": "simple-icons:express",
-        "bgColor": "#000",
-        "color": "#fff"
-      },
-      {
-        "title": "Supabase",
-        "iconName": "simple-icons:supabase",
-        "bgColor": "#3ecf8e",
-        "color": "#000"
-      },
-      {
-        "title": "Deno",
-        "iconName": "simple-icons:deno",
-        "bgColor": "#000",
-        "color": "#fff"
-      },
-      {
-        "title": "Prisma",
-        "iconName": "simple-icons:prisma",
-        "bgColor": "#2d3748",
-        "color": "#fff"
-      },
-      {
-        "title": "Socket.IO",
-        "iconName": "simple-icons:socketdotio",
-        "bgColor": "#000",
-        "color": "#fff"
-      },
-      {
-        "title": "Zod",
-        "iconName": "simple-icons:zod",
-        "bgColor": "#274d82",
-        "color": "#fff"
-      },
-      {
-        "title": "Stripe",
-        "iconName": "simple-icons:stripe",
-        "bgColor": "#533afd",
-        "color": "#fff"
-      },
-      {
-        "title": "PHP",
-        "iconName": "simple-icons:php",
-        "bgColor": "#6181B6",
-        "color": "#000"
-      },
-      {
-        "title": "Laravel",
-        "iconName": "simple-icons:laravel",
-        "bgColor": "#FD4F31",
-        "color": "#000"
-      }
+      "Node.js",
+      "Express",
+      "Supabase",
+      "Deno",
+      "Prisma",
+      "Socket.IO",
+      "Zod",
+      "Stripe",
+      "PHP",
+      "Laravel"
     ]
   },
   {
     "title": "skills.groups.data",
-    "skills": [
-      {
-        "title": "PostgreSQL",
-        "iconName": "simple-icons:postgresql",
-        "bgColor": "#336791",
-        "color": "#fff"
-      },
-      {
-        "title": "MySQL",
-        "iconName": "simple-icons:mysql",
-        "bgColor": "#00618A",
-        "color": "#fff"
-      },
-      {
-        "title": "MongoDB",
-        "iconName": "simple-icons:mongodb",
-        "bgColor": "#4FAA41",
-        "color": "#000"
-      },
-      {
-        "title": "SQLite",
-        "iconName": "simple-icons:sqlite",
-        "bgColor": "#95d7f4",
-        "color": "#000"
-      }
-    ]
+    "skills": ["PostgreSQL", "MySQL", "MongoDB", "SQLite"]
   },
   {
     "title": "skills.groups.devops",
     "skills": [
-      {
-        "title": "Docker",
-        "iconName": "simple-icons:docker",
-        "bgColor": "#019BC6",
-        "color": "#000"
-      },
-      {
-        "title": "GitHub Actions",
-        "iconName": "simple-icons:githubactions",
-        "bgColor": "#2088ff",
-        "color": "#000"
-      },
-      {
-        "title": "Traefik",
-        "iconName": "simple-icons:traefikproxy",
-        "bgColor": "#24a1c1",
-        "color": "#000"
-      },
-      {
-        "title": "Linux",
-        "iconName": "simple-icons:linux",
-        "bgColor": "#FFCE14",
-        "color": "#000"
-      },
-      {
-        "title": "Google Cloud",
-        "iconName": "simple-icons:googlecloud",
-        "bgColor": "#8ab4f8",
-        "color": "#000"
-      },
-      {
-        "title": "Sentry",
-        "iconName": "simple-icons:sentry",
-        "bgColor": "#362d59",
-        "color": "#fff"
-      }
+      "Docker",
+      "GitHub Actions",
+      "Traefik",
+      "Linux",
+      "Google Cloud",
+      "Sentry"
     ]
   },
   {
     "title": "skills.groups.tools",
     "skills": [
-      {
-        "title": "Git",
-        "iconName": "simple-icons:git",
-        "bgColor": "#F34F29",
-        "color": "#000"
-      },
-      {
-        "title": "GitHub",
-        "iconName": "simple-icons:github",
-        "bgColor": "#000",
-        "color": "#fff"
-      },
-      {
-        "title": "Vitest",
-        "iconName": "simple-icons:vitest",
-        "bgColor": "#FCC72B",
-        "color": "#000"
-      },
-      {
-        "title": "Playwright",
-        "iconName": "simple-icons:playwright",
-        "bgColor": "#2ead33",
-        "color": "#000"
-      },
-      {
-        "title": "Postman",
-        "iconName": "simple-icons:postman",
-        "bgColor": "#ff6c37",
-        "color": "#000"
-      },
-      {
-        "title": "Jira",
-        "iconName": "simple-icons:jira",
-        "bgColor": "#0052cc",
-        "color": "#fff"
-      },
-      {
-        "title": "UML",
-        "iconName": "simple-icons:uml",
-        "bgColor": "#334155",
-        "color": "#fff"
-      },
-      {
-        "title": "Merise",
-        "iconName": "mdi:sitemap",
-        "bgColor": "#334155",
-        "color": "#fff"
-      }
+      "Git",
+      "GitHub",
+      "Vitest",
+      "Playwright",
+      "Postman",
+      "Jira",
+      "UML",
+      "Merise"
     ]
   }
 ]

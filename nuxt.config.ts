@@ -45,8 +45,19 @@ export default defineNuxtConfig({
     ],
   },
 
-  css: ['~/assets/css/tailwind.css', '~/assets/css/main.css'],
+  css: ['~/assets/css/tailwind.css'],
   devtools: { enabled: true },
+
+  fonts: {
+    families: [
+      {
+        global: true,
+        name: 'Manrope',
+        provider: 'google',
+        weights: [400, 500, 600, 700, 800],
+      },
+    ],
+  },
 
   i18n: {
     defaultLocale: 'fr',

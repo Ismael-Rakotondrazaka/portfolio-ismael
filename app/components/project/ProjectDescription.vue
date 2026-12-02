@@ -1,7 +1,5 @@
 <template>
-  <p
-    class="border-highlight bg-highlight/30 text-primary mb-3 border-l-4 p-2 text-base"
-  >
+  <p class="text-foreground/90 mb-4 text-lg leading-relaxed">
     {{ description }}
   </p>
 </template>

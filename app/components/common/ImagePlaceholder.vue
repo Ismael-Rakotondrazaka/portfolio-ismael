@@ -1,8 +1,8 @@
 <template>
   <div
-    class="text-primary bg-muted flex aspect-video w-full flex-col items-center justify-center gap-2 rounded-lg"
+    class="bg-muted flex aspect-video w-full items-center justify-center"
+    aria-hidden="true"
   >
-    <Icon name="mdi:image-outline" size="3rem" />
-    <span class="text-sm">{{ $t('common.imagePlaceholder') }}</span>
+    <Icon name="mdi:code-tags" size="2rem" class="text-primary/70" />
   </div>
 </template>

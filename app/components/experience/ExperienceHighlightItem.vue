@@ -1,21 +1,22 @@
 <template>
   <li
-    class="border-highlight text-primary flex flex-col gap-4 border-l-4 pl-4 text-base lg:flex-row"
+    class="bg-muted/60 flex flex-col gap-4 rounded-lg border p-4 text-base lg:flex-row"
   >
     <div class="w-full shrink-0 lg:w-1/3">
-      <ImagePlaceholder />
+      <ImagePlaceholder class="rounded-md" />
     </div>
 
     <div class="space-y-3">
-      <h4 class="text-lg font-bold">{{ name }}</h4>
+      <h4 class="text-foreground text-lg font-bold">{{ name }}</h4>
 
-      <p>{{ context }}</p>
+      <p class="text-foreground/90">{{ context }}</p>
 
-      <p>
-        <strong>{{ $t('experiences.highlightRole') }}</strong> {{ role }}
+      <p class="text-foreground/90">
+        <span class="font-semibold">{{ $t('experiences.highlightRole') }}</span>
+        {{ role }}
       </p>
 
-      <ul class="list-disc space-y-2 pl-5">
+      <ul class="text-foreground/90 list-disc space-y-2 pl-5">
         <li v-for="bullet in bullets" :key="bullet">
           {{ bullet }}
         </li>

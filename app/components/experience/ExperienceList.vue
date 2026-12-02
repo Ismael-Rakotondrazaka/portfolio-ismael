@@ -1,5 +1,5 @@
 <template>
-  <ul class="space-y-5">
+  <ul class="space-y-4">
     <ExperienceListItem
       v-for="(experience, i) in experiences"
       :key="i"

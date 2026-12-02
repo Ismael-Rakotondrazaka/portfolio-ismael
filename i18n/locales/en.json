@@ -281,7 +281,6 @@
     }
   },
   "common": {
-    "imagePlaceholder": "Image coming soon",
     "search": {
       "country": "Search for a country"
     },

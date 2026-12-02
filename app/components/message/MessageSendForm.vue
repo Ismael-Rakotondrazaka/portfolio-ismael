@@ -124,9 +124,9 @@ const createMessageHandler = handleSubmit(async values => {
 </script>
 
 <template>
-  <Card class="border-highlight w-full border-4 sm:max-w-md">
+  <Card class="w-full sm:max-w-md">
     <CardHeader>
-      <CardTitle class="bg-move text-lg">
+      <CardTitle class="text-foreground text-lg font-bold">
         {{ $t('messages.store.form.title') }}
       </CardTitle>
       <p class="text-muted-foreground text-sm">

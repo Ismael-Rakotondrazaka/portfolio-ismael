@@ -1,49 +1,36 @@
 <template>
-  <footer
-    id="contact"
-    class="border-highlight bg-primary mt-32 w-full border-t-4 p-3"
-  >
-    <div
-      class="flex w-full flex-row-reverse flex-wrap items-center justify-evenly"
-    >
-      <div class="w-full max-w-md -translate-y-16 lg:-translate-y-32">
+  <footer id="contact" class="bg-card scroll-mt-20 border-t">
+    <div class="mx-auto w-full max-w-6xl px-4 py-14 md:px-6 md:py-20">
+      <div
+        class="flex flex-col-reverse gap-10 lg:flex-row lg:items-start lg:justify-between"
+      >
+        <ul class="flex flex-col gap-4">
+          <li v-for="link in contacts" :key="link.id">
+            <NuxtLink
+              :href="link.href"
+              :target="
+                link.id === 'github' || link.id === 'linkedin'
+                  ? '_blank'
+                  : undefined
+              "
+              class="text-foreground hover:text-primary inline-flex items-center gap-3 text-base font-medium"
+              data-track="social_link_clicked"
+              :data-track-link_text="link.id"
+              data-track-location="footer"
+            >
+              <Icon :name="link.icon" size="1.25rem" class="text-primary" />
+              {{ link.text }}
+            </NuxtLink>
+          </li>
+        </ul>
+
         <MessageSendForm class="w-full" />
       </div>
 
-      <div class="flex w-full max-w-md flex-col items-start gap-3">
-        <Button
-          v-for="link in contacts"
-          :key="link.id"
-          as-child
-          variant="link"
-          class="text-white"
-        >
-          <NuxtLink
-            :href="link.href"
-            :target="
-              link.id === 'github' || link.id === 'linkedin'
-                ? '_blank'
-                : undefined
-            "
-            class=""
-            data-track="social_link_clicked"
-            :data-track-link_text="link.id"
-            data-track-location="footer"
-          >
-            <Icon :name="link.icon" size="2rem" />
-            <p class="">
-              {{ link.text }}
-            </p>
-          </NuxtLink>
-        </Button>
-      </div>
+      <p class="text-muted-foreground mt-14 border-t pt-6 text-sm">
+        &copy; {{ year }} {{ $t('author.fullName') }}
+      </p>
     </div>
-
-    <hr class="mx-auto my-7 block h-[0.15rem] w-2/3 bg-white md:w-1/2" />
-
-    <p class="my-5 text-center text-white">
-      &copy; {{ year }} {{ $t('author.fullName') }}
-    </p>
   </footer>
 </template>
 

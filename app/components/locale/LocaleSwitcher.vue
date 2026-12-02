@@ -1,7 +1,7 @@
 <template>
   <Select :model-value="locale" @update:model-value="handleSelect">
     <SelectTrigger
-      class="text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground focus-visible:ring-primary-foreground/20 [&_svg]:text-primary-foreground w-fit border-0 bg-transparent shadow-none"
+      class="text-foreground hover:bg-muted w-fit border-0 bg-transparent shadow-none"
       size="sm"
       :aria-label="$t('common.language')"
     >

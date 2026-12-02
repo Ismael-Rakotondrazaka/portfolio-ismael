@@ -1,15 +1,9 @@
 <template>
-  <div id="projects" class="bg-primary min-h-screen py-20">
-    <div class="mx-auto w-full max-w-5xl">
-      <SectionTitle>
-        {{ $t('projects.title') }}
-      </SectionTitle>
-    </div>
+  <PageSection id="projects">
+    <SectionHeading>{{ $t('projects.title') }}</SectionHeading>
 
-    <div class="p-3">
-      <ProjectList :projects="projects" />
-    </div>
-  </div>
+    <ProjectList :projects="projects" />
+  </PageSection>
 </template>
 
 <script lang="ts" setup>

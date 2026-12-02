@@ -1,34 +1,25 @@
 <template>
-  <li class="">
+  <li>
     <Card>
       <CardHeader>
+        <p
+          v-if="period || location"
+          class="text-muted-foreground text-sm font-medium"
+        >
+          {{ [period, location].filter(Boolean).join(' · ') }}
+        </p>
         <CardTitle>
-          <h2 class="text-primary text-xl font-bold">
+          <h3 class="text-foreground text-xl font-bold tracking-tight">
             {{ title }}
-          </h2>
+          </h3>
         </CardTitle>
-
-        <CardAction v-if="period">
-          <p
-            class="inline-block rounded-full border border-slate-300 bg-slate-200 p-1 px-3 text-sm whitespace-nowrap text-black"
-          >
-            {{ period }}
-          </p>
-        </CardAction>
       </CardHeader>
 
       <CardContent v-if="description">
-        <p class="text-primary text-base">
+        <p class="text-foreground/90 text-base">
           {{ description }}
         </p>
       </CardContent>
-
-      <CardFooter v-if="location">
-        <p class="text-primary text-base">
-          <Icon name="mdi:map-marker" size="1rem" />
-          {{ location }}
-        </p>
-      </CardFooter>
     </Card>
   </li>
 </template>
