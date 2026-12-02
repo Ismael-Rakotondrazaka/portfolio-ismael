@@ -74,10 +74,12 @@ const getRecaptchaToken = () =>
       // api.js loads the real client asynchronously: execute only exists once ready.
       grecaptcha.ready(() => {
         if (timedOut) return;
-        grecaptcha
-          .execute(publicConfig.scripts.googleRecaptcha.siteKey, {
+        // grecaptcha returns a thenable without finally, hence Promise.resolve.
+        Promise.resolve(
+          grecaptcha.execute(publicConfig.scripts.googleRecaptcha.siteKey, {
             action: 'contact',
           })
+        )
           .then(resolve, reject)
           .finally(() => clearTimeout(timer));
       });

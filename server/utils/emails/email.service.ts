@@ -2,6 +2,7 @@ import type { Brevo } from '@getbrevo/brevo';
 
 import type { StoreMessageBody } from '#shared/utils/schemas/messages/storeMessage';
 
+import { logger } from '../loggers/logger';
 import { useBrevo } from './brevo.client';
 import type { EmailSendResult } from './email.type';
 import { EmailTemplate, EmailTemplateBrevoId } from './email.type';
@@ -53,6 +54,10 @@ export async function sendBrevoTemplateEmail(
   } catch (error) {
     const errorMsg =
       error instanceof Error ? error.message : 'Failed to send email';
+    logger.error(
+      { err: error, event: 'email.send.failed', template },
+      `Brevo email failed: ${errorMsg}`
+    );
     return {
       error: errorMsg,
       sentAt,
