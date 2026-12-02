@@ -52,7 +52,7 @@
       "projects.smallOffices.bullets.tests"
     ],
     "technos": ["Nuxt 4", "Prisma", "Vitest"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/small-offices",
+    "source": "https://github.com/Ismael-Rakotondrazaka/small-offices-demo",
     "demo": "https://small-offices.onrender.com"
   },
   {
