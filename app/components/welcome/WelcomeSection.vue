@@ -108,30 +108,23 @@
             {{ $t('welcome.cta.text') }}
           </Button>
 
-          <Button variant="outline" as-child>
-            <NuxtLink
-              v-motion="{
-                initial: {
-                  scale: 0,
-                  opacity: 0,
+          <CvDownloadButton
+            v-if="cvUrl"
+            v-motion="{
+              initial: {
+                scale: 0,
+                opacity: 0,
+              },
+              visibleOnce: {
+                scale: 1,
+                opacity: 1,
+                transition: {
+                  delay: 700 + 500,
                 },
-                visibleOnce: {
-                  scale: 1,
-                  opacity: 1,
-                  transition: {
-                    delay: 700 + 500,
-                  },
-                },
-              }"
-              target="_blank"
-              to="/documents/cv-rakotondrazaka-fitia-ismael.pdf"
-              :external="true"
-              class="text-nowrap"
-            >
-              <Icon name="mdi:file-pdf" />
-              {{ $t('welcome.cv.text') }}
-            </NuxtLink>
-          </Button>
+              },
+            }"
+            :url="cvUrl"
+          />
         </div>
       </div>
 
@@ -162,6 +155,8 @@
 </template>
 
 <script lang="ts" setup>
+const cvUrl = useCvUrl();
+
 const onContactClickHandler = () => {
   const element = document?.getElementById('contact');
   if (element) {

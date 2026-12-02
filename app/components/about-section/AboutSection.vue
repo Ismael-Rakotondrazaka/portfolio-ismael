@@ -5,7 +5,7 @@
         {{ $t('about.title') }}
       </SectionTitle>
 
-      <div class="mb-8 max-w-3xl space-y-3">
+      <div class="max-w-3xl space-y-3">
         <p
           v-for="paragraphKey in ['about.p1', 'about.p2', 'about.p3']"
           :key="paragraphKey"
@@ -15,21 +15,13 @@
         </p>
       </div>
 
-      <Button as-child variant="outline">
-        <NuxtLink
-          target="_blank"
-          to="/documents/cv-rakotondrazaka-fitia-ismael.pdf"
-          :external="true"
-        >
-          <Icon name="mdi:file-pdf" />
-
-          {{ $t('welcome.cv.text') }}
-        </NuxtLink>
-      </Button>
+      <CvDownloadButton v-if="cvUrl" class="mt-8" :url="cvUrl" />
     </div>
   </div>
 </template>
 
-<script lang="ts" setup></script>
+<script lang="ts" setup>
+const cvUrl = useCvUrl();
+</script>
 
 <style scoped></style>

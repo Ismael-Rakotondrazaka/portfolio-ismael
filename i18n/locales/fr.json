@@ -9,10 +9,11 @@
     "greeting": "Bonjour, je suis",
     "cta": {
       "text": "Me contacter"
-    },
-    "cv": {
-      "text": "Télécharger mon CV"
     }
+  },
+  "cv": {
+    "download": "Télécharger mon CV",
+    "opensInNewTab": "(PDF, s'ouvre dans un nouvel onglet)"
   },
   "header": {
     "home": "Accueil",

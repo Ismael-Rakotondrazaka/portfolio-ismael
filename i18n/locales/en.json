@@ -18,10 +18,11 @@
     "greeting": "Hi, I am",
     "cta": {
       "text": "Contact me"
-    },
-    "cv": {
-      "text": "Download my CV"
     }
+  },
+  "cv": {
+    "download": "Download my CV",
+    "opensInNewTab": "(PDF, opens in a new tab)"
   },
   "about": {
     "title": "About Me",
