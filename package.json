@@ -54,6 +54,7 @@
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.4",
     "@vee-validate/nuxt": "^4.15.1",
