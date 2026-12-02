@@ -10,7 +10,10 @@ export const StoreMessageBodySchema = z.object({
   content: z.string().min(1).max(MESSAGE_CONTENT_MAX_LENGTH),
   email: z.string().email(),
   name: z.string().min(1).max(200),
-  phoneNumber: PhoneNumberSchema,
+  // An empty phone field means no phone number.
+  phoneNumber: z
+    .union([z.literal('').transform(() => undefined), PhoneNumberSchema])
+    .optional(),
   recaptchaToken: z.string().min(1),
 });
 

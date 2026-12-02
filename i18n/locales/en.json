@@ -244,32 +244,40 @@
   "messages": {
     "store": {
       "form": {
-        "title": "You can send me a message here",
+        "title": "Send me a message",
         "name": {
-          "label": "Name:",
+          "label": "Name",
           "placeholder": "Your name"
         },
         "email": {
-          "label": "Email:",
+          "label": "Email",
           "placeholder": "youremail{'@'}example.com"
         },
         "phoneNumber": {
-          "label": "Phone number:",
-          "placeholder": "+261 34 00 00 00"
+          "label": "Phone",
+          "placeholder": "+44 7700 900123"
         },
         "content": {
-          "label": "Message:",
+          "label": "Message",
           "placeholder": "Your message",
           "counter": "{count}/{max} characters"
         },
         "cta": {
           "text": "Send",
           "loadingText": "Sending..."
-        }
+        },
+        "replyTime": "I reply within 24 hours.",
+        "optional": "(optional)",
+        "privacy": "Your name, email, phone and message are only used to reply to you. This form is protected by reCAPTCHA, and the Google {privacyPolicy} and {terms} apply.",
+        "privacyPolicy": "Privacy Policy",
+        "terms": "Terms of Service"
       },
       "success": "Message sent successfully.",
       "error": "An error occurred while sending the message.",
-      "recaptchaFailed": "reCAPTCHA verification failed. Please try again."
+      "recaptchaFailed": "reCAPTCHA verification failed. Please try again.",
+      "sent": "Thanks, your message was sent. I will reply to you at {email}.",
+      "sendAnother": "Send another message",
+      "recaptchaUnavailable": "The anti-spam check did not load. Please try again, or write to {email}."
     }
   },
   "common": {
@@ -286,7 +294,8 @@
       "toggle": "Open or close the menu"
     },
     "close": "Close",
-    "language": "Change language"
+    "language": "Change language",
+    "required": "(required)"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",

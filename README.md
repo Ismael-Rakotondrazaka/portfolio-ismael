@@ -96,4 +96,3 @@ docker compose up --build -d
 - Endpoint: `POST /api/messages`
 - Validates payload on server and sends:
   - notification email to portfolio owner
-  - acknowledgement email to sender

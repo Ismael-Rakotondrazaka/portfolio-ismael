@@ -161,7 +161,6 @@ export default defineNuxtConfig({
           'wss:',
           'https://www.google.com',
           'https://www.recaptcha.net',
-          'https://ipwho.is',
           'https://ite.ismaelrakoto.com',
           // trailing slash makes this a path-prefix match, covering /api/track etc.
           process.env.NUXT_PUBLIC_OPENPANEL_API_URL

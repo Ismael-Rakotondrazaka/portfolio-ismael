@@ -244,32 +244,40 @@
   "messages": {
     "store": {
       "form": {
-        "title": "Vous pouvez m'envoyer un message ici",
+        "title": "Écrivez-moi",
         "name": {
-          "label": "Nom :",
+          "label": "Nom",
           "placeholder": "Votre nom"
         },
         "email": {
-          "label": "Email :",
+          "label": "Email",
           "placeholder": "votreemail{'@'}exemple.com"
         },
         "phoneNumber": {
-          "label": "Téléphone :",
-          "placeholder": "+261 34 00 00 00"
+          "label": "Téléphone",
+          "placeholder": "+33 6 39 98 12 34"
         },
         "content": {
-          "label": "Message :",
+          "label": "Message",
           "placeholder": "Votre message",
           "counter": "{count}/{max} caractères"
         },
         "cta": {
           "text": "Envoyer",
           "loadingText": "Envoi en cours..."
-        }
+        },
+        "replyTime": "Je réponds sous 24 heures.",
+        "optional": "(facultatif)",
+        "privacy": "Votre nom, votre e-mail, votre téléphone et votre message ne servent qu'à vous répondre. Ce formulaire est protégé par reCAPTCHA : les {privacyPolicy} et les {terms} de Google s'appliquent.",
+        "privacyPolicy": "Règles de confidentialité",
+        "terms": "Conditions d'utilisation"
       },
       "success": "Message envoyé avec succès.",
       "error": "Une erreur est survenue lors de l'envoi du message.",
-      "recaptchaFailed": "La vérification reCAPTCHA a échoué. Veuillez réessayer."
+      "recaptchaFailed": "La vérification reCAPTCHA a échoué. Veuillez réessayer.",
+      "sent": "Merci, votre message a bien été envoyé. Je vous répondrai à {email}.",
+      "sendAnother": "Envoyer un autre message",
+      "recaptchaUnavailable": "La vérification anti-spam ne s'est pas chargée. Réessayez, ou écrivez à {email}."
     }
   },
   "common": {
@@ -286,7 +294,8 @@
       "toggle": "Ouvrir ou fermer le menu"
     },
     "close": "Fermer",
-    "language": "Changer de langue"
+    "language": "Changer de langue",
+    "required": "(obligatoire)"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",

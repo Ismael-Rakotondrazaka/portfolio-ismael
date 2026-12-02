@@ -23,23 +23,14 @@ const __handler__: ToEventHandler<StoreMessageRequest> = async event => {
       });
     }
 
-    const [contactEmailResult] = await Promise.allSettled([
-      sendContactEmail({
-        content: body.content,
-        email: body.email,
-        name: body.name,
-        phoneNumber: body.phoneNumber,
-      }),
-      sendContactedAcknowledgementEmail({
-        email: body.email,
-        name: body.name,
-      }),
-    ]);
+    const contactEmailResult = await sendContactEmail({
+      content: body.content,
+      email: body.email,
+      name: body.name,
+      phoneNumber: body.phoneNumber,
+    });
 
-    if (
-      contactEmailResult.status === 'fulfilled' &&
-      contactEmailResult.value.success
-    ) {
+    if (contactEmailResult.success) {
       return {
         message: translator.t('messages.store.success'),
       };
