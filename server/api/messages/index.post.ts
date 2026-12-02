@@ -36,6 +36,7 @@ const __handler__: ToEventHandler<StoreMessageRequest> = async event => {
       };
     } else {
       throw Exception.internalServer({
+        cause: new Error(contactEmailResult.error),
         data: {},
         event,
         message: translator.t('messages.store.error'),
