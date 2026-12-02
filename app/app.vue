@@ -22,9 +22,9 @@ useSeoMeta({
   ogDescription: description,
   ogImage: '/card-rakotondrazaka-fitia-ismael.png',
   ogTitle: title,
-  twitterCard: 'summary',
+  twitterCard: 'summary_large_image',
   twitterDescription: description,
-  twitterImage: '/images/profiles/profile-circle-150x150.png',
+  twitterImage: '/card-rakotondrazaka-fitia-ismael.png',
   twitterTitle: title,
 });
 
