@@ -1,5 +1,11 @@
 [
   {
+    "id": "website",
+    "text": "www.ismaelrakoto.com",
+    "icon": "mdi:web",
+    "href": "https://www.ismaelrakoto.com"
+  },
+  {
     "id": "github",
     "text": "Ismael-Rakotondrazaka",
     "icon": "mdi:github-box",

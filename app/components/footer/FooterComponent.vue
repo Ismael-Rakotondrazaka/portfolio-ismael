@@ -20,7 +20,11 @@
         >
           <NuxtLink
             :href="link.href"
-            :target="link.href.startsWith('http') ? '_blank' : undefined"
+            :target="
+              link.id === 'github' || link.id === 'linkedin'
+                ? '_blank'
+                : undefined
+            "
             class=""
             data-track="social_link_clicked"
             :data-track-link_text="link.id"
