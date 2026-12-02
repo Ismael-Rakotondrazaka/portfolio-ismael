@@ -17,13 +17,13 @@
     "opensInNewTab": "(PDF, s'ouvre dans un nouvel onglet)"
   },
   "header": {
-    "home": "Accueil",
     "about": "À propos",
-    "skills": "Compétences",
     "projects": "Projets",
     "experience": "Expérience",
-    "education": "Formation",
-    "contact": "Contact"
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "mainNav": "Navigation principale"
   },
   "skills": {
     "title": "Compétences",
@@ -294,7 +294,8 @@
     },
     "close": "Fermer",
     "language": "Changer de langue",
-    "required": "(obligatoire)"
+    "required": "(obligatoire)",
+    "skipToContent": "Aller au contenu"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",

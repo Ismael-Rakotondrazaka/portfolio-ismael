@@ -1,5 +1,5 @@
 <template>
-  <main>
+  <div>
     <WelcomeSection />
 
     <ExperienceSection />
@@ -11,7 +11,7 @@
     <AboutSection />
 
     <EducationSection />
-  </main>
+  </div>
 </template>
 
 <script lang="ts" setup>

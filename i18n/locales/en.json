@@ -6,13 +6,13 @@
     "availability": "Antananarivo, Madagascar (UTC+3) · Remote, open to relocation · Open to new opportunities and missions"
   },
   "header": {
-    "home": "Home",
     "about": "About",
-    "skills": "Skills",
     "projects": "Projects",
     "experience": "Experience",
-    "education": "Education",
-    "contact": "Contact"
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Open the menu",
+    "mainNav": "Main navigation"
   },
   "welcome": {
     "greeting": "Hi, I'm",
@@ -294,7 +294,8 @@
     },
     "close": "Close",
     "language": "Change language",
-    "required": "(required)"
+    "required": "(required)",
+    "skipToContent": "Skip to content"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",
