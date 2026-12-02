@@ -24,7 +24,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Project } from '~/utils';
+import type { Project } from '~/utils/types/projects';
 
 interface Props {
   projects?: Project[];

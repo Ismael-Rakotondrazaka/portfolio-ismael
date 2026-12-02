@@ -31,35 +31,27 @@
   },
   "skills": {
     "title": "Skills",
-    "technicalSkills": {
-      "title": "Technical Skills",
-      "programmingLanguages": {
-        "title": "Programming Languages"
-      },
-      "frameworksLibraries": {
-        "title": "Frameworks and Libraries"
-      },
-      "databases": {
-        "title": "Databases"
-      },
-      "toolsExtra": {
-        "title": "Tools and Extras"
-      }
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "data": "Data",
+      "devops": "DevOps & Cloud",
+      "tools": "Tools"
     },
-    "softSkills": {
-      "title": "Soft Skills",
+    "languages": {
+      "title": "Spoken languages",
       "list": [
         {
-          "title": "Dynamic and Organized",
-          "description": "I am very active when a task is assigned to me. However, this does not mean I work disorderly; I am able to accomplish tasks 'by the book'."
+          "name": "Malagasy",
+          "level": "Native"
         },
         {
-          "title": "Teamwork and Collaboration",
-          "description": "I understand the importance of teamwork and can effectively contribute to any team I am part of. I am also capable of working autonomously when necessary."
+          "name": "French",
+          "level": "Fluent"
         },
         {
-          "title": "Adaptability",
-          "description": "I am like water that can fit into any shape of container, meaning I can adapt to any situation. If something is new to me, I can learn it easily."
+          "name": "English",
+          "level": "Professional"
         }
       ]
     }

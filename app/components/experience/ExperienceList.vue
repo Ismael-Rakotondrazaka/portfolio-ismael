@@ -9,7 +9,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Experience } from '~/utils';
+import type { Experience } from '~/utils/types/experiences';
 
 interface Props {
   experiences?: Experience[];

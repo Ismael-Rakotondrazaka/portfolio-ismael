@@ -27,94 +27,59 @@
       </SectionTitle>
     </div>
 
-    <div class="mx-auto mb-10 w-full max-w-5xl">
-      <h2
-        class="bg-primary text-gold mb-5 rounded-lg px-3 py-5 text-xl font-bold"
-      >
-        {{ $t('skills.technicalSkills.title') }}
-      </h2>
+    <div class="mx-auto w-full max-w-5xl space-y-5">
+      <Card v-for="group in skillGroups" :key="group.title">
+        <CardHeader>
+          <h2 class="text-primary text-xl font-bold">
+            {{ group.title }}
+          </h2>
+        </CardHeader>
 
-      <div class="space-y-5">
-        <Card v-for="(skillGroup, i) in technicalSkills" :key="i">
-          <CardHeader>
-            <h3 class="text-primary not-[]:text-xl font-bold">
-              {{ skillGroup.title }}
-            </h3>
-          </CardHeader>
+        <CardContent>
+          <TechSkillList :skills="group.skills" />
+        </CardContent>
+      </Card>
 
-          <CardContent>
-            <TechSkillList :skills="skillGroup.skills" />
-          </CardContent>
-        </Card>
-      </div>
-    </div>
+      <Card>
+        <CardHeader>
+          <h2 class="text-primary text-xl font-bold">
+            {{ $t('skills.languages.title') }}
+          </h2>
+        </CardHeader>
 
-    <div class="mx-auto w-full max-w-5xl">
-      <h2
-        class="bg-primary text-gold mb-5 rounded-lg px-3 py-5 text-xl font-bold"
-      >
-        {{ $t('skills.softSkills.title') }}
-      </h2>
-
-      <div class="space-y-5">
-        <Card v-for="(skill, i) in softSkills" :key="i">
-          <CardHeader>
-            <h3 class="text-primary text-xl font-bold">
-              {{ skill.title }}
-            </h3>
-          </CardHeader>
-
-          <CardContent>
-            <p class="text-primary text-base whitespace-pre-wrap">
-              {{ skill.description }}
-            </p>
-          </CardContent>
-        </Card>
-      </div>
+        <CardContent>
+          <ul class="text-primary space-y-2 text-base">
+            <li v-for="language in languages" :key="language.name">
+              <strong>{{ language.name }}</strong> – {{ language.level }}
+            </li>
+          </ul>
+        </CardContent>
+      </Card>
     </div>
   </div>
 </template>
 
 <script lang="ts" setup>
-import databases from '~/assets/data/databases.json';
-import frameworksLibraries from '~/assets/data/frameworksLibraries.json';
-import programmingLanguages from '~/assets/data/programmingLanguages.json';
-import toolsExtra from '~/assets/data/toolsExtra.json';
+import rawSkillGroups from '~/assets/data/skills.json';
+import type { SkillGroup, SpokenLanguage } from '~/utils/types/skills';
 
 const { rt, t, tm } = useI18n({
   useScope: 'global',
 });
 
-const technicalSkills = computed(
-  (): {
-    skills: TechSkill[];
-    title: string;
-  }[] => [
-    {
-      skills: programmingLanguages as TechSkill[],
-      title: t('skills.technicalSkills.programmingLanguages.title'),
-    },
-    {
-      skills: frameworksLibraries as TechSkill[],
-      title: t('skills.technicalSkills.frameworksLibraries.title'),
-    },
-    {
-      skills: databases as TechSkill[],
-      title: t('skills.technicalSkills.databases.title'),
-    },
-    {
-      skills: toolsExtra as TechSkill[],
-      title: t('skills.technicalSkills.toolsExtra.title'),
-    },
-  ]
+const skillGroupsData: SkillGroup[] = rawSkillGroups;
+
+const skillGroups = computed<SkillGroup[]>(() =>
+  skillGroupsData.map(group => ({
+    skills: group.skills,
+    title: t(group.title),
+  }))
 );
 
-const softSkills = computed<SoftSkill[]>(() => {
-  const skillList = tm('skills.softSkills.list') as SoftSkill[];
-
-  return skillList.map(skill => ({
-    description: rt(skill.description),
-    title: rt(skill.title),
-  }));
-});
+const languages = computed<SpokenLanguage[]>(() =>
+  (tm('skills.languages.list') as SpokenLanguage[]).map(language => ({
+    level: rt(language.level),
+    name: rt(language.name),
+  }))
+);
 </script>

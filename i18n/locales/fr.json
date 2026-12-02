@@ -25,35 +25,27 @@
   },
   "skills": {
     "title": "Compétences",
-    "technicalSkills": {
-      "title": "Compétences Techniques",
-      "programmingLanguages": {
-        "title": "Langages de Programmation"
-      },
-      "frameworksLibraries": {
-        "title": "Frameworks et Bibliothèques"
-      },
-      "databases": {
-        "title": "Bases de Données"
-      },
-      "toolsExtra": {
-        "title": "Outils et Extras"
-      }
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "data": "Données",
+      "devops": "DevOps et cloud",
+      "tools": "Outils"
     },
-    "softSkills": {
-      "title": "Compétences Relationnelles",
+    "languages": {
+      "title": "Langues",
       "list": [
         {
-          "title": "Dynamique et Organisé",
-          "description": "Je suis très actif lorsqu'une tâche m'est assignée. Cependant, cela ne signifie pas que je travaille de manière désordonnée ; je suis capable de réaliser les tâches 'dans les règles de l'art'."
+          "name": "Malgache",
+          "level": "Langue maternelle"
         },
         {
-          "title": "Travail d'Équipe et Collaboration",
-          "description": "Je comprends l'importance du travail d'équipe et je peux contribuer efficacement à toute équipe dont je fais partie. Je suis également capable de travailler de manière autonome lorsque cela est nécessaire."
+          "name": "Français",
+          "level": "Courant"
         },
         {
-          "title": "Adaptabilité",
-          "description": "Je suis comme l'eau qui peut s'adapter à n'importe quelle forme de contenant, ce qui signifie que je peux m'adapter à toute situation. Si quelque chose est nouveau pour moi, je peux l'apprendre facilement."
+          "name": "Anglais",
+          "level": "Niveau professionnel"
         }
       ]
     }

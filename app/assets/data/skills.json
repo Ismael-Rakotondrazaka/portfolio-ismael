@@ -1,0 +1,227 @@
+[
+  {
+    "title": "skills.groups.frontend",
+    "skills": [
+      {
+        "title": "TypeScript",
+        "iconName": "internal:typescript",
+        "bgColor": "#007acc",
+        "color": "#fff"
+      },
+      {
+        "title": "JavaScript",
+        "iconName": "internal:javascript",
+        "bgColor": "#F0DB4F",
+        "color": "#000"
+      },
+      {
+        "title": "Vue",
+        "iconName": "internal:vue-js",
+        "bgColor": "#41b883",
+        "color": "#000"
+      },
+      {
+        "title": "Nuxt",
+        "iconName": "internal:nuxt",
+        "bgColor": "#00c58e",
+        "color": "#000"
+      },
+      {
+        "title": "React",
+        "iconName": "internal:react",
+        "bgColor": "#61DAFB",
+        "color": "#000"
+      },
+      {
+        "title": "Next.js",
+        "bgColor": "#000",
+        "color": "#fff"
+      },
+      {
+        "title": "React Native",
+        "iconName": "internal:react-native",
+        "bgColor": "#61dafb",
+        "color": "#000"
+      },
+      {
+        "title": "Tailwind CSS",
+        "iconName": "internal:tailwind-css",
+        "bgColor": "#0ea5e9",
+        "color": "#000"
+      }
+    ]
+  },
+  {
+    "title": "skills.groups.backend",
+    "skills": [
+      {
+        "title": "Node.js",
+        "iconName": "internal:node-js",
+        "bgColor": "#83CD29",
+        "color": "#000"
+      },
+      {
+        "title": "Express",
+        "iconName": "internal:express",
+        "bgColor": "#000",
+        "color": "#fff"
+      },
+      {
+        "title": "Supabase",
+        "iconName": "internal:supabase",
+        "bgColor": "#3ecf8e",
+        "color": "#000"
+      },
+      {
+        "title": "Deno",
+        "bgColor": "#000",
+        "color": "#fff"
+      },
+      {
+        "title": "Prisma",
+        "iconName": "internal:prisma",
+        "bgColor": "#2d3748",
+        "color": "#fff"
+      },
+      {
+        "title": "Socket.IO",
+        "iconName": "internal:socket-io",
+        "bgColor": "#000",
+        "color": "#fff"
+      },
+      {
+        "title": "Zod",
+        "bgColor": "#274d82",
+        "color": "#fff"
+      },
+      {
+        "title": "Stripe",
+        "bgColor": "#533afd",
+        "color": "#fff"
+      },
+      {
+        "title": "PHP",
+        "iconName": "internal:php",
+        "bgColor": "#6181B6",
+        "color": "#000"
+      },
+      {
+        "title": "Laravel",
+        "iconName": "internal:laravel",
+        "bgColor": "#FD4F31",
+        "color": "#000"
+      }
+    ]
+  },
+  {
+    "title": "skills.groups.data",
+    "skills": [
+      {
+        "title": "PostgreSQL",
+        "iconName": "internal:postgresql",
+        "bgColor": "#336791",
+        "color": "#fff"
+      },
+      {
+        "title": "MySQL",
+        "iconName": "internal:mysql",
+        "bgColor": "#00618A",
+        "color": "#fff"
+      },
+      {
+        "title": "MongoDB",
+        "iconName": "internal:mongo-db",
+        "bgColor": "#4FAA41",
+        "color": "#000"
+      },
+      {
+        "title": "SQLite",
+        "iconName": "internal:sqlite",
+        "bgColor": "#95d7f4",
+        "color": "#000"
+      }
+    ]
+  },
+  {
+    "title": "skills.groups.devops",
+    "skills": [
+      {
+        "title": "Docker",
+        "iconName": "internal:docker",
+        "bgColor": "#019BC6",
+        "color": "#000"
+      },
+      {
+        "title": "GitHub Actions",
+        "bgColor": "#2088ff",
+        "color": "#000"
+      },
+      {
+        "title": "Traefik",
+        "bgColor": "#24a1c1",
+        "color": "#000"
+      },
+      {
+        "title": "Linux",
+        "iconName": "internal:linux",
+        "bgColor": "#FFCE14",
+        "color": "#000"
+      },
+      {
+        "title": "Google Cloud",
+        "iconName": "mdi:google-cloud",
+        "bgColor": "#8ab4f8",
+        "color": "#000"
+      },
+      {
+        "title": "Sentry",
+        "bgColor": "#362d59",
+        "color": "#fff"
+      }
+    ]
+  },
+  {
+    "title": "skills.groups.tools",
+    "skills": [
+      {
+        "title": "Git",
+        "iconName": "internal:git",
+        "bgColor": "#F34F29",
+        "color": "#000"
+      },
+      {
+        "title": "GitHub",
+        "iconName": "internal:github",
+        "bgColor": "#000",
+        "color": "#fff"
+      },
+      {
+        "title": "Vitest",
+        "iconName": "internal:vitest",
+        "bgColor": "#FCC72B",
+        "color": "#000"
+      },
+      {
+        "title": "Playwright",
+        "bgColor": "#2ead33",
+        "color": "#000"
+      },
+      {
+        "title": "Postman",
+        "iconName": "internal:postman",
+        "bgColor": "#ff6c37",
+        "color": "#000"
+      },
+      {
+        "title": "UML",
+        "bgColor": "#334155",
+        "color": "#fff"
+      },
+      {
+        "title": "Merise",
+        "bgColor": "#334155",
+        "color": "#fff"
+      }
+    ]
+  }
+]
