@@ -221,6 +221,12 @@
         "color": "#000"
       },
       {
+        "title": "Jira",
+        "iconName": "simple-icons:jira",
+        "bgColor": "#0052cc",
+        "color": "#fff"
+      },
+      {
         "title": "UML",
         "iconName": "simple-icons:uml",
         "bgColor": "#334155",
