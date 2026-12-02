@@ -5,7 +5,7 @@
       fetch-country
       class="flex"
       :country-locale="countryLocale"
-      placeholder="+33 06 00 00 00 00"
+      :placeholder="$t('messages.store.form.phoneNumber.placeholder')"
       @update="updateValue"
     >
       <template #selector="{ inputValue, updateInputValue, countries }">

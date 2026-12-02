@@ -1,32 +1,26 @@
 [
   {
-    "text": "Fitia Ismael RAKOTONDRAZAKA",
-    "icon": "mdi:web",
-    "href": "https://www.ismaelrakoto.com"
-  },
-  {
+    "id": "github",
     "text": "Ismael-Rakotondrazaka",
     "icon": "mdi:github-box",
-    "href": "https://www.github.com/Ismael-Rakotondrazaka"
+    "href": "https://github.com/Ismael-Rakotondrazaka"
   },
   {
-    "text": "Fitia Ismael RAKOTONDRAZAKA",
+    "id": "linkedin",
+    "text": "Ismael RAKOTONDRAZAKA",
     "icon": "mdi:linkedin",
     "href": "https://www.linkedin.com/in/ismael-rakotondrazaka"
   },
   {
-    "text": "Ismael RAKOTONDRAZAKA",
-    "icon": "mdi:facebook-box",
-    "href": "https://www.facebook.com/ismaelrakotondrazaka"
-  },
-  {
+    "id": "email",
     "text": "contact@ismaelrakoto.com",
     "icon": "mdi:email-box",
     "href": "mailto:contact@ismaelrakoto.com"
   },
   {
+    "id": "phone",
     "text": "+261 34 92 989 78",
     "icon": "internal:phone-square",
-    "href": "tel:+261 34 92 989 78"
+    "href": "tel:+261349298978"
   }
 ]

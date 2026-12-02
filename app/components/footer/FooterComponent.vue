@@ -12,18 +12,18 @@
 
       <div class="flex w-full max-w-md flex-col items-start gap-3">
         <Button
-          v-for="(link, index) in contacts"
-          :key="index"
+          v-for="link in contacts"
+          :key="link.id"
           as-child
           variant="link"
           class="text-white"
         >
           <NuxtLink
             :href="link.href"
-            target="_blank"
+            :target="link.href.startsWith('http') ? '_blank' : undefined"
             class=""
             data-track="social_link_clicked"
-            :data-track-link_text="link.text"
+            :data-track-link_text="link.id"
             data-track-location="footer"
           >
             <Icon :name="link.icon" size="2rem" />
@@ -37,17 +37,9 @@
 
     <hr class="mx-auto my-7 block h-[0.15rem] w-2/3 bg-white md:w-1/2" />
 
-    <div class="my-5 text-center text-white">
-      &copy; Copyright
-      <NuxtLink
-        href="https://github.com/Ismael-Rakotondrazaka"
-        target="_blank"
-        class="text-secondary underline-slide inline-block"
-      >
-        Ismael
-      </NuxtLink>
-      {{ year }}
-    </div>
+    <p class="my-5 text-center text-white">
+      &copy; {{ year }} {{ $t('author.fullName') }}
+    </p>
   </footer>
 </template>
 

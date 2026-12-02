@@ -9,7 +9,8 @@
     "greeting": "Bonjour, je suis",
     "cta": {
       "text": "Me contacter"
-    }
+    },
+    "imgAlt": "Portrait de {name}"
   },
   "cv": {
     "download": "Télécharger mon CV",
@@ -21,7 +22,7 @@
     "skills": "Compétences",
     "projects": "Projets",
     "experience": "Expérience",
-    "education": "Éducation",
+    "education": "Formation",
     "contact": "Contact"
   },
   "skills": {
@@ -127,7 +128,7 @@
     },
     "gando": {
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2026 – Présent",
+      "period": "septembre 2026 – aujourd'hui",
       "bullets": {
         "features": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements.",
         "observability": "Mise en place de logs structurés et du traçage des requêtes.",
@@ -137,7 +138,7 @@
     },
     "elano": {
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2025 – Juin 2026",
+      "period": "septembre 2025 – juin 2026",
       "bullets": {
         "kyol": "Développement du backend Supabase et des paiements Stripe d'une plateforme de commande de repas, ainsi que d'une bonne partie de son frontend Next.js.",
         "proKid": "Responsable du backend d'une plateforme de mise en relation entre professionnels et structures de la petite enfance : disponibilités récurrentes, Stripe et suite de tests backend couvrant les règles d'accès, les triggers et les fonctions.",
@@ -169,7 +170,7 @@
     },
     "mit": {
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2024 – Mars 2025",
+      "period": "septembre 2024 – mars 2025",
       "bullets": {
         "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL)."
       },
@@ -191,7 +192,7 @@
     },
     "oceantrade": {
       "post": "Développeur web stagiaire",
-      "period": "Septembre 2023 – Décembre 2023",
+      "period": "septembre 2023 – décembre 2023",
       "bullets": {
         "redesign": "Refonte et déploiement des sites web du groupe Viseo et d'Oceantrade au sein d'une équipe de deux développeurs."
       }
@@ -199,7 +200,7 @@
     "highlightRole": "Rôle :"
   },
   "educations": {
-    "title": "Éducation",
+    "title": "Formation",
     "list": [
       {
         "title": "Master professionnel",
@@ -214,15 +215,15 @@
         "period": "2021 – 2024"
       },
       {
-        "title": "Obtention du baccalauréat",
-        "description": "Série C",
+        "title": "Baccalauréat",
+        "description": "Série C (mathématiques et physique)",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
     ]
   },
   "about": {
-    "title": "À Propos de Moi",
+    "title": "À propos",
     "p1": "Je suis développeur full-stack, basé à Antananarivo, à Madagascar. Je travaille actuellement en freelance pour Gando Solutions, sur une plateforme de cautions et de paiements.",
     "p2": "J'ai réalisé seul une plateforme de formation pour enseignants, de la conception au déploiement. J'ai aussi travaillé sur des produits web et mobiles pour des startups, dont une application disponible sur l'App Store et Google Play. J'utilise surtout TypeScript avec Vue/Nuxt et React/Next.js, et je prends aussi en charge les bases de données et le déploiement.",
     "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Si vous avez un projet ou un poste à proposer, écrivez-moi."
@@ -258,7 +259,8 @@
         },
         "content": {
           "label": "Message :",
-          "placeholder": "Votre message"
+          "placeholder": "Votre message",
+          "counter": "{count}/{max} caractères"
         },
         "cta": {
           "text": "Envoyer",
@@ -271,7 +273,20 @@
     }
   },
   "common": {
-    "imagePlaceholder": "Image à venir"
+    "imagePlaceholder": "Image à venir",
+    "search": {
+      "country": "Rechercher un pays"
+    },
+    "empty": {
+      "noCountry": "Aucun pays trouvé"
+    },
+    "sidebar": {
+      "title": "Navigation",
+      "description": "Liens vers les sections de la page.",
+      "toggle": "Ouvrir ou fermer le menu"
+    },
+    "close": "Fermer",
+    "language": "Changer de langue"
   },
   "nuxtSiteConfig": {
     "name": "Portfolio",

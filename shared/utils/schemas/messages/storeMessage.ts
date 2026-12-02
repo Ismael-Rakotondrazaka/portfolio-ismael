@@ -4,8 +4,10 @@ import type { Request, ResponseError } from '#shared/utils';
 
 import { PhoneNumberSchema } from '../phoneNumber';
 
+export const MESSAGE_CONTENT_MAX_LENGTH = 20_000;
+
 export const StoreMessageBodySchema = z.object({
-  content: z.string().min(1).max(20_000),
+  content: z.string().min(1).max(MESSAGE_CONTENT_MAX_LENGTH),
   email: z.string().email(),
   name: z.string().min(1).max(200),
   phoneNumber: PhoneNumberSchema,

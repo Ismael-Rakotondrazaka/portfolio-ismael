@@ -24,6 +24,6 @@ const { toggleSidebar } = useSidebar();
     @click="toggleSidebar"
   >
     <PanelLeft />
-    <span class="sr-only">Toggle Sidebar</span>
+    <span class="sr-only">{{ $t('common.sidebar.toggle') }}</span>
   </Button>
 </template>

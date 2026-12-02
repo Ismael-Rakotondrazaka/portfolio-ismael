@@ -53,8 +53,10 @@ const { isMobile, openMobile, setOpenMobile, state } = useSidebar();
       }"
     >
       <SheetHeader class="sr-only">
-        <SheetTitle>Sidebar</SheetTitle>
-        <SheetDescription>Displays the mobile sidebar.</SheetDescription>
+        <SheetTitle>{{ $t('common.sidebar.title') }}</SheetTitle>
+        <SheetDescription>{{
+          $t('common.sidebar.description')
+        }}</SheetDescription>
       </SheetHeader>
       <div class="flex h-full w-full flex-col">
         <slot />

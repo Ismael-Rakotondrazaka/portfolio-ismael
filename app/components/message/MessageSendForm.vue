@@ -24,6 +24,7 @@ import {
   InputGroupText,
   InputGroupTextarea,
 } from '@/components/ui/input-group';
+import { MESSAGE_CONTENT_MAX_LENGTH } from '#shared/utils/schemas/messages/storeMessage';
 
 const { t } = useI18n({
   useScope: 'global',
@@ -137,21 +138,6 @@ const createMessageHandler = handleSubmit(async values => {
             </Field>
           </VeeField>
 
-          <!-- <VeeField v-slot="{ field, errors }" name="phoneNumber">
-            <Field :data-invalid="!!errors.length">
-              <FieldLabel for="phoneNumber">
-                {{ $t('messages.store.form.phoneNumber.label') }}
-              </FieldLabel>
-              <Input
-                id="phoneNumber"
-                v-bind="field"
-                :placeholder="$t('messages.store.form.phoneNumber.placeholder')"
-                :aria-invalid="!!errors.length"
-              />
-              <FieldError v-if="errors.length" :errors="errors" />
-            </Field>
-          </VeeField> -->
-
           <VeeField v-slot="{ field, errors }" name="phoneNumber">
             <Field :data-invalid="!!errors.length">
               <FieldLabel for="phoneNumber">
@@ -182,7 +168,12 @@ const createMessageHandler = handleSubmit(async values => {
                 />
                 <InputGroupAddon align="block-end">
                   <InputGroupText class="tabular-nums">
-                    {{ field.value?.length || 0 }}/20000 char
+                    {{
+                      $t('messages.store.form.content.counter', {
+                        count: field.value?.length || 0,
+                        max: MESSAGE_CONTENT_MAX_LENGTH,
+                      })
+                    }}
                   </InputGroupText>
                 </InputGroupAddon>
               </InputGroup>
