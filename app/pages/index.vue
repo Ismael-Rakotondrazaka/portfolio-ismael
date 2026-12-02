@@ -15,8 +15,12 @@
 </template>
 
 <script lang="ts" setup>
-definePageMeta({
-  title: 'RAKOTONDRAZAKA Fitia Ismael',
+const { t } = useI18n({ useScope: 'global' });
+
+// The title already contains the name, so skip the "| site name" template.
+useHead({
+  title: () => t('seo.title'),
+  titleTemplate: '%s',
 });
 </script>
 

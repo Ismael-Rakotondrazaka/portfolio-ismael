@@ -127,21 +127,22 @@ export default defineNuxtConfig({
 
   schemaOrg: {
     identity: {
-      description:
-        'Développeur Full-Stack spécialisé en applications web et mobile modernes et scalables',
+      address: {
+        '@type': 'PostalAddress',
+        addressCountry: 'MG',
+        addressLocality: 'Antananarivo',
+      },
       email: 'contact@ismaelrakoto.com',
       image: '/images/profiles/profile-circle-150x150.png',
-      name: 'RAKOTONDRAZAKA Fitia Ismael',
+      jobTitle: 'Full-Stack Developer',
+      knowsLanguage: ['mg', 'fr', 'en'],
+      name: 'Ismael RAKOTONDRAZAKA',
       sameAs: [
         'https://www.linkedin.com/in/ismael-rakotondrazaka',
-        'https://www.github.com/Ismael-Rakotondrazaka',
-        'https://www.facebook.com/ismaelrakotondrazaka',
-        'mailto:contact@ismaelrakoto.com',
-        'tel:+261 34 92 989 78',
+        'https://github.com/Ismael-Rakotondrazaka',
       ],
-      telephone: '+261 34 92 989 78',
+      telephone: '+261349298978',
       type: 'Person',
-      url: 'https://ismaelrakoto.com',
     },
   },
 
@@ -221,10 +222,8 @@ export default defineNuxtConfig({
 
   site: {
     defaultLocale: 'fr',
-    description:
-      'Développeur Full-Stack spécialisé en applications web et mobile modernes et scalables',
     indexable: true,
-    name: 'Portfolio',
+    name: 'Ismael RAKOTONDRAZAKA',
   },
 
   sitemap: {

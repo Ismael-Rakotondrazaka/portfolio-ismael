@@ -13,13 +13,19 @@ import 'vue-sonner/style.css';
 
 import { Toaster } from '@/components/ui/sonner';
 
+const { t } = useI18n({ useScope: 'global' });
+
+const title = () => t('seo.title');
+const description = () => t('nuxtSiteConfig.description');
+
 useSeoMeta({
+  ogDescription: description,
   ogImage: '/card-rakotondrazaka-fitia-ismael.png',
+  ogTitle: title,
   twitterCard: 'summary',
-  twitterDescription:
-    'RAKOTONDRAZAKA Fitia Ismael, un développeur professionnel',
+  twitterDescription: description,
   twitterImage: '/images/profiles/profile-circle-150x150.png',
-  twitterTitle: 'RAKOTONDRAZAKA Fitia Ismael',
+  twitterTitle: title,
 });
 
 useHead({

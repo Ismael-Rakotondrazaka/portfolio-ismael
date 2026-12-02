@@ -289,7 +289,10 @@
     "language": "Changer de langue"
   },
   "nuxtSiteConfig": {
-    "name": "Portfolio",
-    "description": "Développeur Full-Stack spécialisé en applications web et mobile modernes et scalables"
+    "name": "Ismael RAKOTONDRAZAKA",
+    "description": "Développeur Full-Stack à Antananarivo, Madagascar. Je crée des applications web en TypeScript, Vue/Nuxt et React/Next.js. Télétravail, mobilité internationale."
+  },
+  "seo": {
+    "title": "Ismael RAKOTONDRAZAKA – Développeur Full-Stack"
   }
 }
