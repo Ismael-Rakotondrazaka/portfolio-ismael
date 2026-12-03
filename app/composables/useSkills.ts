@@ -15,6 +15,7 @@ export const useSkills = () => {
 
   const languages = computed<SpokenLanguage[]>(() =>
     (tm('skills.languages.list') as SpokenLanguage[]).map(language => ({
+      country: rt(language.country),
       level: rt(language.level),
       name: rt(language.name),
     }))

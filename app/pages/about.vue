@@ -34,13 +34,16 @@
         <li
           v-for="language in languages"
           :key="language.name"
-          class="bg-card rounded-lg border p-4"
+          class="bg-card flex items-center gap-3 rounded-lg border p-4"
         >
-          <span class="text-foreground block font-semibold">
-            {{ language.name }}
-          </span>
-          <span class="text-muted-foreground block text-sm">
-            {{ language.level }}
+          <FlagComponent :country="language.country" />
+          <span>
+            <span class="text-foreground block font-semibold">
+              {{ language.name }}
+            </span>
+            <span class="text-muted-foreground block text-sm">
+              {{ language.level }}
+            </span>
           </span>
         </li>
       </ul>

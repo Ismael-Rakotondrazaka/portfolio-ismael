@@ -24,7 +24,12 @@
 
         <CardContent>
           <ul class="space-y-1.5 text-base">
-            <li v-for="language in languages" :key="language.name">
+            <li
+              v-for="language in languages"
+              :key="language.name"
+              class="flex items-center gap-2"
+            >
+              <FlagComponent :country="language.country" />
               <span class="font-semibold">{{ language.name }}</span>
               <span class="text-muted-foreground"> – {{ language.level }}</span>
             </li>

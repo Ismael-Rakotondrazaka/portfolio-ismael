@@ -48,15 +48,18 @@
       "list": [
         {
           "name": "Malagasy",
-          "level": "Native"
+          "level": "Native",
+          "country": "MG"
         },
         {
           "name": "French",
-          "level": "Fluent"
+          "level": "Fluent",
+          "country": "FR"
         },
         {
           "name": "English",
-          "level": "Professional"
+          "level": "Professional",
+          "country": "GB"
         }
       ]
     }

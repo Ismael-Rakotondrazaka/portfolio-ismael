@@ -39,15 +39,18 @@
       "list": [
         {
           "name": "Malgache",
-          "level": "Langue maternelle"
+          "level": "Langue maternelle",
+          "country": "MG"
         },
         {
           "name": "Français",
-          "level": "Courant"
+          "level": "Courant",
+          "country": "FR"
         },
         {
           "name": "Anglais",
-          "level": "Niveau professionnel"
+          "level": "Niveau professionnel",
+          "country": "GB"
         }
       ]
     }

@@ -4,6 +4,8 @@ export interface SkillGroup {
 }
 
 export interface SpokenLanguage {
+  /** ISO country code of the flag shown next to the language. */
+  country: string;
   level: string;
   name: string;
 }
