@@ -142,7 +142,7 @@
       "label": "{count} project | {count} projects",
       "lead": "Products taken from idea to launch. For each one: the need, what I built, and the code.",
       "seo": {
-        "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: web apps built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
+        "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: web apps taken from idea to launch, built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
       }
     },
     "detail": {
@@ -243,7 +243,7 @@
       },
       "current": "Current",
       "seo": {
-        "description": "Experience and education of Ismael RAKOTONDRAZAKA, Full-Stack Developer: freelance work, client projects and degrees."
+        "description": "Career of Ismael RAKOTONDRAZAKA, Full-Stack Developer in Antananarivo: web and mobile products for startups, freelance work and a software engineering degree."
       },
       "title": "Career",
       "filters": {
@@ -370,7 +370,7 @@
     },
     "seo": {
       "title": "Contact",
-      "description": "Contact Ismael RAKOTONDRAZAKA, Full-Stack Developer, about a role or a project: form, email, phone, LinkedIn or GitHub."
+      "description": "Contact Ismael RAKOTONDRAZAKA, Full-Stack Developer, about a role or a project. Reply within 24 hours, by form, email, phone or LinkedIn."
     }
   },
   "footer": {

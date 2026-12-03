@@ -136,7 +136,7 @@
       "label": "{count} projet | {count} projets",
       "lead": "Des produits menés de l'idée à la mise en ligne. Pour chacun : le besoin, ce que j'ai construit et le code.",
       "seo": {
-        "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : applications web en TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
+        "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : des applications web menées de l'idée à la mise en ligne, avec TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
       }
     },
     "detail": {
@@ -237,7 +237,7 @@
       },
       "current": "En cours",
       "seo": {
-        "description": "Parcours et formation d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : missions freelance, projets clients et diplômes."
+        "description": "Parcours d'Ismael RAKOTONDRAZAKA, développeur Full-Stack à Antananarivo : produits web et mobiles pour des startups, missions freelance et formation en génie logiciel."
       },
       "title": "Parcours",
       "filters": {
@@ -370,7 +370,7 @@
     },
     "seo": {
       "title": "Contact",
-      "description": "Contactez Ismael RAKOTONDRAZAKA, développeur Full-Stack, pour un poste ou un projet : formulaire, e-mail, téléphone, LinkedIn ou GitHub."
+      "description": "Contactez Ismael RAKOTONDRAZAKA, développeur Full-Stack, pour un poste ou un projet. Réponse sous 24 heures, par formulaire, e-mail, téléphone ou LinkedIn."
     }
   },
   "footer": {
