@@ -303,5 +303,28 @@
   },
   "seo": {
     "title": "Ismael RAKOTONDRAZAKA – Développeur Full-Stack"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Écrivez-moi pour un poste ou un projet. Utilisez le formulaire, ou contactez-moi directement par e-mail, téléphone, LinkedIn ou GitHub.",
+    "channels": {
+      "title": "Autres moyens de me joindre",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "website": "Site web"
+    },
+    "band": {
+      "title": "Un poste ou un projet en tête ?",
+      "text": "Envoyez-moi un message, je réponds sous 24 heures."
+    },
+    "seo": {
+      "title": "Contact",
+      "description": "Contactez Ismael RAKOTONDRAZAKA, développeur Full-Stack, pour un poste ou un projet : formulaire, e-mail, téléphone, LinkedIn ou GitHub."
+    }
+  },
+  "footer": {
+    "legal": "Mentions légales"
   }
 }

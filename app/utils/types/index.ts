@@ -1,3 +1,4 @@
+export * from './contacts';
 export * from './cvFiles';
 export * from './educations';
 export * from './experiences';

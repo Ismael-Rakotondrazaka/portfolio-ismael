@@ -11,6 +11,8 @@
     <AboutSection />
 
     <EducationSection />
+
+    <ContactBand />
   </div>
 </template>
 

@@ -122,8 +122,11 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/': { prerender: true },
+    '/contact': { prerender: true },
     '/en': { prerender: true },
+    '/en/contact': { prerender: true },
     '/fr': { prerender: true },
+    '/fr/contact': { prerender: true },
   },
 
   runtimeConfig: {

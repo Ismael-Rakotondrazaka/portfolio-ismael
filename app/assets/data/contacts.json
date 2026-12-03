@@ -3,30 +3,35 @@
     "id": "website",
     "text": "www.ismaelrakoto.com",
     "icon": "mdi:web",
-    "href": "https://www.ismaelrakoto.com"
+    "href": "https://www.ismaelrakoto.com",
+    "external": true
   },
   {
     "id": "github",
     "text": "Ismael-Rakotondrazaka",
     "icon": "mdi:github-box",
-    "href": "https://github.com/Ismael-Rakotondrazaka"
+    "href": "https://github.com/Ismael-Rakotondrazaka",
+    "external": true
   },
   {
     "id": "linkedin",
     "text": "Ismael RAKOTONDRAZAKA",
     "icon": "mdi:linkedin",
-    "href": "https://www.linkedin.com/in/ismael-rakotondrazaka"
+    "href": "https://www.linkedin.com/in/ismael-rakotondrazaka",
+    "external": true
   },
   {
     "id": "email",
     "text": "contact@ismaelrakoto.com",
     "icon": "mdi:email-box",
-    "href": "mailto:contact@ismaelrakoto.com"
+    "href": "mailto:contact@ismaelrakoto.com",
+    "external": false
   },
   {
     "id": "phone",
     "text": "+261 34 92 989 78",
     "icon": "internal:phone-square",
-    "href": "tel:+261349298978"
+    "href": "tel:+261349298978",
+    "external": false
   }
 ]

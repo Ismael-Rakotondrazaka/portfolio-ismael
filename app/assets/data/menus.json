@@ -16,7 +16,7 @@
   },
   {
     "id": "contact",
-    "to": { "name": "index", "hash": "#contact" },
+    "to": { "name": "contact" },
     "textKey": "header.contact"
   }
 ]
