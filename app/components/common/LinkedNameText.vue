@@ -4,8 +4,9 @@
     :to="website"
     target="_blank"
     :external="true"
-    class="text-primary font-semibold underline-offset-4 hover:underline"
+    class="text-primary inline-flex items-center gap-1 font-semibold underline-offset-4 hover:underline"
   >
+    <Icon name="mdi:web" size="1em" class="shrink-0" aria-hidden="true" />
     {{ name }}
   </NuxtLink>
   <span v-else class="font-semibold">{{ name }}</span>
