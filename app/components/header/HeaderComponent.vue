@@ -5,7 +5,7 @@
     >
       <NuxtLinkLocale
         :to="{ name: 'index' }"
-        class="text-foreground flex items-center gap-2 font-bold tracking-tight"
+        class="text-primary flex items-center gap-2 font-bold tracking-tight"
       >
         <Icon name="internal:logo-ismael" size="1.75rem" aria-hidden="true" />
         <span>{{ $t('author.fullName') }}</span>
