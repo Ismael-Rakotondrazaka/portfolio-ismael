@@ -1,7 +1,7 @@
 <template>
   <li>
     <Card class="overflow-hidden py-0">
-      <div class="grid gap-0 lg:grid-cols-[2fr_3fr]">
+      <div class="grid gap-0 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
         <div class="bg-muted border-b lg:border-r lg:border-b-0">
           <img
             v-if="image && imageSizes"
@@ -11,7 +11,7 @@
             :sizes="imageSizes.sizes"
             :alt="image.alt"
           />
-          <ImagePlaceholder v-else class="h-full" />
+          <ImagePlaceholder v-else class="lg:aspect-auto lg:h-full" />
         </div>
 
         <div class="flex flex-col gap-4 p-6 md:p-8">
