@@ -17,7 +17,7 @@
             <NuxtLinkLocale
               :to="item.to"
               :aria-current="item.active ? 'page' : undefined"
-              class="hover:text-foreground relative inline-flex h-16 items-center px-3 text-sm font-medium transition-colors"
+              class="hover:text-primary relative inline-flex h-16 items-center px-3 text-sm font-medium transition-colors"
               :class="
                 item.active
                   ? 'text-primary after:bg-primary after:absolute after:inset-x-3 after:bottom-0 after:h-0.5'
@@ -61,7 +61,7 @@
                   <NuxtLinkLocale
                     :to="item.to"
                     :aria-current="item.active ? 'page' : undefined"
-                    class="block rounded-md py-2 text-lg font-semibold"
+                    class="hover:text-primary block rounded-md py-2 text-lg font-semibold"
                     :class="item.active ? 'text-primary' : 'text-foreground'"
                     data-track="nav_section_clicked"
                     :data-track-section="item.id"
