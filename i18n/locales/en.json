@@ -225,30 +225,41 @@
         "redesign": "Redesigned and deployed the Viseo Group and Oceantrade websites in a team of two developers."
       }
     },
-    "highlightRole": "Role:"
+    "highlightRole": "Role:",
+    "page": {
+      "lead": "My work as a developer and my education, newest first.",
+      "kinds": {
+        "work": "Work",
+        "education": "Education"
+      },
+      "current": "Current",
+      "seo": {
+        "description": "Experience and education of Ismael RAKOTONDRAZAKA, Full-Stack Developer: freelance work, client projects and degrees."
+      }
+    }
   },
   "educations": {
     "title": "Education",
-    "list": [
-      {
+    "items": {
+      "master": {
         "title": "Professional Master's degree",
         "description": "Software Engineering and Databases",
         "location": "École Nationale d'Informatique - University of Fianarantsoa",
         "period": "2024 – 2026"
       },
-      {
+      "licence": {
         "title": "Professional Bachelor's degree (Licence)",
         "description": "Software Engineering and Databases, mention \"Très Bien\"",
         "location": "École Nationale d'Informatique - University of Fianarantsoa",
         "period": "2021 – 2024"
       },
-      {
+      "baccalaureate": {
         "title": "Baccalauréat (high school diploma)",
         "description": "Series C (Mathematics and Physics)",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
-    ]
+    }
   },
   "errors": {
     "default": "Something is not working properly. Please try again.",

@@ -7,7 +7,9 @@
     </div>
 
     <div class="space-y-3">
-      <h4 class="text-foreground text-lg font-bold">{{ name }}</h4>
+      <component :is="headingTag" class="text-foreground text-lg font-bold">
+        <LinkedNameText :name="name" :website="website" />
+      </component>
 
       <p class="text-foreground/90">{{ context }}</p>
 
@@ -30,5 +32,8 @@
 <script lang="ts" setup>
 import type { ExperienceHighlight } from '~/utils/types/experiences';
 
-defineProps<ExperienceHighlight>();
+withDefaults(
+  defineProps<{ headingTag?: 'h3' | 'h4' } & ExperienceHighlight>(),
+  { headingTag: 'h4' }
+);
 </script>

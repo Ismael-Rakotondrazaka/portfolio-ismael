@@ -6,7 +6,7 @@
   },
   {
     "id": "experience",
-    "to": { "name": "index", "hash": "#experience" },
+    "to": { "name": "experience" },
     "textKey": "header.experience"
   },
   {

@@ -5,3 +5,4 @@ export * from './experiences';
 export * from './menus';
 export * from './projects';
 export * from './skills';
+export * from './timeline';

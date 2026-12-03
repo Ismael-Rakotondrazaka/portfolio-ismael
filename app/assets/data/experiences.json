@@ -1,5 +1,8 @@
 [
   {
+    "id": "gando",
+    "start": "2026-09",
+    "end": null,
     "company": {
       "name": "Gando Solutions",
       "website": "https://gando.app"
@@ -34,6 +37,9 @@
     ]
   },
   {
+    "id": "elano",
+    "start": "2025-09",
+    "end": "2026-06",
     "company": {
       "name": "Elano Tech"
     },
@@ -93,7 +99,8 @@
           "PostgreSQL",
           "Deno",
           "Stripe"
-        ]
+        ],
+        "website": "https://kyol-group.com"
       },
       {
         "name": "experiences.elano.highlights.proKid.name",
@@ -116,6 +123,9 @@
     ]
   },
   {
+    "id": "mit",
+    "start": "2024-09",
+    "end": "2025-03",
     "company": {
       "name": "Malagasy Innovative Teachers"
     },
@@ -160,6 +170,9 @@
     ]
   },
   {
+    "id": "oceantrade",
+    "start": "2023-09",
+    "end": "2023-12",
     "company": {
       "name": "Viseo, Oceantrade",
       "website": "https://oceantrade.mg"

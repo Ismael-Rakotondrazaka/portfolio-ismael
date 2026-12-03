@@ -219,30 +219,41 @@
         "redesign": "Refonte et déploiement des sites web du groupe Viseo et d'Oceantrade au sein d'une équipe de deux développeurs."
       }
     },
-    "highlightRole": "Rôle :"
+    "highlightRole": "Rôle :",
+    "page": {
+      "lead": "Mon parcours de développeur et ma formation, du plus récent au plus ancien.",
+      "kinds": {
+        "work": "Expérience",
+        "education": "Formation"
+      },
+      "current": "En cours",
+      "seo": {
+        "description": "Parcours et formation d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : missions freelance, projets clients et diplômes."
+      }
+    }
   },
   "educations": {
     "title": "Formation",
-    "list": [
-      {
+    "items": {
+      "master": {
         "title": "Master professionnel",
         "description": "Parcours Génie Logiciel et Base de Données",
         "location": "École Nationale d'Informatique - Université de Fianarantsoa",
         "period": "2024 – 2026"
       },
-      {
+      "licence": {
         "title": "Licence professionnelle",
         "description": "Parcours Génie Logiciel et Base de Données, mention \"Très Bien\"",
         "location": "École Nationale d'Informatique - Université de Fianarantsoa",
         "period": "2021 – 2024"
       },
-      {
+      "baccalaureate": {
         "title": "Baccalauréat",
         "description": "Série C (mathématiques et physique)",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
-    ]
+    }
   },
   "about": {
     "title": "À propos",

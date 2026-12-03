@@ -27,11 +27,16 @@
 <script lang="ts" setup>
 import type { Education } from '~/utils/types/educations';
 
-withDefaults(defineProps<Education>(), {
-  description: null,
-  location: null,
-  period: null,
-});
+withDefaults(
+  defineProps<
+    Pick<Education, 'description' | 'location' | 'period' | 'title'>
+  >(),
+  {
+    description: null,
+    location: null,
+    period: null,
+  }
+);
 </script>
 
 <style scoped></style>
