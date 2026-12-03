@@ -38,10 +38,20 @@
           class="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-sm font-medium"
         >
           <span
+            class="inline-flex items-center gap-1.5"
             :class="
               entry.kind === 'work' ? 'text-primary' : 'text-muted-foreground'
             "
           >
+            <Icon
+              :name="
+                entry.kind === 'work'
+                  ? 'mdi:briefcase-outline'
+                  : 'mdi:school-outline'
+              "
+              size="1rem"
+              aria-hidden="true"
+            />
             {{ $t(`experiences.page.kinds.${entry.kind}`) }}
           </span>
           <span
