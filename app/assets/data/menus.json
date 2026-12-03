@@ -10,9 +10,9 @@
     "textKey": "header.career"
   },
   {
-    "id": "about",
-    "to": { "name": "about" },
-    "textKey": "header.about"
+    "id": "skills",
+    "to": { "name": "skills" },
+    "textKey": "header.skills"
   },
   {
     "id": "contact",
