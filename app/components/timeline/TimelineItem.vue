@@ -25,7 +25,18 @@
       }"
     >
       <CardHeader class="gap-1.5">
-        <p class="flex items-center gap-3 text-sm font-medium">
+        <h2 class="text-foreground text-xl font-bold tracking-tight">
+          {{ entry.title }}
+        </h2>
+        <p class="text-base">
+          <LinkedNameText v-bind="entry.organisation" />
+          <span v-if="entry.location" class="text-muted-foreground">
+            · {{ entry.location }}
+          </span>
+        </p>
+        <CardAction
+          class="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-sm font-medium"
+        >
           <span
             :class="
               entry.kind === 'work' ? 'text-primary' : 'text-muted-foreground'
@@ -43,16 +54,7 @@
             />
             {{ $t('experiences.page.current') }}
           </span>
-        </p>
-        <h2 class="text-foreground text-xl font-bold tracking-tight">
-          {{ entry.title }}
-        </h2>
-        <p class="text-base">
-          <LinkedNameText v-bind="entry.organisation" />
-          <span v-if="entry.location" class="text-muted-foreground">
-            · {{ entry.location }}
-          </span>
-        </p>
+        </CardAction>
       </CardHeader>
 
       <CardContent
