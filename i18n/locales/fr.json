@@ -2,8 +2,8 @@
   "author": {
     "fullName": "Ismael RAKOTONDRAZAKA",
     "status": "Développeur Full-Stack",
-    "pitch": "Je conçois et mets en production des applications web avec TypeScript, Vue/Nuxt et React/Next.js.",
-    "availability": "Antananarivo, Madagascar (UTC+3) · Télétravail, ouvert à la mobilité internationale · Ouvert à de nouvelles opportunités et missions"
+    "pitch": "Je transforme des besoins métier en applications fiables, de l'idée à la mise en ligne.",
+    "availability": "Antananarivo, Madagascar (UTC+3) · Télétravail ou mobilité internationale · Ouvert à un poste ou à une mission freelance"
   },
   "welcome": {
     "greeting": "Bonjour, je suis",
@@ -55,7 +55,7 @@
       ]
     },
     "page": {
-      "lead": "Les langages, frameworks et outils que j'utilise, regroupés par domaine, et les langues que je parle.",
+      "lead": "Les outils avec lesquels je mène une application de l'idée à la mise en ligne, et les langues dans lesquelles je travaille.",
       "seo": {
         "description": "Compétences d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : TypeScript, Vue/Nuxt, React/Next.js, Node.js, bases de données, DevOps et langues."
       }
@@ -73,7 +73,7 @@
     },
     "openMind": {
       "name": "OpenMind",
-      "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir.",
+      "description": "Une plateforme de blog complète, que j'ai conçue, développée, déployée et que je maintiens seul : notifications en temps réel, envoi d'images sécurisé, livraison continue.",
       "imgAlt": "Page d'un article OpenMind avec son auteur, ses mots-clés, sa photo de couverture, ses réactions et son nombre de commentaires",
       "bullets": {
         "notifications": "Les notifications passent par une file d'attente en base de données, traitée chaque minute, puis sont envoyées par WebSocket.",
@@ -83,7 +83,7 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "Une plateforme de gestion des logements universitaires : candidatures, renouvellements de contrat et demandes de maintenance.",
+      "description": "Les candidatures, renouvellements de contrat et demandes de maintenance d'une résidence universitaire, réunis dans un seul outil à la place du papier. Chaque étape est contrôlée et tracée.",
       "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
       "bullets": {
         "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
@@ -93,7 +93,7 @@
     },
     "smallOffices": {
       "name": "Small Offices",
-      "description": "Une plateforme pour trouver et louer des bureaux, avec une page de recherche, une carte et un espace d'administration.",
+      "description": "Une plateforme de location de bureaux complète, réalisée seul : recherche avec carte et arrondissements de Paris, demandes de contact, espace d'administration, le tout couvert par des tests.",
       "bullets": {
         "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
         "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",
@@ -102,7 +102,7 @@
     },
     "portfolio": {
       "name": "Ce portfolio",
-      "description": "Le site que vous consultez, développé avec Nuxt et prérendu en français et en anglais.",
+      "description": "Ce site, construit et exploité comme un vrai produit : bilingue et prérendu, validation partagée entre le formulaire et le serveur, suivi des erreurs, déploiement automatique sur mon serveur.",
       "bullets": {
         "validation": "Le formulaire de contact partage ses schémas Zod entre le client et le serveur.",
         "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
@@ -112,7 +112,7 @@
     },
     "miChat": {
       "name": "Mi-Chat",
-      "description": "Une application de messagerie instantanée : textes, images, vidéos, demandes d'amis et discussions de groupe.",
+      "description": "Une messagerie en temps réel : discussions privées et de groupe, textes, images et vidéos, demandes d'amis. La présence en ligne suit chaque onglet ouvert, et les sessions sont protégées contre le vol de jeton.",
       "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
       "bullets": {
         "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
@@ -121,7 +121,7 @@
     },
     "agendapp": {
       "name": "Agendapp",
-      "description": "Un calendrier pour planifier des événements, avec des statistiques mensuelles et annuelles.",
+      "description": "Un agenda pour planifier ses événements, mis à jour en temps réel, avec des statistiques mensuelles et annuelles sur les événements terminés ou manqués. L'authentification et l'API sont couvertes par des tests.",
       "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
       "bullets": {
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
@@ -134,7 +134,7 @@
     },
     "page": {
       "label": "{count} projet | {count} projets",
-      "lead": "Projets personnels, universitaires et en solo. Chaque page explique ce que j'ai construit, avec un lien vers le code.",
+      "lead": "Des produits menés de l'idée à la mise en ligne. Pour chacun : le besoin, ce que j'ai construit et le code.",
       "seo": {
         "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : applications web en TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
       }
@@ -230,7 +230,7 @@
     },
     "highlightRole": "Rôle :",
     "page": {
-      "lead": "Mon parcours de développeur et ma formation, du plus récent au plus ancien.",
+      "lead": "Des missions où je livre des applications de bout en bout, et une formation en génie logiciel et bases de données.",
       "kinds": {
         "work": "Expérience",
         "education": "Formation"
@@ -273,9 +273,9 @@
   },
   "about": {
     "title": "À propos",
-    "p1": "Je suis développeur full-stack, basé à Antananarivo, à Madagascar. Je travaille actuellement en freelance pour Gando Solutions, sur une plateforme de cautions et de paiements.",
-    "p2": "J'ai réalisé seul une plateforme de formation pour enseignants, de la conception au déploiement. J'ai aussi travaillé sur des produits web et mobiles pour des startups, dont une application disponible sur l'App Store et Google Play. J'utilise surtout TypeScript avec Vue/Nuxt et React/Next.js, et je prends aussi en charge les bases de données et le déploiement.",
-    "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Si vous avez un projet ou un poste à proposer, écrivez-moi."
+    "p1": "Je suis développeur full-stack à Antananarivo. Ce qui m'importe : livrer une application qui fonctionne, puis faire en sorte qu'elle continue de fonctionner.",
+    "p2": "J'ai conçu et livré seul une plateforme de formation pour enseignants, de la conception au déploiement, puis j'ai formé ses administrateurs. Pour des startups, j'ai développé des produits web et mobiles, dont une application disponible sur l'App Store et Google Play.",
+    "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Vous avez un poste ou un projet ? Écrivez-moi."
   },
   "errors": {
     "default": "Quelque chose ne fonctionne pas correctement. Veuillez réessayer.",
@@ -348,14 +348,14 @@
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",
-    "description": "Développeur Full-Stack à Antananarivo, Madagascar. Je crée des applications web en TypeScript, Vue/Nuxt et React/Next.js. Télétravail, mobilité internationale."
+    "description": "Développeur Full-Stack à Antananarivo. Je transforme des besoins métier en applications fiables, de l'idée à la mise en ligne. Télétravail ou mobilité internationale."
   },
   "seo": {
     "title": "Ismael RAKOTONDRAZAKA – Développeur Full-Stack"
   },
   "contact": {
     "title": "Contact",
-    "lead": "Écrivez-moi pour un poste ou un projet. Utilisez le formulaire, ou contactez-moi directement par e-mail, téléphone, LinkedIn ou GitHub.",
+    "lead": "Un poste ou un projet ? Décrivez-le-moi ici, je réponds sous 24 heures. Vous pouvez aussi m'écrire par e-mail, par téléphone ou sur LinkedIn.",
     "channels": {
       "title": "Autres moyens de me joindre",
       "email": "E-mail",

@@ -2,8 +2,8 @@
   "author": {
     "fullName": "Ismael RAKOTONDRAZAKA",
     "status": "Full-Stack Developer",
-    "pitch": "I build and ship web apps end to end with TypeScript, Vue/Nuxt and React/Next.js.",
-    "availability": "Antananarivo, Madagascar (UTC+3) · Remote, open to relocation · Open to new opportunities and missions"
+    "pitch": "I turn business needs into reliable apps, from idea to launch.",
+    "availability": "Antananarivo, Madagascar (UTC+3) · Remote or relocation · Open to a full-time role or a freelance project"
   },
   "header": {
     "projects": "Projects",
@@ -27,9 +27,9 @@
   },
   "about": {
     "title": "About",
-    "p1": "I'm a full-stack developer based in Antananarivo, Madagascar. I currently freelance for Gando Solutions, working on a deposit and payment platform.",
-    "p2": "I built a training platform for teachers on my own, from design to deployment. I have also worked on web and mobile products for startups, including an app available on the App Store and Google Play. I mostly use TypeScript with Vue/Nuxt and React/Next.js, and I also handle databases and deployment.",
-    "p3": "I'm open to full-stack roles, remote or with relocation, and to freelance projects. If you have a project or a position in mind, write to me."
+    "p1": "I'm a full-stack developer in Antananarivo. What matters to me: shipping an app that works, then keeping it working.",
+    "p2": "I designed and shipped a training platform for teachers on my own, from design to deployment, then trained its administrators. For startups, I built web and mobile products, including an app available on the App Store and Google Play.",
+    "p3": "I'm open to a full-stack role, remote or with relocation, and to freelance projects. Have a role or a project? Write to me."
   },
   "skills": {
     "title": "Skills",
@@ -61,7 +61,7 @@
       ]
     },
     "page": {
-      "lead": "The languages, frameworks and tools I use, grouped by area, and the languages I speak.",
+      "lead": "The tools I use to take an app from idea to launch, and the languages I work in.",
       "seo": {
         "description": "Skills of Ismael RAKOTONDRAZAKA, Full-Stack Developer: TypeScript, Vue/Nuxt, React/Next.js, Node.js, databases, DevOps and spoken languages."
       }
@@ -79,7 +79,7 @@
     },
     "openMind": {
       "name": "OpenMind",
-      "description": "A blogging platform to write, save, comment on and react to articles.",
+      "description": "A complete blogging platform I designed, built, deployed and still run on my own: real-time notifications, secure image uploads, continuous delivery.",
       "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
       "bullets": {
         "notifications": "Notifications go through a database queue, processed every minute and sent over WebSocket.",
@@ -89,7 +89,7 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "A campus housing platform for applications, contract renewals and maintenance requests.",
+      "description": "Applications, contract renewals and maintenance requests for university housing, in one tool instead of paper. Every step is checked and logged.",
       "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
       "bullets": {
         "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
@@ -99,7 +99,7 @@
     },
     "smallOffices": {
       "name": "Small Offices",
-      "description": "A platform to find and rent office space, with a search page, a map and an admin area.",
+      "description": "A complete office rental platform, built solo: search with a map and Paris districts, contact requests and an admin area, all covered by tests.",
       "bullets": {
         "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
         "geo": "Finds the Paris district of an office from its coordinates.",
@@ -108,7 +108,7 @@
     },
     "portfolio": {
       "name": "This portfolio",
-      "description": "The site you are reading, built with Nuxt and prerendered in French and English.",
+      "description": "This site, built and run like a real product: bilingual and prerendered, validation shared between form and server, error tracking, automatic deployment to my own server.",
       "bullets": {
         "validation": "The contact form shares its Zod schemas between client and server.",
         "operations": "Structured logging, Sentry error monitoring and a Content Security Policy.",
@@ -118,7 +118,7 @@
     },
     "miChat": {
       "name": "Mi-Chat",
-      "description": "An instant messaging app with text, images, videos, friend requests and group chats.",
+      "description": "A real-time messaging app: private and group chats, text, images and video, friend requests. Online presence follows every open tab, and sessions are protected against token theft.",
       "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
       "bullets": {
         "tokens": "Reusing a rotated refresh token revokes every session of that user.",
@@ -127,7 +127,7 @@
     },
     "agendapp": {
       "name": "Agendapp",
-      "description": "A calendar to plan events, with monthly and yearly statistics.",
+      "description": "A calendar to plan your events, updated in real time, with monthly and yearly statistics on completed and missed events. Authentication and the API are covered by tests.",
       "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
       "bullets": {
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
@@ -140,7 +140,7 @@
     },
     "page": {
       "label": "{count} project | {count} projects",
-      "lead": "Personal, academic and solo projects. Each page explains what I built and links to the code.",
+      "lead": "Products taken from idea to launch. For each one: the need, what I built, and the code.",
       "seo": {
         "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: web apps built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
       }
@@ -236,7 +236,7 @@
     },
     "highlightRole": "Role:",
     "page": {
-      "lead": "My work as a developer and my education, newest first.",
+      "lead": "Roles where I deliver apps end to end, and a degree in software engineering and databases.",
       "kinds": {
         "work": "Work",
         "education": "Education"
@@ -348,14 +348,14 @@
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",
-    "description": "Full-Stack Developer in Antananarivo, Madagascar. I build and ship web apps with TypeScript, Vue/Nuxt and React/Next.js. Remote, open to relocation."
+    "description": "Full-Stack Developer in Antananarivo. I turn business needs into reliable apps, from idea to launch. Remote or relocation."
   },
   "seo": {
     "title": "Ismael RAKOTONDRAZAKA – Full-Stack Developer"
   },
   "contact": {
     "title": "Contact",
-    "lead": "Write to me about a role or a project. Use the form, or reach me directly by email, phone, LinkedIn or GitHub.",
+    "lead": "A role or a project? Tell me about it here, I reply within 24 hours. You can also reach me by email, phone or LinkedIn.",
     "channels": {
       "title": "Other ways to reach me",
       "email": "Email",
