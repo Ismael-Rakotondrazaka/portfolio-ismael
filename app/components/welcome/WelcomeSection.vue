@@ -31,8 +31,14 @@
         </p>
 
         <div class="mt-8 flex flex-wrap items-center gap-3">
-          <Button size="lg" @click="onContactClickHandler">
-            {{ $t('welcome.cta.text') }}
+          <Button as-child size="lg">
+            <NuxtLinkLocale
+              :to="{ name: 'contact' }"
+              data-track="contact_cta_clicked"
+              data-track-location="hero"
+            >
+              {{ $t('welcome.cta.text') }}
+            </NuxtLinkLocale>
           </Button>
 
           <CvDownloadButton v-if="cvUrl" :url="cvUrl" />
@@ -52,15 +58,6 @@
 
 <script lang="ts" setup>
 const cvUrl = useCvUrl();
-
-const onContactClickHandler = () => {
-  const element = document?.getElementById('contact');
-  if (element) {
-    element.scrollIntoView({
-      behavior: 'smooth',
-    });
-  }
-};
 </script>
 
 <style scoped></style>
