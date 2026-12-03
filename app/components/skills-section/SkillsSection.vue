@@ -36,26 +36,5 @@
 </template>
 
 <script lang="ts" setup>
-import rawSkillGroups from '~/assets/data/skills.json';
-import type { SkillGroup, SpokenLanguage } from '~/utils/types/skills';
-
-const { rt, t, tm } = useI18n({
-  useScope: 'global',
-});
-
-const skillGroupsData: SkillGroup[] = rawSkillGroups;
-
-const skillGroups = computed<SkillGroup[]>(() =>
-  skillGroupsData.map(group => ({
-    skills: group.skills,
-    title: t(group.title),
-  }))
-);
-
-const languages = computed<SpokenLanguage[]>(() =>
-  (tm('skills.languages.list') as SpokenLanguage[]).map(language => ({
-    level: rt(language.level),
-    name: rt(language.name),
-  }))
-);
+const { languages, skillGroups } = useSkills();
 </script>

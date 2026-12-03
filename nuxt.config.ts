@@ -8,6 +8,7 @@ const isDev = process.env.NODE_ENV === 'development';
 
 // Each path is prerendered in both locales; the default locale (fr) is also served unprefixed.
 const prerenderedPages = [
+  '/about',
   '/contact',
   '/career',
   '/projects',

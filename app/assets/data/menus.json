@@ -11,7 +11,7 @@
   },
   {
     "id": "about",
-    "to": { "name": "index", "hash": "#about" },
+    "to": { "name": "about" },
     "textKey": "header.about"
   },
   {
