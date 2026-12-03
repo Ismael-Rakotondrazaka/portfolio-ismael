@@ -5,9 +5,9 @@
     "textKey": "header.projects"
   },
   {
-    "id": "experience",
-    "to": { "name": "experience" },
-    "textKey": "header.experience"
+    "id": "career",
+    "to": { "name": "career" },
+    "textKey": "header.career"
   },
   {
     "id": "about",

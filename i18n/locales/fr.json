@@ -19,11 +19,11 @@
   "header": {
     "about": "À propos",
     "projects": "Projets",
-    "experience": "Expérience",
     "contact": "Contact",
     "menu": "Menu",
     "openMenu": "Ouvrir le menu",
-    "mainNav": "Navigation principale"
+    "mainNav": "Navigation principale",
+    "career": "Parcours"
   },
   "skills": {
     "title": "Compétences",
@@ -229,6 +229,13 @@
       "current": "En cours",
       "seo": {
         "description": "Parcours et formation d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : missions freelance, projets clients et diplômes."
+      },
+      "title": "Parcours",
+      "filters": {
+        "label": "Afficher les entrées",
+        "all": "Tout",
+        "work": "Expérience",
+        "education": "Formation"
       }
     }
   },

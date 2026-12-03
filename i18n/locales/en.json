@@ -8,11 +8,11 @@
   "header": {
     "about": "About",
     "projects": "Projects",
-    "experience": "Experience",
     "contact": "Contact",
     "menu": "Menu",
     "openMenu": "Open the menu",
-    "mainNav": "Main navigation"
+    "mainNav": "Main navigation",
+    "career": "Career"
   },
   "welcome": {
     "greeting": "Hi, I'm",
@@ -235,6 +235,13 @@
       "current": "Current",
       "seo": {
         "description": "Experience and education of Ismael RAKOTONDRAZAKA, Full-Stack Developer: freelance work, client projects and degrees."
+      },
+      "title": "Career",
+      "filters": {
+        "label": "Show entries",
+        "all": "All",
+        "work": "Work",
+        "education": "Education"
       }
     }
   },

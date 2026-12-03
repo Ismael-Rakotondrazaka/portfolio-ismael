@@ -9,23 +9,35 @@
         class="absolute top-7 -right-[calc(1rem+5px)] hidden size-2.5 rounded-full md:block"
         :class="
           entry.current
-            ? 'bg-primary ring-primary/20 ring-4'
-            : 'bg-background border-border border-2'
+            ? 'bg-green-600 ring-4 ring-green-600/20'
+            : entry.kind === 'work'
+              ? 'bg-primary'
+              : 'bg-background border-border border-2'
         "
       />
     </div>
 
-    <Card class="gap-4" :class="{ 'border-primary/30': entry.current }">
+    <Card
+      class="gap-4"
+      :class="{ 'border-primary/40 bg-primary/[0.04]': entry.kind === 'work' }"
+    >
       <CardHeader class="gap-1.5">
         <p class="flex items-center gap-3 text-sm font-medium">
-          <span class="text-muted-foreground">
+          <span
+            :class="
+              entry.kind === 'work' ? 'text-primary' : 'text-muted-foreground'
+            "
+          >
             {{ $t(`experiences.page.kinds.${entry.kind}`) }}
           </span>
           <span
             v-if="entry.current"
-            class="text-primary inline-flex items-center gap-1.5"
+            class="inline-flex items-center gap-1.5 text-green-700"
           >
-            <span class="bg-primary size-1.5 rounded-full" aria-hidden="true" />
+            <span
+              class="size-1.5 rounded-full bg-green-600"
+              aria-hidden="true"
+            />
             {{ $t('experiences.page.current') }}
           </span>
         </p>
