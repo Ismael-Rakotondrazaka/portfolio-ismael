@@ -19,7 +19,10 @@
 
     <Card
       class="gap-4"
-      :class="{ 'border-primary/40 bg-primary/[0.04]': entry.kind === 'work' }"
+      :class="{
+        'border-primary/40 from-primary/10 via-card to-card bg-linear-to-br':
+          entry.kind === 'work',
+      }"
     >
       <CardHeader class="gap-1.5">
         <p class="flex items-center gap-3 text-sm font-medium">
