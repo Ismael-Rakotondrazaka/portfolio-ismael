@@ -118,6 +118,28 @@
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
         "tests": "Des tests Jest couvrent les endpoints d'authentification, de tokens et d'événements."
       }
+    },
+    "allProjects": "Tous les projets",
+    "card": {
+      "cta": "Voir le projet"
+    },
+    "page": {
+      "label": "{count} projet | {count} projets",
+      "lead": "Projets personnels, universitaires et en solo. Chaque page explique ce que j'ai construit, avec un lien vers le code.",
+      "seo": {
+        "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : applications web en TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
+      }
+    },
+    "detail": {
+      "back": "Tous les projets",
+      "context": "Contexte",
+      "whatIDid": "Ce que j'ai fait",
+      "howItWorks": "Fonctionnement",
+      "result": "Résultat",
+      "screenshots": "Captures d'écran",
+      "previous": "Projet précédent",
+      "next": "Projet suivant",
+      "otherProjects": "Autres projets"
     }
   },
   "experiences": {

@@ -124,6 +124,28 @@
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
         "tests": "Jest tests cover the authentication, token and event endpoints."
       }
+    },
+    "allProjects": "All projects",
+    "card": {
+      "cta": "View the project"
+    },
+    "page": {
+      "label": "{count} project | {count} projects",
+      "lead": "Personal, academic and solo projects. Each page explains what I built and links to the code.",
+      "seo": {
+        "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: web apps built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
+      }
+    },
+    "detail": {
+      "back": "All projects",
+      "context": "Context",
+      "whatIDid": "What I did",
+      "howItWorks": "How it works",
+      "result": "Result",
+      "screenshots": "Screenshots",
+      "previous": "Previous project",
+      "next": "Next project",
+      "otherProjects": "Other projects"
     }
   },
   "experiences": {

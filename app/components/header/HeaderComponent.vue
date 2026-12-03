@@ -23,8 +23,8 @@
                   ? 'text-primary after:bg-primary after:absolute after:inset-x-3 after:bottom-0 after:h-0.5'
                   : 'text-muted-foreground'
               "
-              data-track="nav_section_clicked"
-              :data-track-section="item.id"
+              data-track="nav_link_clicked"
+              :data-track-link="item.id"
             >
               {{ item.label }}
             </NuxtLinkLocale>
@@ -63,8 +63,8 @@
                     :aria-current="item.active ? 'page' : undefined"
                     class="hover:text-primary block rounded-md py-2 text-lg font-semibold"
                     :class="item.active ? 'text-primary' : 'text-foreground'"
-                    data-track="nav_section_clicked"
-                    :data-track-section="item.id"
+                    data-track="nav_link_clicked"
+                    :data-track-link="item.id"
                     @click="menuOpen = false"
                   >
                     {{ item.label }}

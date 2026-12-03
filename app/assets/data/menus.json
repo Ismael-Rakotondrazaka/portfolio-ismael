@@ -1,7 +1,7 @@
 [
   {
     "id": "projects",
-    "to": { "name": "index", "hash": "#projects" },
+    "to": { "name": "projects" },
     "textKey": "header.projects"
   },
   {

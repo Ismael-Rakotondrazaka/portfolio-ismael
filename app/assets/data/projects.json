@@ -1,73 +1,82 @@
 [
   {
     "id": "openmind",
+    "featured": true,
     "name": "projects.openMind.name",
-    "description": "projects.openMind.description",
+    "summary": "projects.openMind.description",
     "context": "projects.contexts.personal",
     "startYear": 2023,
     "endYear": 2026,
-    "bullets": [
-      "projects.openMind.bullets.notifications",
-      "projects.openMind.bullets.uploads",
-      "projects.openMind.bullets.ci"
-    ],
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL", "S3", "WebSocket"],
-    "image": {
-      "src": "/images/illustrations/illustration-openmind.png",
-      "alt": "projects.openMind.imgAlt"
+    "caseStudy": {
+      "whatIDid": [
+        "projects.openMind.bullets.notifications",
+        "projects.openMind.bullets.uploads",
+        "projects.openMind.bullets.ci"
+      ]
     },
+    "images": [
+      {
+        "src": "/images/illustrations/illustration-openmind.png",
+        "alt": "projects.openMind.imgAlt"
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/openmind",
     "demo": "https://openmind.ismaelrakoto.com"
   },
   {
     "id": "campus-flow",
+    "featured": true,
     "name": "projects.campusFlow.name",
-    "description": "projects.campusFlow.description",
+    "summary": "projects.campusFlow.description",
     "context": "projects.contexts.academic",
     "startYear": 2024,
     "endYear": 2026,
-    "bullets": [
-      "projects.campusFlow.bullets.workflow",
-      "projects.campusFlow.bullets.audit",
-      "projects.campusFlow.bullets.roles"
-    ],
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL"],
-    "image": {
-      "src": "/images/illustrations/illustration-campus-flow.png",
-      "alt": "projects.campusFlow.imgAlt"
+    "caseStudy": {
+      "whatIDid": [
+        "projects.campusFlow.bullets.workflow",
+        "projects.campusFlow.bullets.audit",
+        "projects.campusFlow.bullets.roles"
+      ]
     },
+    "images": [
+      {
+        "src": "/images/illustrations/illustration-campus-flow.png",
+        "alt": "projects.campusFlow.imgAlt"
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/campus-flow",
     "demo": "https://campus-flow.ismaelrakoto.com"
   },
   {
     "id": "small-offices",
+    "featured": true,
     "name": "projects.smallOffices.name",
-    "description": "projects.smallOffices.description",
+    "summary": "projects.smallOffices.description",
     "context": "projects.contexts.solo",
     "startYear": 2025,
     "endYear": 2025,
-    "bullets": [
-      "projects.smallOffices.bullets.admin",
-      "projects.smallOffices.bullets.geo",
-      "projects.smallOffices.bullets.tests"
-    ],
     "technos": ["Nuxt 4", "Prisma", "Vitest"],
+    "caseStudy": {
+      "whatIDid": [
+        "projects.smallOffices.bullets.admin",
+        "projects.smallOffices.bullets.geo",
+        "projects.smallOffices.bullets.tests"
+      ]
+    },
+    "images": [],
     "source": "https://github.com/Ismael-Rakotondrazaka/small-offices-demo",
     "demo": "https://small-offices.onrender.com"
   },
   {
     "id": "portfolio",
+    "featured": false,
     "name": "projects.portfolio.name",
-    "description": "projects.portfolio.description",
+    "summary": "projects.portfolio.description",
     "context": "projects.contexts.personal",
     "startYear": 2023,
     "endYear": null,
-    "bullets": [
-      "projects.portfolio.bullets.validation",
-      "projects.portfolio.bullets.operations",
-      "projects.portfolio.bullets.deployment",
-      "projects.portfolio.bullets.agents"
-    ],
     "technos": [
       "Nuxt 4",
       "Zod",
@@ -76,43 +85,62 @@
       "GitHub Actions",
       "Traefik"
     ],
+    "caseStudy": {
+      "whatIDid": [
+        "projects.portfolio.bullets.validation",
+        "projects.portfolio.bullets.operations",
+        "projects.portfolio.bullets.deployment",
+        "projects.portfolio.bullets.agents"
+      ]
+    },
+    "images": [],
     "source": "https://github.com/Ismael-Rakotondrazaka/portfolio-ismael"
   },
   {
     "id": "mi-chat",
+    "featured": false,
     "name": "projects.miChat.name",
-    "description": "projects.miChat.description",
+    "summary": "projects.miChat.description",
     "context": "projects.contexts.personal",
     "startYear": 2023,
     "endYear": 2024,
-    "bullets": [
-      "projects.miChat.bullets.tokens",
-      "projects.miChat.bullets.presence"
-    ],
     "technos": ["Vue", "Express", "Socket.IO", "PostgreSQL"],
-    "image": {
-      "src": "/images/illustrations/illustration-mi-chat.png",
-      "alt": "projects.miChat.imgAlt"
+    "caseStudy": {
+      "whatIDid": [
+        "projects.miChat.bullets.tokens",
+        "projects.miChat.bullets.presence"
+      ]
     },
+    "images": [
+      {
+        "src": "/images/illustrations/illustration-mi-chat.png",
+        "alt": "projects.miChat.imgAlt"
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/mi-chat",
     "demo": "https://mi-chat.onrender.com"
   },
   {
     "id": "agendapp",
+    "featured": false,
     "name": "projects.agendapp.name",
-    "description": "projects.agendapp.description",
+    "summary": "projects.agendapp.description",
     "context": "projects.contexts.personal",
     "startYear": 2022,
     "endYear": 2023,
-    "bullets": [
-      "projects.agendapp.bullets.realtime",
-      "projects.agendapp.bullets.tests"
-    ],
     "technos": ["Vue", "TypeScript", "Express", "Socket.IO", "MongoDB", "Jest"],
-    "image": {
-      "src": "/images/illustrations/illustration-agendapp.png",
-      "alt": "projects.agendapp.imgAlt"
+    "caseStudy": {
+      "whatIDid": [
+        "projects.agendapp.bullets.realtime",
+        "projects.agendapp.bullets.tests"
+      ]
     },
+    "images": [
+      {
+        "src": "/images/illustrations/illustration-agendapp.png",
+        "alt": "projects.agendapp.imgAlt"
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/agendapp",
     "demo": "https://agendapp.onrender.com"
   }

@@ -2,7 +2,16 @@
 import tailwindcss from '@tailwindcss/vite';
 import type { NuxtConfig } from 'nuxt/schema';
 
+import projects from './app/assets/data/projects.json';
+
 const isDev = process.env.NODE_ENV === 'development';
+
+// Each path is prerendered in both locales; the default locale (fr) is also served unprefixed.
+const prerenderedPages = [
+  '/contact',
+  '/projects',
+  ...projects.map(project => `/projects/${project.id}`),
+];
 
 export default defineNuxtConfig({
   $development: {
@@ -122,11 +131,13 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/': { prerender: true },
-    '/contact': { prerender: true },
     '/en': { prerender: true },
-    '/en/contact': { prerender: true },
     '/fr': { prerender: true },
-    '/fr/contact': { prerender: true },
+    ...Object.fromEntries(
+      prerenderedPages
+        .flatMap(path => [path, `/en${path}`, `/fr${path}`])
+        .map(path => [path, { prerender: true }])
+    ),
   },
 
   runtimeConfig: {

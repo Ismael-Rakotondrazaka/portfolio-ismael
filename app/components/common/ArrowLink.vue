@@ -1,5 +1,6 @@
 <template>
-  <NuxtLink
+  <component
+    :is="external ? NuxtLink : NuxtLinkLocale"
     :to="to"
     :target="external ? '_blank' : undefined"
     :external="external"
@@ -8,11 +9,13 @@
     <span v-if="back" aria-hidden="true">←</span>
     <slot />
     <span v-if="!back" aria-hidden="true">{{ external ? '↗' : '→' }}</span>
-  </NuxtLink>
+  </component>
 </template>
 
 <script lang="ts" setup>
 import type { RouteLocationRaw } from 'vue-router';
+
+import { NuxtLink, NuxtLinkLocale } from '#components';
 
 defineProps<{ back?: boolean; external?: boolean; to: RouteLocationRaw }>();
 </script>
