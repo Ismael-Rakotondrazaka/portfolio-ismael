@@ -79,7 +79,7 @@
     },
     "openMind": {
       "name": "OpenMind",
-      "description": "A complete blogging platform I designed, built, deployed and still run on my own: real-time notifications, secure image uploads, continuous delivery.",
+      "description": "A blogging platform to write, save and comment on articles and react to them, with real-time notifications.",
       "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
       "bullets": {
         "notifications": "Notifications go through a database queue, processed every minute and sent over WebSocket.",
@@ -89,7 +89,7 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "Applications, contract renewals and maintenance requests for university housing, in one tool instead of paper. Every step is checked and logged.",
+      "description": "An online tool to manage university housing: applications, contract renewals and maintenance requests.",
       "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
       "bullets": {
         "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
@@ -99,7 +99,7 @@
     },
     "smallOffices": {
       "name": "Small Offices",
-      "description": "A complete office rental platform, built solo: search with a map and Paris districts, contact requests and an admin area, all covered by tests.",
+      "description": "A platform to find and rent office space in Paris, with map search and an admin area.",
       "bullets": {
         "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
         "geo": "Finds the Paris district of an office from its coordinates.",
@@ -108,7 +108,7 @@
     },
     "portfolio": {
       "name": "This portfolio",
-      "description": "This site, built and run like a real product: bilingual and prerendered, validation shared between form and server, error tracking, automatic deployment to my own server.",
+      "description": "The site you're reading: my portfolio, with my projects, my skills and my experience.",
       "bullets": {
         "validation": "The contact form shares its Zod schemas between client and server.",
         "operations": "Structured logging, Sentry error monitoring and a Content Security Policy.",
@@ -118,7 +118,7 @@
     },
     "miChat": {
       "name": "Mi-Chat",
-      "description": "A real-time messaging app: private and group chats, text, images and video, friend requests. Online presence follows every open tab, and sessions are protected against token theft.",
+      "description": "An instant messaging app to chat one-to-one or in groups, and share photos and videos.",
       "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
       "bullets": {
         "tokens": "Reusing a rotated refresh token revokes every session of that user.",
@@ -127,7 +127,7 @@
     },
     "agendapp": {
       "name": "Agendapp",
-      "description": "A calendar to plan your events, updated in real time, with monthly and yearly statistics on completed and missed events. Authentication and the API are covered by tests.",
+      "description": "A calendar to plan your events, with monthly and yearly statistics on what was done or missed.",
       "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
       "bullets": {
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",

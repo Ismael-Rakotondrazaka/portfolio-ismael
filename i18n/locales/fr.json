@@ -73,7 +73,7 @@
     },
     "openMind": {
       "name": "OpenMind",
-      "description": "Une plateforme de blog complète, que j'ai conçue, développée, déployée et que je maintiens seul : notifications en temps réel, envoi d'images sécurisé, livraison continue.",
+      "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir, avec des notifications en temps réel.",
       "imgAlt": "Page d'un article OpenMind avec son auteur, ses mots-clés, sa photo de couverture, ses réactions et son nombre de commentaires",
       "bullets": {
         "notifications": "Les notifications passent par une file d'attente en base de données, traitée chaque minute, puis sont envoyées par WebSocket.",
@@ -83,7 +83,7 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "Les candidatures, renouvellements de contrat et demandes de maintenance d'une résidence universitaire, réunis dans un seul outil à la place du papier. Chaque étape est contrôlée et tracée.",
+      "description": "Un outil en ligne pour gérer les logements universitaires : candidatures, renouvellements de contrat et demandes de maintenance.",
       "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
       "bullets": {
         "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
@@ -93,7 +93,7 @@
     },
     "smallOffices": {
       "name": "Small Offices",
-      "description": "Une plateforme de location de bureaux complète, réalisée seul : recherche avec carte et arrondissements de Paris, demandes de contact, espace d'administration, le tout couvert par des tests.",
+      "description": "Une plateforme pour trouver et louer des bureaux à Paris, avec une recherche sur carte et un espace d'administration.",
       "bullets": {
         "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
         "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",
@@ -102,7 +102,7 @@
     },
     "portfolio": {
       "name": "Ce portfolio",
-      "description": "Ce site, construit et exploité comme un vrai produit : bilingue et prérendu, validation partagée entre le formulaire et le serveur, suivi des erreurs, déploiement automatique sur mon serveur.",
+      "description": "Le site que vous consultez : mon portfolio, avec mes projets, mes compétences et mes expériences.",
       "bullets": {
         "validation": "Le formulaire de contact partage ses schémas Zod entre le client et le serveur.",
         "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
@@ -112,7 +112,7 @@
     },
     "miChat": {
       "name": "Mi-Chat",
-      "description": "Une messagerie en temps réel : discussions privées et de groupe, textes, images et vidéos, demandes d'amis. La présence en ligne suit chaque onglet ouvert, et les sessions sont protégées contre le vol de jeton.",
+      "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
       "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
       "bullets": {
         "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
@@ -121,7 +121,7 @@
     },
     "agendapp": {
       "name": "Agendapp",
-      "description": "Un agenda pour planifier ses événements, mis à jour en temps réel, avec des statistiques mensuelles et annuelles sur les événements terminés ou manqués. L'authentification et l'API sont couvertes par des tests.",
+      "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
       "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
       "bullets": {
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
