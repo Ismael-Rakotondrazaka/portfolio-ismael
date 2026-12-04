@@ -463,7 +463,11 @@
     }
   },
   "footer": {
-    "legal": "Mentions légales"
+    "legal": "Mentions légales",
+    "location": "Antananarivo, Madagascar (UTC+3)",
+    "pages": "Pages du site",
+    "contacts": "Me joindre",
+    "newTab": "(s'ouvre dans un nouvel onglet)"
   },
   "home": {
     "tagline": {

@@ -2,7 +2,7 @@
   <div>
     <a
       href="#main-content"
-      class="bg-primary text-primary-foreground sr-only z-50 rounded-md px-4 py-2 text-sm font-semibold focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+      class="bg-navy text-navy-foreground sr-only z-50 rounded-md px-4 py-2 text-sm font-semibold focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
     >
       {{ $t('common.skipToContent') }}
     </a>

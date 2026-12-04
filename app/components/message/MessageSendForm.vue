@@ -138,7 +138,7 @@ const createMessageHandler = handleSubmit(async values => {
       <p
         ref="confirmationRef"
         tabindex="-1"
-        class="text-primary flex items-start gap-2 text-base outline-none"
+        class="text-foreground flex items-start gap-2 text-base outline-none"
       >
         <Icon name="mdi:check-circle" class="mt-1 shrink-0 text-green-700" />
         {{ $t('messages.store.sent', { email: sentToEmail }) }}

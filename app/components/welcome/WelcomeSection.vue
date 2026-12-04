@@ -22,7 +22,7 @@
               {{ $t('author.pitchIdea') }}
               <!-- Hand-drawn double stroke, drawn once on load. -->
               <svg
-                class="text-emphasis pointer-events-none absolute -bottom-[0.28em] -left-[4%] h-[0.42em] w-[108%] overflow-visible"
+                class="text-primary pointer-events-none absolute -bottom-[0.28em] -left-[4%] h-[0.42em] w-[108%] overflow-visible"
                 viewBox="0 0 200 24"
                 preserveAspectRatio="none"
                 fill="none"
@@ -42,7 +42,7 @@
             </span>
           </template>
           <template #highlight>
-            <span class="text-emphasis">{{ $t('author.pitchHighlight') }}</span>
+            <span class="text-primary">{{ $t('author.pitchHighlight') }}</span>
           </template>
         </i18n-t>
 
