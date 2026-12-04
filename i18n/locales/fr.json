@@ -123,6 +123,21 @@
     "smallOffices": {
       "name": "Small Offices",
       "description": "Une plateforme pour trouver et louer des bureaux à Paris, avec une recherche sur carte et un espace d'administration.",
+      "role": "Développement et mise en production",
+      "overview": "Small Offices est une plateforme de location de bureaux à Paris, pour les entreprises qui cherchent un espace de travail. On y parcourt les bureaux disponibles, on les situe sur une carte et on demande une visite. L'équipe gère les annonces et les demandes depuis un espace d'administration.",
+      "features": {
+        "search": "Rechercher des bureaux par arrondissement, budget, type de bureau et nombre de postes",
+        "map": "Voir les résultats sur une carte de Paris",
+        "details": "Consulter la fiche d'un bureau, avec ses photos et ses services",
+        "contact": "Demander une visite en laissant ses coordonnées",
+        "admin": "Publier et modifier des bureaux, avec leurs photos, leurs services et leur position sur la carte, et suivre les demandes de visite"
+      },
+      "responsibilities": {
+        "search": "Développer la recherche publique, avec la carte et les filtres",
+        "admin": "Développer l'espace d'administration des bureaux et des demandes de visite",
+        "tests": "Couvrir les pages et le serveur par des tests automatisés",
+        "launch": "Mettre l'application en ligne"
+      },
       "technical": {
         "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
         "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",

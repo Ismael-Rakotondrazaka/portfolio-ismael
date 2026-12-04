@@ -129,6 +129,21 @@
     "smallOffices": {
       "name": "Small Offices",
       "description": "A platform to find and rent office space in Paris, with map search and an admin area.",
+      "role": "Development and deployment",
+      "overview": "Small Offices is an office rental platform in Paris, for companies looking for a workspace. People browse available offices, see them on a map and ask for a visit. The team manages listings and requests from an admin area.",
+      "features": {
+        "search": "Search offices by district, budget, office type and number of desks",
+        "map": "See the results on a map of Paris",
+        "details": "View an office's page, with its photos and services",
+        "contact": "Request a visit by leaving contact details",
+        "admin": "Publish and edit offices, with their photos, services and map location, and follow visit requests"
+      },
+      "responsibilities": {
+        "search": "Build the public search, with the map and filters",
+        "admin": "Build the admin area for offices and visit requests",
+        "tests": "Cover the pages and the server with automated tests",
+        "launch": "Put the app online"
+      },
       "technical": {
         "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
         "geo": "Finds the Paris district of an office from its coordinates.",

@@ -88,6 +88,21 @@
     "endYear": 2025,
     "technos": ["Nuxt 4", "Prisma", "Vitest"],
     "caseStudy": {
+      "role": "projects.smallOffices.role",
+      "overview": "projects.smallOffices.overview",
+      "features": [
+        "projects.smallOffices.features.search",
+        "projects.smallOffices.features.map",
+        "projects.smallOffices.features.details",
+        "projects.smallOffices.features.contact",
+        "projects.smallOffices.features.admin"
+      ],
+      "responsibilities": [
+        "projects.smallOffices.responsibilities.search",
+        "projects.smallOffices.responsibilities.admin",
+        "projects.smallOffices.responsibilities.tests",
+        "projects.smallOffices.responsibilities.launch"
+      ],
       "technical": [
         "projects.smallOffices.technical.admin",
         "projects.smallOffices.technical.geo",
