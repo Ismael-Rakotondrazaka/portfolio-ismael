@@ -9,10 +9,24 @@
     "endYear": 2026,
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL", "S3", "WebSocket"],
     "caseStudy": {
-      "whatIDid": [
-        "projects.openMind.bullets.notifications",
-        "projects.openMind.bullets.uploads",
-        "projects.openMind.bullets.ci"
+      "role": "projects.openMind.role",
+      "overview": "projects.openMind.overview",
+      "features": [
+        "projects.openMind.features.write",
+        "projects.openMind.features.save",
+        "projects.openMind.features.discuss",
+        "projects.openMind.features.notifications"
+      ],
+      "responsibilities": [
+        "projects.openMind.responsibilities.design",
+        "projects.openMind.responsibilities.build",
+        "projects.openMind.responsibilities.realtime",
+        "projects.openMind.responsibilities.run"
+      ],
+      "technical": [
+        "projects.openMind.technical.notifications",
+        "projects.openMind.technical.uploads",
+        "projects.openMind.technical.ci"
       ]
     },
     "images": [
@@ -34,10 +48,10 @@
     "endYear": 2026,
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL"],
     "caseStudy": {
-      "whatIDid": [
-        "projects.campusFlow.bullets.workflow",
-        "projects.campusFlow.bullets.audit",
-        "projects.campusFlow.bullets.roles"
+      "technical": [
+        "projects.campusFlow.technical.workflow",
+        "projects.campusFlow.technical.audit",
+        "projects.campusFlow.technical.roles"
       ]
     },
     "images": [
@@ -59,10 +73,10 @@
     "endYear": 2025,
     "technos": ["Nuxt 4", "Prisma", "Vitest"],
     "caseStudy": {
-      "whatIDid": [
-        "projects.smallOffices.bullets.admin",
-        "projects.smallOffices.bullets.geo",
-        "projects.smallOffices.bullets.tests"
+      "technical": [
+        "projects.smallOffices.technical.admin",
+        "projects.smallOffices.technical.geo",
+        "projects.smallOffices.technical.tests"
       ]
     },
     "images": [],
@@ -86,11 +100,11 @@
       "Traefik"
     ],
     "caseStudy": {
-      "whatIDid": [
-        "projects.portfolio.bullets.validation",
-        "projects.portfolio.bullets.operations",
-        "projects.portfolio.bullets.deployment",
-        "projects.portfolio.bullets.agents"
+      "technical": [
+        "projects.portfolio.technical.validation",
+        "projects.portfolio.technical.operations",
+        "projects.portfolio.technical.deployment",
+        "projects.portfolio.technical.agents"
       ]
     },
     "images": [],
@@ -106,9 +120,9 @@
     "endYear": 2024,
     "technos": ["Vue", "Express", "Socket.IO", "PostgreSQL"],
     "caseStudy": {
-      "whatIDid": [
-        "projects.miChat.bullets.tokens",
-        "projects.miChat.bullets.presence"
+      "technical": [
+        "projects.miChat.technical.tokens",
+        "projects.miChat.technical.presence"
       ]
     },
     "images": [
@@ -130,9 +144,9 @@
     "endYear": 2023,
     "technos": ["Vue", "TypeScript", "Express", "Socket.IO", "MongoDB", "Jest"],
     "caseStudy": {
-      "whatIDid": [
-        "projects.agendapp.bullets.realtime",
-        "projects.agendapp.bullets.tests"
+      "technical": [
+        "projects.agendapp.technical.realtime",
+        "projects.agendapp.technical.tests"
       ]
     },
     "images": [

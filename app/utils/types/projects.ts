@@ -14,11 +14,15 @@ export interface Project {
   years: string;
 }
 
+/** Product, role and technical details are kept apart: the first two are for any reader, the last for developers. */
 export interface ProjectCaseStudy {
-  context?: string;
-  howItWorks?: ProjectStep[];
-  result?: string;
-  whatIDid: string[];
+  features?: string[];
+  overview?: string;
+  /** My responsibilities, each starting with a verb. */
+  responsibilities?: string[];
+  /** Role and team size, shown above the title, e.g. "Design and development · solo". */
+  role?: string;
+  technical: string[];
 }
 
 /** Shape of the JSON data, where every text is an i18n key. */
@@ -30,9 +34,4 @@ export interface ProjectData extends Omit<Project, 'years'> {
 export interface ProjectImage {
   alt: string;
   src: string;
-}
-
-export interface ProjectStep {
-  note: string;
-  title: string;
 }

@@ -14,13 +14,13 @@ export const useProjects = () => {
   const projects = computed<Project[]>(() =>
     projectsData.map(project => ({
       caseStudy: {
-        context: project.caseStudy.context && t(project.caseStudy.context),
-        howItWorks: project.caseStudy.howItWorks?.map(step => ({
-          note: t(step.note),
-          title: t(step.title),
-        })),
-        result: project.caseStudy.result && t(project.caseStudy.result),
-        whatIDid: project.caseStudy.whatIDid.map(item => t(item)),
+        features: project.caseStudy.features?.map(item => t(item)),
+        overview: project.caseStudy.overview && t(project.caseStudy.overview),
+        responsibilities: project.caseStudy.responsibilities?.map(item =>
+          t(item)
+        ),
+        role: project.caseStudy.role && t(project.caseStudy.role),
+        technical: project.caseStudy.technical.map(item => t(item)),
       },
       context: t(project.context),
       demo: project.demo,

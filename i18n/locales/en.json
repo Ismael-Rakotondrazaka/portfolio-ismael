@@ -81,7 +81,21 @@
       "name": "OpenMind",
       "description": "A blogging platform to write, save and comment on articles and react to them, with real-time notifications.",
       "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
-      "bullets": {
+      "role": "Design, development and deployment · solo",
+      "overview": "OpenMind is a blogging platform for anyone who wants to share their ideas: people write articles, read them, comment and react.",
+      "features": {
+        "write": "Write articles with a cover photo and keywords, and keep drafts",
+        "save": "Bookmark articles to read later",
+        "discuss": "Comment on articles and react to them",
+        "notifications": "Get real-time notifications"
+      },
+      "responsibilities": {
+        "design": "Design the product and its screens",
+        "build": "Build the whole app, from the interface to the server",
+        "realtime": "Set up real-time notifications and image uploads",
+        "run": "Put the site online, then run and improve it"
+      },
+      "technical": {
         "notifications": "Notifications go through a database queue, processed every minute and sent over WebSocket.",
         "uploads": "Images are uploaded straight to S3 with presigned URLs, after a permission check.",
         "ci": "GitHub Actions runs typecheck and lint, then builds the Docker images."
@@ -91,7 +105,7 @@
       "name": "CampusFlow",
       "description": "An online tool to manage university housing: applications, contract renewals and maintenance requests.",
       "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
-      "bullets": {
+      "technical": {
         "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
         "audit": "Status changes on applications are recorded in an audit log.",
         "roles": "Several admin roles and a resident role, each with its own access."
@@ -100,7 +114,7 @@
     "smallOffices": {
       "name": "Small Offices",
       "description": "A platform to find and rent office space in Paris, with map search and an admin area.",
-      "bullets": {
+      "technical": {
         "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
         "geo": "Finds the Paris district of an office from its coordinates.",
         "tests": "Vitest tests for pages, API routes and shared code."
@@ -109,7 +123,7 @@
     "portfolio": {
       "name": "This portfolio",
       "description": "The site you're reading: my portfolio, with my projects, my skills and my experience.",
-      "bullets": {
+      "technical": {
         "validation": "The contact form shares its Zod schemas between client and server.",
         "operations": "Structured logging, Sentry error monitoring and a Content Security Policy.",
         "deployment": "GitHub Actions builds a Docker image and deploys it to a VPS behind Traefik.",
@@ -120,7 +134,7 @@
       "name": "Mi-Chat",
       "description": "An instant messaging app to chat one-to-one or in groups, and share photos and videos.",
       "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
-      "bullets": {
+      "technical": {
         "tokens": "Reusing a rotated refresh token revokes every session of that user.",
         "presence": "Presence tracks several connections per user, so closing one tab does not show them offline."
       }
@@ -129,7 +143,7 @@
       "name": "Agendapp",
       "description": "A calendar to plan your events, with monthly and yearly statistics on what was done or missed.",
       "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
-      "bullets": {
+      "technical": {
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
         "tests": "Jest tests cover the authentication, token and event endpoints."
       }
@@ -147,10 +161,9 @@
     },
     "detail": {
       "back": "All projects",
-      "context": "Context",
-      "whatIDid": "What I did",
-      "howItWorks": "How it works",
-      "result": "Result",
+      "overview": "The project",
+      "responsibilities": "My role",
+      "technical": "Technical details",
       "screenshots": "Screenshots",
       "previous": "Previous project",
       "next": "Next project",

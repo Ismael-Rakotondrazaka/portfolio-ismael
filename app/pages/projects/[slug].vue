@@ -5,7 +5,7 @@
     </ArrowLink>
 
     <PageHeader
-      :label="`${project.context} · ${project.years}`"
+      :label="`${project.caseStudy.role ?? project.context} · ${project.years}`"
       :title="project.name"
       :lead="project.summary"
     />
@@ -47,56 +47,42 @@
     </div>
 
     <div class="max-w-3xl space-y-12">
-      <section v-if="project.caseStudy.context">
+      <section
+        v-if="project.caseStudy.overview || project.caseStudy.features?.length"
+      >
         <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.context') }}
+          {{ $t('projects.detail.overview') }}
         </h2>
-        <p class="text-foreground/90 text-lg leading-relaxed">
-          {{ project.caseStudy.context }}
-        </p>
-      </section>
-
-      <section v-if="project.caseStudy.whatIDid.length">
-        <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.whatIDid') }}
-        </h2>
-        <ul
-          class="text-foreground/90 list-disc space-y-3 pl-5 text-lg leading-relaxed"
+        <p
+          v-if="project.caseStudy.overview"
+          class="text-foreground/90 text-lg leading-relaxed"
         >
-          <li v-for="item in project.caseStudy.whatIDid" :key="item">
-            {{ item }}
+          {{ project.caseStudy.overview }}
+        </p>
+        <ul
+          v-if="project.caseStudy.features?.length"
+          class="text-foreground/90 mt-5 list-disc space-y-2 pl-5 text-lg leading-relaxed"
+        >
+          <li v-for="feature in project.caseStudy.features" :key="feature">
+            {{ feature }}
           </li>
         </ul>
       </section>
 
-      <section v-if="project.caseStudy.howItWorks?.length">
+      <section v-if="project.caseStudy.responsibilities?.length">
         <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.howItWorks') }}
+          {{ $t('projects.detail.responsibilities') }}
         </h2>
         <ol class="space-y-3">
           <li
-            v-for="(step, i) in project.caseStudy.howItWorks"
-            :key="step.title"
-            class="bg-card flex gap-4 rounded-lg border p-4"
+            v-for="(item, i) in project.caseStudy.responsibilities"
+            :key="item"
+            class="bg-card flex gap-4 rounded-lg border p-4 text-lg"
           >
             <span class="text-primary font-bold tabular-nums">{{ i + 1 }}</span>
-            <span>
-              <span class="text-foreground block font-semibold">
-                {{ step.title }}
-              </span>
-              <span class="text-muted-foreground block">{{ step.note }}</span>
-            </span>
+            <span class="text-foreground/90">{{ item }}</span>
           </li>
         </ol>
-      </section>
-
-      <section v-if="project.caseStudy.result">
-        <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.result') }}
-        </h2>
-        <p class="text-foreground/90 text-lg leading-relaxed">
-          {{ project.caseStudy.result }}
-        </p>
       </section>
     </div>
 
@@ -116,6 +102,19 @@
             sizes="sm:100vw md:50vw lg:540px"
             class="w-full"
           />
+        </li>
+      </ul>
+    </section>
+
+    <section v-if="project.caseStudy.technical.length" class="mt-12 max-w-3xl">
+      <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
+        {{ $t('projects.detail.technical') }}
+      </h2>
+      <ul
+        class="text-muted-foreground list-disc space-y-2 pl-5 leading-relaxed"
+      >
+        <li v-for="item in project.caseStudy.technical" :key="item">
+          {{ item }}
         </li>
       </ul>
     </section>

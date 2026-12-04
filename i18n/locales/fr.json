@@ -75,7 +75,21 @@
       "name": "OpenMind",
       "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir, avec des notifications en temps réel.",
       "imgAlt": "Page d'un article OpenMind avec son auteur, ses mots-clés, sa photo de couverture, ses réactions et son nombre de commentaires",
-      "bullets": {
+      "role": "Conception, développement et mise en production · seul",
+      "overview": "OpenMind est une plateforme de blog ouverte à tous ceux qui veulent partager leurs idées : on y écrit des articles, on les lit, on les commente et on y réagit.",
+      "features": {
+        "write": "Écrire des articles, avec une photo de couverture et des mots-clés, et garder ses brouillons",
+        "save": "Enregistrer des articles pour les lire plus tard",
+        "discuss": "Commenter les articles et y réagir",
+        "notifications": "Recevoir des notifications en temps réel"
+      },
+      "responsibilities": {
+        "design": "Concevoir le produit et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Mettre en place les notifications en temps réel et l'envoi d'images",
+        "run": "Mettre le site en ligne, puis le maintenir et le faire évoluer"
+      },
+      "technical": {
         "notifications": "Les notifications passent par une file d'attente en base de données, traitée chaque minute, puis sont envoyées par WebSocket.",
         "uploads": "Les images sont envoyées directement sur S3 avec des URL présignées, après vérification des droits.",
         "ci": "GitHub Actions vérifie les types et le lint, puis construit les images Docker."
@@ -85,7 +99,7 @@
       "name": "CampusFlow",
       "description": "Un outil en ligne pour gérer les logements universitaires : candidatures, renouvellements de contrat et demandes de maintenance.",
       "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
-      "bullets": {
+      "technical": {
         "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
         "audit": "Les changements de statut des candidatures sont enregistrés dans un journal d'audit.",
         "roles": "Plusieurs rôles d'administration et un rôle résident, chacun avec ses propres accès."
@@ -94,7 +108,7 @@
     "smallOffices": {
       "name": "Small Offices",
       "description": "Une plateforme pour trouver et louer des bureaux à Paris, avec une recherche sur carte et un espace d'administration.",
-      "bullets": {
+      "technical": {
         "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
         "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",
         "tests": "Tests Vitest sur les pages, les routes d'API et le code partagé."
@@ -103,7 +117,7 @@
     "portfolio": {
       "name": "Ce portfolio",
       "description": "Le site que vous consultez : mon portfolio, avec mes projets, mes compétences et mes expériences.",
-      "bullets": {
+      "technical": {
         "validation": "Le formulaire de contact partage ses schémas Zod entre le client et le serveur.",
         "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
         "deployment": "GitHub Actions construit une image Docker et la déploie sur un VPS derrière Traefik.",
@@ -114,7 +128,7 @@
       "name": "Mi-Chat",
       "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
       "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
-      "bullets": {
+      "technical": {
         "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
         "presence": "La présence gère plusieurs connexions par utilisateur : on reste en ligne après avoir fermé un seul onglet."
       }
@@ -123,7 +137,7 @@
       "name": "Agendapp",
       "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
       "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
-      "bullets": {
+      "technical": {
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
         "tests": "Des tests Jest couvrent les endpoints d'authentification, de tokens et d'événements."
       }
@@ -141,10 +155,9 @@
     },
     "detail": {
       "back": "Tous les projets",
-      "context": "Contexte",
-      "whatIDid": "Ce que j'ai fait",
-      "howItWorks": "Fonctionnement",
-      "result": "Résultat",
+      "overview": "Le projet",
+      "responsibilities": "Mon rôle",
+      "technical": "Détails techniques",
       "screenshots": "Captures d'écran",
       "previous": "Projet précédent",
       "next": "Projet suivant",
