@@ -1,6 +1,7 @@
 [
   {
     "title": "skills.groups.frontend",
+    "text": "skills.groupTexts.frontend",
     "skills": [
       "TypeScript",
       "JavaScript",
@@ -14,6 +15,7 @@
   },
   {
     "title": "skills.groups.backend",
+    "text": "skills.groupTexts.backend",
     "skills": [
       "Node.js",
       "Express",
@@ -29,10 +31,12 @@
   },
   {
     "title": "skills.groups.data",
+    "text": "skills.groupTexts.data",
     "skills": ["PostgreSQL", "MySQL", "MongoDB", "SQLite"]
   },
   {
     "title": "skills.groups.devops",
+    "text": "skills.groupTexts.devops",
     "skills": [
       "Docker",
       "GitHub Actions",
@@ -44,6 +48,7 @@
   },
   {
     "title": "skills.groups.tools",
+    "text": "skills.groupTexts.tools",
     "skills": [
       "Git",
       "GitHub",

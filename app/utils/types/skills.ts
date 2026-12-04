@@ -1,5 +1,6 @@
 export interface SkillGroup {
   skills: string[];
+  text: string;
   title: string;
 }
 

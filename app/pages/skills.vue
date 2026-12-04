@@ -5,12 +5,12 @@
     <CvDownloadButton v-if="cvUrl" class="-mt-4 mb-10" :url="cvUrl" />
 
     <div class="grid gap-x-10 gap-y-8 md:grid-cols-2">
-      <div v-for="group in skillGroups" :key="group.title">
-        <h2 class="text-foreground mb-3 text-base font-bold">
-          {{ group.title }}
-        </h2>
-        <TechnoList :technos="group.skills" />
-      </div>
+      <SkillGroupItem
+        v-for="group in skillGroups"
+        :key="group.title"
+        :group="group"
+        heading-tag="h2"
+      />
     </div>
 
     <section class="mt-16 md:mt-20">

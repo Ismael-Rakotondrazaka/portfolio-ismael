@@ -19,14 +19,17 @@
     "cta": {
       "text": "Contact me"
     },
-    "imgAlt": "Portrait of {name}"
+    "imgAlt": "Portrait of {name}",
+    "projectsCta": {
+      "text": "See my projects"
+    }
   },
   "cv": {
     "download": "Download my CV",
     "opensInNewTab": "(PDF, opens in a new tab)"
   },
   "about": {
-    "title": "About",
+    "title": "About me",
     "p1": "I'm a full-stack developer in Antananarivo. What matters to me: shipping an app that works, then keeping it working.",
     "p2": "I designed and shipped a training platform for teachers on my own, from design to deployment, then trained its administrators. For startups, I built web and mobile products, including an app available on the App Store and Google Play.",
     "p3": "I'm open to a full-stack role, remote or with relocation, and to freelance projects. Have a role or a project? Write to me."
@@ -39,6 +42,13 @@
       "data": "Data",
       "devops": "DevOps & Cloud",
       "tools": "Tools"
+    },
+    "groupTexts": {
+      "frontend": "Fast, accessible web and mobile interfaces.",
+      "backend": "Reliable APIs: validation, payments and real-time features.",
+      "data": "Clear data models and controlled migrations.",
+      "devops": "Automated releases and monitored production.",
+      "tools": "Testing, version control and modelling, to ship with confidence."
     },
     "languages": {
       "title": "Spoken languages",
@@ -453,8 +463,8 @@
       "website": "Website"
     },
     "band": {
-      "title": "Have a role or a project in mind?",
-      "text": "Send me a message and I will reply within 24 hours."
+      "title": "Let's work together",
+      "text": "A role or a project in mind? Write to me, I reply within 24 hours."
     },
     "seo": {
       "title": "Contact",
@@ -463,5 +473,22 @@
   },
   "footer": {
     "legal": "Legal notice"
+  },
+  "home": {
+    "tagline": {
+      "title": "From idea to launch.",
+      "text": "I take the product end to end: design, code, deployment and monitoring in production."
+    },
+    "projects": {
+      "title": "Featured projects"
+    },
+    "experience": {
+      "title": "Recent experience",
+      "link": "Full career"
+    },
+    "skills": {
+      "title": "What I work with",
+      "link": "All skills"
+    }
   }
 }

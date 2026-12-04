@@ -33,6 +33,16 @@
         <div class="mt-8 flex flex-wrap items-center gap-3">
           <Button as-child size="lg">
             <NuxtLinkLocale
+              :to="{ name: 'projects' }"
+              data-track="projects_cta_clicked"
+              data-track-location="hero"
+            >
+              {{ $t('welcome.projectsCta.text') }}
+            </NuxtLinkLocale>
+          </Button>
+
+          <Button as-child size="lg" variant="outline">
+            <NuxtLinkLocale
               :to="{ name: 'contact' }"
               data-track="contact_cta_clicked"
               data-track-location="hero"
@@ -40,8 +50,6 @@
               {{ $t('welcome.cta.text') }}
             </NuxtLinkLocale>
           </Button>
-
-          <CvDownloadButton v-if="cvUrl" :url="cvUrl" />
         </div>
       </div>
 
@@ -55,9 +63,5 @@
     </div>
   </PageSection>
 </template>
-
-<script lang="ts" setup>
-const cvUrl = useCvUrl();
-</script>
 
 <style scoped></style>

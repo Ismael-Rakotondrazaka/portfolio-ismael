@@ -10,7 +10,10 @@
     "cta": {
       "text": "Me contacter"
     },
-    "imgAlt": "Portrait de {name}"
+    "imgAlt": "Portrait de {name}",
+    "projectsCta": {
+      "text": "Voir mes projets"
+    }
   },
   "cv": {
     "download": "Télécharger mon CV",
@@ -33,6 +36,13 @@
       "data": "Données",
       "devops": "DevOps et cloud",
       "tools": "Outils"
+    },
+    "groupTexts": {
+      "frontend": "Des interfaces web et mobiles rapides et accessibles.",
+      "backend": "Des API fiables : validation, paiements et temps réel.",
+      "data": "Des modèles de données clairs et des migrations maîtrisées.",
+      "devops": "Des livraisons automatisées et une production surveillée.",
+      "tools": "Tests, versionnement et modélisation, pour livrer sereinement."
     },
     "languages": {
       "title": "Langues",
@@ -360,7 +370,7 @@
     }
   },
   "about": {
-    "title": "À propos",
+    "title": "Qui je suis",
     "p1": "Je suis développeur full-stack à Antananarivo. Ce qui m'importe : livrer une application qui fonctionne, puis faire en sorte qu'elle continue de fonctionner.",
     "p2": "J'ai conçu et livré seul une plateforme de formation pour enseignants, de la conception au déploiement, puis j'ai formé ses administrateurs. Pour des startups, j'ai développé des produits web et mobiles, dont une application disponible sur l'App Store et Google Play.",
     "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Vous avez un poste ou un projet ? Écrivez-moi."
@@ -453,8 +463,8 @@
       "website": "Site web"
     },
     "band": {
-      "title": "Un poste ou un projet en tête ?",
-      "text": "Envoyez-moi un message, je réponds sous 24 heures."
+      "title": "Travaillons ensemble",
+      "text": "Un poste ou un projet en tête ? Écrivez-moi, je réponds sous 24 heures."
     },
     "seo": {
       "title": "Contact",
@@ -463,5 +473,22 @@
   },
   "footer": {
     "legal": "Mentions légales"
+  },
+  "home": {
+    "tagline": {
+      "title": "De l'idée à la mise en ligne.",
+      "text": "Je prends en charge le produit de bout en bout : conception, code, déploiement et suivi en production."
+    },
+    "projects": {
+      "title": "Projets phares"
+    },
+    "experience": {
+      "title": "Parcours récent",
+      "link": "Tout le parcours"
+    },
+    "skills": {
+      "title": "Ce que j'utilise",
+      "link": "Toutes les compétences"
+    }
   }
 }

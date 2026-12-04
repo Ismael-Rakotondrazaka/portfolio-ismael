@@ -2,15 +2,15 @@
   <div>
     <WelcomeSection />
 
-    <ExperienceSection />
+    <HomeTagline />
 
     <ProjectsSection />
+
+    <ExperienceSection />
 
     <SkillsSection />
 
     <AboutSection />
-
-    <EducationSection />
 
     <ContactBand />
   </div>
