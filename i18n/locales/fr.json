@@ -147,6 +147,21 @@
     "portfolio": {
       "name": "Ce portfolio",
       "description": "Le site que vous consultez : mon portfolio, avec mes projets, mes compétences et mes expériences.",
+      "role": "Conception, développement et mise en production · seul",
+      "overview": "Mon portfolio présente mes projets, mon parcours et mes compétences. Il s'adresse aux recruteurs et aux clients, qui peuvent me contacter directement depuis le site.",
+      "features": {
+        "projects": "Parcourir mes projets, chacun avec sa propre page",
+        "career": "Suivre mon parcours, filtré par expériences ou formation",
+        "skills": "Voir mes compétences et les langues que je parle",
+        "contact": "Me contacter par un formulaire protégé contre le spam",
+        "languages": "Lire le site en français ou en anglais"
+      },
+      "responsibilities": {
+        "design": "Concevoir le site et son identité visuelle",
+        "content": "Écrire les contenus en français et en anglais",
+        "build": "Développer le site et le formulaire de contact",
+        "run": "Mettre le site en production sur mon propre serveur, et le maintenir"
+      },
       "technical": {
         "validation": "Le formulaire de contact partage ses schémas Zod entre le client et le serveur.",
         "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
@@ -158,6 +173,21 @@
       "name": "Mi-Chat",
       "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
       "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
+      "role": "Conception, développement et mise en production · seul",
+      "overview": "Mi-Chat est une messagerie instantanée gratuite, pour discuter avec ses amis, seul à seul ou en groupe. On y partage des messages, des photos, des vidéos et des fichiers.",
+      "features": {
+        "friends": "Trouver des personnes et leur envoyer une demande d'ami",
+        "chat": "Discuter seul à seul ou en groupe",
+        "media": "Partager des photos, des vidéos et des fichiers, et les retrouver dans la galerie de la conversation",
+        "groups": "Gérer un groupe : ajouter des membres, nommer des administrateurs, donner des surnoms",
+        "presence": "Voir qui est en ligne"
+      },
+      "responsibilities": {
+        "design": "Concevoir l'application et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Faire arriver les messages en temps réel et afficher qui est en ligne",
+        "launch": "Mettre l'application en ligne"
+      },
       "technical": {
         "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
         "presence": "La présence gère plusieurs connexions par utilisateur : on reste en ligne après avoir fermé un seul onglet."
@@ -167,6 +197,21 @@
       "name": "Agendapp",
       "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
       "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
+      "role": "Conception, développement et mise en production · seul",
+      "overview": "Agendapp est un agenda en ligne pour organiser ses journées. On y planifie ses événements, on les marque comme faits ou manqués, et on suit ses statistiques dans le temps.",
+      "features": {
+        "plan": "Planifier des événements sur un calendrier, avec un niveau d'importance",
+        "status": "Marquer un événement comme fait ou manqué",
+        "stats": "Voir ses statistiques mensuelles et annuelles",
+        "sync": "Retrouver son agenda à jour en temps réel"
+      },
+      "responsibilities": {
+        "design": "Concevoir l'application et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Mettre en place la mise à jour en temps réel",
+        "tests": "Écrire des tests automatisés pour le serveur",
+        "launch": "Mettre l'application en ligne"
+      },
       "technical": {
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
         "tests": "Des tests Jest couvrent les endpoints d'authentification, de tokens et d'événements."

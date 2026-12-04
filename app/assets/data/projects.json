@@ -130,6 +130,21 @@
       "Traefik"
     ],
     "caseStudy": {
+      "role": "projects.portfolio.role",
+      "overview": "projects.portfolio.overview",
+      "features": [
+        "projects.portfolio.features.projects",
+        "projects.portfolio.features.career",
+        "projects.portfolio.features.skills",
+        "projects.portfolio.features.contact",
+        "projects.portfolio.features.languages"
+      ],
+      "responsibilities": [
+        "projects.portfolio.responsibilities.design",
+        "projects.portfolio.responsibilities.content",
+        "projects.portfolio.responsibilities.build",
+        "projects.portfolio.responsibilities.run"
+      ],
       "technical": [
         "projects.portfolio.technical.validation",
         "projects.portfolio.technical.operations",
@@ -150,6 +165,21 @@
     "endYear": 2024,
     "technos": ["Vue", "Express", "Socket.IO", "PostgreSQL"],
     "caseStudy": {
+      "role": "projects.miChat.role",
+      "overview": "projects.miChat.overview",
+      "features": [
+        "projects.miChat.features.friends",
+        "projects.miChat.features.chat",
+        "projects.miChat.features.media",
+        "projects.miChat.features.groups",
+        "projects.miChat.features.presence"
+      ],
+      "responsibilities": [
+        "projects.miChat.responsibilities.design",
+        "projects.miChat.responsibilities.build",
+        "projects.miChat.responsibilities.realtime",
+        "projects.miChat.responsibilities.launch"
+      ],
       "technical": [
         "projects.miChat.technical.tokens",
         "projects.miChat.technical.presence"
@@ -174,6 +204,21 @@
     "endYear": 2023,
     "technos": ["Vue", "TypeScript", "Express", "Socket.IO", "MongoDB", "Jest"],
     "caseStudy": {
+      "role": "projects.agendapp.role",
+      "overview": "projects.agendapp.overview",
+      "features": [
+        "projects.agendapp.features.plan",
+        "projects.agendapp.features.status",
+        "projects.agendapp.features.stats",
+        "projects.agendapp.features.sync"
+      ],
+      "responsibilities": [
+        "projects.agendapp.responsibilities.design",
+        "projects.agendapp.responsibilities.build",
+        "projects.agendapp.responsibilities.realtime",
+        "projects.agendapp.responsibilities.tests",
+        "projects.agendapp.responsibilities.launch"
+      ],
       "technical": [
         "projects.agendapp.technical.realtime",
         "projects.agendapp.technical.tests"

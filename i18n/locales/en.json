@@ -153,6 +153,21 @@
     "portfolio": {
       "name": "This portfolio",
       "description": "The site you're reading: my portfolio, with my projects, my skills and my experience.",
+      "role": "Design, development and deployment · solo",
+      "overview": "My portfolio presents my projects, my career and my skills. It's for recruiters and clients, who can contact me directly from the site.",
+      "features": {
+        "projects": "Browse my projects, each with its own page",
+        "career": "Follow my career, filtered by work or education",
+        "skills": "See my skills and the languages I speak",
+        "contact": "Contact me through a spam-protected form",
+        "languages": "Read the site in French or English"
+      },
+      "responsibilities": {
+        "design": "Design the site and its look",
+        "content": "Write the content in French and English",
+        "build": "Build the site and the contact form",
+        "run": "Run the site in production on my own server, and maintain it"
+      },
       "technical": {
         "validation": "The contact form shares its Zod schemas between client and server.",
         "operations": "Structured logging, Sentry error monitoring and a Content Security Policy.",
@@ -164,6 +179,21 @@
       "name": "Mi-Chat",
       "description": "An instant messaging app to chat one-to-one or in groups, and share photos and videos.",
       "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
+      "role": "Design, development and deployment · solo",
+      "overview": "Mi-Chat is a free instant messaging app to chat with friends, one-to-one or in groups. People share messages, photos, videos and files.",
+      "features": {
+        "friends": "Find people and send them a friend request",
+        "chat": "Chat one-to-one or in groups",
+        "media": "Share photos, videos and files, and find them again in the conversation's gallery",
+        "groups": "Manage a group: add members, appoint admins, give nicknames",
+        "presence": "See who is online"
+      },
+      "responsibilities": {
+        "design": "Design the app and its screens",
+        "build": "Build the whole app, from the interface to the server",
+        "realtime": "Deliver messages in real time and show who is online",
+        "launch": "Put the app online"
+      },
       "technical": {
         "tokens": "Reusing a rotated refresh token revokes every session of that user.",
         "presence": "Presence tracks several connections per user, so closing one tab does not show them offline."
@@ -173,6 +203,21 @@
       "name": "Agendapp",
       "description": "A calendar to plan your events, with monthly and yearly statistics on what was done or missed.",
       "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
+      "role": "Design, development and deployment · solo",
+      "overview": "Agendapp is an online calendar to organize your days. People plan their events, mark them as done or missed, and follow their statistics over time.",
+      "features": {
+        "plan": "Plan events on a calendar, with a level of importance",
+        "status": "Mark an event as done or missed",
+        "stats": "See monthly and yearly statistics",
+        "sync": "Keep your calendar up to date in real time"
+      },
+      "responsibilities": {
+        "design": "Design the app and its screens",
+        "build": "Build the whole app, from the interface to the server",
+        "realtime": "Set up real-time updates",
+        "tests": "Write automated tests for the server",
+        "launch": "Put the app online"
+      },
       "technical": {
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
         "tests": "Jest tests cover the authentication, token and event endpoints."
