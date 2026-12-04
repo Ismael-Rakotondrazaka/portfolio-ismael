@@ -112,7 +112,6 @@ export default defineNuxtConfig({
     'nuxt-zod-i18n',
     '@nuxtjs/i18n',
     '@vee-validate/nuxt',
-    '@vueuse/motion/nuxt',
     'shadcn-nuxt',
     '@nuxtjs/seo',
     'nuxt-security',

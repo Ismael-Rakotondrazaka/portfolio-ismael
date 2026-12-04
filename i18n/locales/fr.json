@@ -250,7 +250,6 @@
     }
   },
   "experiences": {
-    "title": "Expériences",
     "locations": {
       "remote": "Télétravail",
       "antananarivo": "Antananarivo, Madagascar"
@@ -347,7 +346,6 @@
     }
   },
   "educations": {
-    "title": "Formation",
     "items": {
       "master": {
         "title": "Master professionnel",
@@ -433,11 +431,6 @@
     },
     "empty": {
       "noCountry": "Aucun pays trouvé"
-    },
-    "sidebar": {
-      "title": "Navigation",
-      "description": "Liens vers les sections de la page.",
-      "toggle": "Ouvrir ou fermer le menu"
     },
     "close": "Fermer",
     "language": "Changer de langue",

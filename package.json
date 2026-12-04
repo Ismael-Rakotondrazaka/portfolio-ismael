@@ -30,7 +30,6 @@
     "@sentry/nuxt": "^11.20.0",
     "@unhead/vue": "^3.1.7",
     "@vueuse/core": "^15.1.0",
-    "@vueuse/motion": "^3.0.3",
     "base-vue-phone-input": "^0.1.13",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -47,14 +46,12 @@
     "vue": "^3.5.46",
     "vue-router": "^5.5.3",
     "vue-sonner": "^2.0.9",
-    "winston": "^3.19.0",
     "xss": "^1.0.17",
     "zod": "^3.25.76",
     "zod-form-data": "^2.0.8"
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/simple-icons": "^1.2.105",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.4",
     "@vee-validate/nuxt": "^4.15.1",

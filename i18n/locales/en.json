@@ -256,7 +256,6 @@
     }
   },
   "experiences": {
-    "title": "Experience",
     "locations": {
       "remote": "Remote",
       "antananarivo": "Antananarivo, Madagascar"
@@ -353,7 +352,6 @@
     }
   },
   "educations": {
-    "title": "Education",
     "items": {
       "master": {
         "title": "Professional Master's degree",
@@ -433,11 +431,6 @@
     },
     "empty": {
       "noCountry": "No country found"
-    },
-    "sidebar": {
-      "title": "Navigation",
-      "description": "Links to the sections of the page.",
-      "toggle": "Open or close the menu"
     },
     "close": "Close",
     "language": "Change language",
