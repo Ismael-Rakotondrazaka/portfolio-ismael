@@ -15,6 +15,7 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
+  --color-emphasis: var(--emphasis);
   --color-primary-foreground: var(--primary-foreground);
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
@@ -46,6 +47,8 @@
   /* Navy is the only accent. */
   --primary: oklch(0.2672 0.0919 256.19);
   --primary-foreground: oklch(0.985 0 0);
+  /* Brighter blue on the navy hue: the hero headline highlight only. */
+  --emphasis: oklch(0.5 0.19 258);
   --secondary: oklch(0.96 0.005 255);
   --secondary-foreground: oklch(0.21 0.02 260);
   --muted: oklch(0.96 0.005 255);
@@ -72,6 +75,7 @@
   --popover-foreground: oklch(0.985 0 0);
   --primary: oklch(0.922 0 0);
   --primary-foreground: oklch(0.205 0 0);
+  --emphasis: oklch(0.72 0.14 255);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);

@@ -2,8 +2,10 @@
   "author": {
     "fullName": "Ismael RAKOTONDRAZAKA",
     "status": "Full-Stack Developer",
-    "pitch": "I turn business needs into reliable apps, from idea to launch.",
-    "availability": "Antananarivo, Madagascar (UTC+3) · Remote or relocation · Open to a full-time role or a freelance project"
+    "pitch": "I turn your {idea} into {highlight}.",
+    "availability": "Available · remote / freelance",
+    "pitchHighlight": "reliable products that are easy to use",
+    "pitchIdea": "ideas"
   },
   "header": {
     "projects": "Projects",
@@ -15,14 +17,10 @@
     "skills": "Skills"
   },
   "welcome": {
-    "greeting": "Hi, I'm",
     "cta": {
       "text": "Contact me"
     },
-    "imgAlt": "Portrait of {name}",
-    "projectsCta": {
-      "text": "See my projects"
-    }
+    "imgAlt": "Portrait of {name}"
   },
   "cv": {
     "download": "Download my CV",
@@ -73,7 +71,7 @@
     "page": {
       "lead": "The tools I use to take an app from idea to launch, and the languages I work in.",
       "seo": {
-        "description": "Skills of Ismael RAKOTONDRAZAKA, Full-Stack Developer: TypeScript, Vue/Nuxt, React/Next.js, Node.js, databases, DevOps and spoken languages."
+        "description": "Skills of Ismael RAKOTONDRAZAKA, Full-Stack Developer: TypeScript, Vue/Nuxt, React/Next.js, Node.js, databases and DevOps."
       }
     }
   },
@@ -241,7 +239,7 @@
       "label": "{count} project | {count} projects",
       "lead": "Products taken from idea to launch. For each one: the need, what I built, and the code.",
       "seo": {
-        "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: web apps taken from idea to launch, built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
+        "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: products taken from idea to launch, built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
       }
     },
     "detail": {
