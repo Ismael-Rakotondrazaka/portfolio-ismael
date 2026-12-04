@@ -5,7 +5,11 @@
     </ArrowLink>
 
     <PageHeader
-      :label="`${project.caseStudy.role ?? project.context} · ${project.years}`"
+      :label="
+        [project.caseStudy.role, project.context, project.years]
+          .filter(Boolean)
+          .join(' · ')
+      "
       :title="project.name"
       :lead="project.summary"
     />

@@ -97,8 +97,23 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "Un outil en ligne pour gérer les logements universitaires : candidatures, renouvellements de contrat et demandes de maintenance.",
+      "description": "Un outil en ligne pour le service du logement d'une université et ses résidents : candidatures, renouvellements et maintenance.",
       "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
+      "role": "Conception, développement et mise en production · seul",
+      "overview": "CampusFlow est une plateforme de gestion des logements universitaires, pour le service du logement d'une université et ses résidents. Elle remplace le papier : chaque demande est déposée en ligne, puis traitée par l'équipe concernée.",
+      "features": {
+        "apply": "Les futurs étudiants déposent leur candidature à un logement",
+        "renew": "Les résidents demandent le renouvellement annuel de leur contrat",
+        "repair": "Les résidents signalent un problème dans leur logement et suivent sa réparation",
+        "teams": "Chaque équipe ne voit que les demandes qu'elle traite",
+        "dashboard": "Le service du logement voit toutes les demandes d'un coup d'œil"
+      },
+      "responsibilities": {
+        "design": "Concevoir le parcours des candidatures, des renouvellements et de la maintenance",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "access": "Donner à chaque équipe et à chaque résident les bons accès",
+        "launch": "Mettre l'application en ligne"
+      },
       "technical": {
         "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
         "audit": "Les changements de statut des candidatures sont enregistrés dans un journal d'audit.",

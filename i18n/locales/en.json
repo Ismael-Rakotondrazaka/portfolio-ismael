@@ -103,8 +103,23 @@
     },
     "campusFlow": {
       "name": "CampusFlow",
-      "description": "An online tool to manage university housing: applications, contract renewals and maintenance requests.",
+      "description": "An online tool for a university's housing office and its residents: applications, renewals and maintenance.",
       "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
+      "role": "Design, development and deployment · solo",
+      "overview": "CampusFlow is a platform to manage university housing, for a university's housing office and its residents. It replaces paper: every request is made online, then handled by the right team.",
+      "features": {
+        "apply": "Prospective students apply for housing",
+        "renew": "Residents request the yearly renewal of their contract",
+        "repair": "Residents report a problem in their housing and follow its repair",
+        "teams": "Each team sees only the requests it handles",
+        "dashboard": "The housing office sees all requests at a glance"
+      },
+      "responsibilities": {
+        "design": "Design the flow for applications, renewals and maintenance",
+        "build": "Build the whole app, from the interface to the server",
+        "access": "Give each team and each resident the right access",
+        "launch": "Put the app online"
+      },
       "technical": {
         "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
         "audit": "Status changes on applications are recorded in an audit log.",

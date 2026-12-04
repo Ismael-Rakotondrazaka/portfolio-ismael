@@ -48,6 +48,21 @@
     "endYear": 2026,
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL"],
     "caseStudy": {
+      "role": "projects.campusFlow.role",
+      "overview": "projects.campusFlow.overview",
+      "features": [
+        "projects.campusFlow.features.apply",
+        "projects.campusFlow.features.renew",
+        "projects.campusFlow.features.repair",
+        "projects.campusFlow.features.teams",
+        "projects.campusFlow.features.dashboard"
+      ],
+      "responsibilities": [
+        "projects.campusFlow.responsibilities.design",
+        "projects.campusFlow.responsibilities.build",
+        "projects.campusFlow.responsibilities.access",
+        "projects.campusFlow.responsibilities.launch"
+      ],
       "technical": [
         "projects.campusFlow.technical.workflow",
         "projects.campusFlow.technical.audit",
