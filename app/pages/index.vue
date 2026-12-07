@@ -2,9 +2,9 @@
   <div>
     <WelcomeSection />
 
-    <HomeTagline />
-
     <ProjectsSection />
+
+    <HomeProcess />
 
     <ExperienceSection />
 

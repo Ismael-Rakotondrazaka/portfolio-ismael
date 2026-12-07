@@ -8,6 +8,8 @@ export type Experience = {
   period: string;
   post: string;
   start: string;
+  /** One line for the home page. */
+  summary?: string;
   technos: string[];
 };
 

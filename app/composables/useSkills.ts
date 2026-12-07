@@ -8,6 +8,7 @@ export const useSkills = () => {
 
   const skillGroups = computed<SkillGroup[]>(() =>
     skillGroupsData.map(group => ({
+      id: group.id,
       skills: group.skills,
       text: t(group.text),
       title: t(group.title),

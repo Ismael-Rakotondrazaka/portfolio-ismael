@@ -260,7 +260,8 @@
         "observability": "Mise en place de logs structurés et du traçage des requêtes.",
         "api": "Mise en place de la supervision des webhooks partenaires et contribution à l'API REST partenaires.",
         "tests": "Extension de la couverture de tests avec Vitest et Playwright."
-      }
+      },
+      "summary": "Fonctionnalités full-stack d'une plateforme de cautions et de paiements, avec logs et supervision en production."
     },
     "elano": {
       "post": "Développeur Full-Stack, Freelance",
@@ -292,7 +293,8 @@
             "tests": "Une suite de tests Deno vérifie des politiques de sécurité au niveau des lignes (RLS), des triggers et des edge functions."
           }
         }
-      }
+      },
+      "summary": "Quatre produits pour des startups, dont une application mobile publiée sur l'App Store et Google Play."
     },
     "mit": {
       "post": "Développeur Full-Stack, Freelance",
@@ -314,7 +316,8 @@
             "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
           }
         }
-      }
+      },
+      "summary": "Seul développeur d'une plateforme de formation en ligne pour les enseignants, de la conception au déploiement."
     },
     "oceantrade": {
       "post": "Développeur web stagiaire",
@@ -470,10 +473,6 @@
     "newTab": "(s'ouvre dans un nouvel onglet)"
   },
   "home": {
-    "tagline": {
-      "title": "De l'idée à la mise en ligne.",
-      "text": "Je prends en charge le produit de bout en bout : conception, code, déploiement et suivi en production."
-    },
     "projects": {
       "title": "Projets phares"
     },
@@ -484,6 +483,27 @@
     "skills": {
       "title": "Ce que j'utilise",
       "link": "Toutes les compétences"
+    },
+    "process": {
+      "title": "Ma façon de travailler",
+      "steps": {
+        "understand": {
+          "title": "Comprendre et proposer",
+          "text": "On cerne le problème ensemble, puis je vous propose des solutions."
+        },
+        "design": {
+          "title": "Concevoir",
+          "text": "On valide ensemble la solution retenue avant de la construire."
+        },
+        "build": {
+          "title": "Construire et mettre en ligne",
+          "text": "Des livraisons régulières, que vous pouvez essayer à chaque étape."
+        },
+        "follow": {
+          "title": "Suivre en production",
+          "text": "Après la mise en ligne, je reste présent pour que tout continue de bien fonctionner."
+        }
+      }
     }
   }
 }

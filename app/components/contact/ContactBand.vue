@@ -11,15 +11,19 @@
           <p class="text-muted-foreground mt-3 text-lg">
             {{ $t('contact.band.text') }}
           </p>
-          <Button as-child size="lg" class="mt-6">
-            <NuxtLinkLocale
-              :to="{ name: 'contact' }"
-              data-track="contact_cta_clicked"
-              data-track-location="home_contact"
-            >
-              {{ $t('welcome.cta.text') }}
-            </NuxtLinkLocale>
-          </Button>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <Button as-child size="lg">
+              <NuxtLinkLocale
+                :to="{ name: 'contact' }"
+                data-track="contact_cta_clicked"
+                data-track-location="home_contact"
+              >
+                {{ $t('welcome.cta.text') }}
+              </NuxtLinkLocale>
+            </Button>
+
+            <CvDownloadButton v-if="cvUrl" size="lg" :url="cvUrl" />
+          </div>
         </div>
 
         <ContactChannels
@@ -30,3 +34,7 @@
     </Card>
   </PageSection>
 </template>
+
+<script lang="ts" setup>
+const cvUrl = useCvUrl();
+</script>

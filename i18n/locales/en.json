@@ -266,7 +266,8 @@
         "observability": "Built structured logging and request tracing.",
         "api": "Built monitoring for partner webhooks and contributed to the REST Partner API.",
         "tests": "Extended Vitest and Playwright coverage."
-      }
+      },
+      "summary": "Full-stack features for a deposit and payment platform, with logging and monitoring in production."
     },
     "elano": {
       "post": "Full-Stack Developer, Freelance",
@@ -298,7 +299,8 @@
             "tests": "A Deno test suite exercises row-level security policies, triggers and edge functions."
           }
         }
-      }
+      },
+      "summary": "Four products for startups, including a mobile app published on the App Store and Google Play."
     },
     "mit": {
       "post": "Full-Stack Developer, Freelance",
@@ -320,7 +322,8 @@
             "handover": "Wrote the admin documentation and trained the administrators."
           }
         }
-      }
+      },
+      "summary": "Sole developer of an online training platform for teachers, from design to deployment."
     },
     "oceantrade": {
       "post": "Web Developer Intern",
@@ -470,10 +473,6 @@
     "newTab": "(opens in a new tab)"
   },
   "home": {
-    "tagline": {
-      "title": "From idea to launch.",
-      "text": "I take the product end to end: design, code, deployment and monitoring in production."
-    },
     "projects": {
       "title": "Featured projects"
     },
@@ -484,6 +483,27 @@
     "skills": {
       "title": "What I work with",
       "link": "All skills"
+    },
+    "process": {
+      "title": "How I work",
+      "steps": {
+        "understand": {
+          "title": "Understand and propose",
+          "text": "We pin down the problem together, then I suggest solutions."
+        },
+        "design": {
+          "title": "Design",
+          "text": "We agree on the chosen solution together before building it."
+        },
+        "build": {
+          "title": "Build and launch",
+          "text": "Regular deliveries you can try at every step."
+        },
+        "follow": {
+          "title": "Follow up in production",
+          "text": "After launch, I stay involved so everything keeps running smoothly."
+        }
+      }
     }
   }
 }

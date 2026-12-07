@@ -21,6 +21,9 @@
             {{ experience.post }}
           </h3>
           <p class="text-muted-foreground">{{ experience.company.name }}</p>
+          <p v-if="experience.summary" class="text-foreground/90 mt-2">
+            {{ experience.summary }}
+          </p>
         </div>
       </li>
     </ul>

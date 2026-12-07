@@ -27,6 +27,7 @@ export const useExperiences = () => {
       period: t(experience.period),
       post: t(experience.post),
       start: experience.start,
+      summary: experience.summary && t(experience.summary),
       technos: experience.technos,
     }))
   );
