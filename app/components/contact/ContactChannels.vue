@@ -25,12 +25,13 @@
             {{ channel.text }}
           </span>
         </span>
-        <span
+        <Icon
           v-if="channel.external"
-          class="text-primary text-sm"
+          name="mdi:arrow-top-right"
+          size="1rem"
+          class="text-primary shrink-0 motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
           aria-hidden="true"
-          >↗</span
-        >
+        />
       </NuxtLink>
     </li>
   </ul>

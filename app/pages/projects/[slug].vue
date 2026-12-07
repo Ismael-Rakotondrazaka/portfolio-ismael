@@ -130,10 +130,18 @@
       <NuxtLinkLocale
         v-if="previous"
         :to="projectRoute(previous.id)"
-        class="bg-card hover:border-primary/40 rounded-lg border p-5"
+        class="group bg-card hover:border-primary/40 rounded-lg border p-5"
       >
-        <span class="text-muted-foreground block text-sm font-medium">
-          ← {{ $t('projects.detail.previous') }}
+        <span
+          class="text-muted-foreground flex items-center gap-1 text-sm font-medium"
+        >
+          <Icon
+            name="mdi:arrow-left"
+            size="1rem"
+            class="motion-safe:transition-transform motion-safe:group-hover:-translate-x-0.5"
+            aria-hidden="true"
+          />
+          {{ $t('projects.detail.previous') }}
         </span>
         <span class="text-foreground mt-1 block font-bold">
           {{ previous.name }}
@@ -142,10 +150,18 @@
       <NuxtLinkLocale
         v-if="next"
         :to="projectRoute(next.id)"
-        class="bg-card hover:border-primary/40 rounded-lg border p-5 text-right md:col-start-2"
+        class="group bg-card hover:border-primary/40 rounded-lg border p-5 text-right md:col-start-2"
       >
-        <span class="text-muted-foreground block text-sm font-medium">
-          {{ $t('projects.detail.next') }} →
+        <span
+          class="text-muted-foreground flex items-center justify-end gap-1 text-sm font-medium"
+        >
+          {{ $t('projects.detail.next') }}
+          <Icon
+            name="mdi:arrow-right"
+            size="1rem"
+            class="motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5"
+            aria-hidden="true"
+          />
         </span>
         <span class="text-foreground mt-1 block font-bold">
           {{ next.name }}
