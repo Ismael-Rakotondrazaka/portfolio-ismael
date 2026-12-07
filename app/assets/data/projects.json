@@ -83,7 +83,7 @@
     "featured": true,
     "name": "projects.smallOffices.name",
     "summary": "projects.smallOffices.description",
-    "context": "projects.contexts.solo",
+    "context": "projects.contexts.personal",
     "startYear": 2025,
     "endYear": 2025,
     "technos": ["Nuxt 4", "Prisma", "Vitest"],

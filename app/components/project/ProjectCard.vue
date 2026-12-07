@@ -19,7 +19,7 @@
 
     <div class="flex flex-1 flex-col gap-3 p-6">
       <p class="text-muted-foreground text-sm font-medium">
-        {{ project.context }} · {{ project.years }}
+        {{ project.caseStudy.role ?? project.context }}
       </p>
       <component
         :is="titleTag"

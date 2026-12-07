@@ -20,7 +20,7 @@ export interface ProjectCaseStudy {
   overview?: string;
   /** My responsibilities, each starting with a verb. */
   responsibilities?: string[];
-  /** Role and team size, shown above the title, e.g. "Design and development · solo". */
+  /** Role, shown above the title, e.g. "Design, development and deployment". */
   role?: string;
   technical: string[];
 }
