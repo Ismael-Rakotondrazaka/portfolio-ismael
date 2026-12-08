@@ -13,18 +13,19 @@ import 'vue-sonner/style.css';
 
 import { Toaster } from '@/components/ui/sonner';
 
-const { t } = useI18n({ useScope: 'global' });
+const { locale, t } = useI18n({ useScope: 'global' });
 
 const title = () => t('seo.title');
 const description = () => t('nuxtSiteConfig.description');
+const shareImage = () => `/card-${locale.value}.png`;
 
 useSeoMeta({
   ogDescription: description,
-  ogImage: '/card-rakotondrazaka-fitia-ismael.png',
+  ogImage: shareImage,
   ogTitle: title,
   twitterCard: 'summary_large_image',
   twitterDescription: description,
-  twitterImage: '/card-rakotondrazaka-fitia-ismael.png',
+  twitterImage: shareImage,
   twitterTitle: title,
 });
 
