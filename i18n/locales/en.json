@@ -261,7 +261,6 @@
     "agendapp": {
       "name": "Agendapp",
       "description": "A calendar to plan your events, with monthly and yearly statistics on what was done or missed.",
-      "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
       "role": "Design, development and deployment",
       "overview": "For organizing your days and following your habits over time.",
       "features": {
@@ -280,6 +279,20 @@
       "technical": {
         "realtime": "Socket.IO connections are authenticated, and each user joins their own channel.",
         "tests": "Jest tests cover the authentication, token and event endpoints."
+      },
+      "images": {
+        "cover": "Agendapp on a phone: the home page, the day's events, the month calendar, a new event and the statistics",
+        "dashboard": "The Agendapp dashboard on a computer: a date picker, the day's events and the month calendar",
+        "createEvent": "Creating an event on a computer, with its title, importance level, day and time",
+        "stats": "The monthly and yearly statistics on a computer: events done, missed and pending",
+        "home": "The Agendapp home page on a computer",
+        "mobile": {
+          "home": "The Agendapp home page on a phone",
+          "day": "The day's events on a phone",
+          "calendar": "The month calendar on a phone",
+          "createEvent": "Creating an event on a phone",
+          "stats": "The month's statistics on a phone"
+        }
       }
     },
     "allProjects": "All projects",

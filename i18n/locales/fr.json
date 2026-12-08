@@ -255,7 +255,6 @@
     "agendapp": {
       "name": "Agendapp",
       "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
-      "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
       "role": "Conception, développement et mise en production",
       "overview": "Pour organiser ses journées et suivre ses habitudes dans le temps.",
       "features": {
@@ -274,6 +273,20 @@
       "technical": {
         "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
         "tests": "Des tests Jest couvrent les endpoints d'authentification, de tokens et d'événements."
+      },
+      "images": {
+        "cover": "Agendapp sur téléphone : la page d'accueil, les événements du jour, le calendrier du mois, un nouvel événement et les statistiques",
+        "dashboard": "Le tableau de bord d'Agendapp sur ordinateur : le choix de la date, les événements du jour et le calendrier du mois",
+        "createEvent": "La création d'un événement sur ordinateur, avec son titre, son niveau d'importance, son jour et son horaire",
+        "stats": "Les statistiques mensuelles et annuelles sur ordinateur : événements faits, manqués et à venir",
+        "home": "La page d'accueil d'Agendapp sur ordinateur",
+        "mobile": {
+          "home": "La page d'accueil d'Agendapp sur téléphone",
+          "day": "Les événements du jour sur téléphone",
+          "calendar": "Le calendrier du mois sur téléphone",
+          "createEvent": "La création d'un événement sur téléphone",
+          "stats": "Les statistiques du mois sur téléphone"
+        }
       }
     },
     "allProjects": "Tous les projets",
