@@ -6,7 +6,10 @@ export interface Project {
   featured: boolean;
   /** Also the URL slug of the project page. */
   id: string;
+  /** The first image is the cover; the others are the desktop screenshots. */
   images: ProjectImage[];
+  /** Phone screens, shown in a row at the top of the project page instead of the cover. */
+  mobileImages?: ProjectImage[];
   name: string;
   source: string;
   summary: string;
@@ -33,5 +36,8 @@ export interface ProjectData extends Omit<Project, 'years'> {
 
 export interface ProjectImage {
   alt: string;
+  /** Pixel size of the file, needed by the full-screen viewer. */
+  height: number;
   src: string;
+  width: number;
 }

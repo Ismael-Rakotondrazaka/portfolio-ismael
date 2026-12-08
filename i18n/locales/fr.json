@@ -80,7 +80,6 @@
     "openMind": {
       "name": "OpenMind",
       "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir, avec des notifications en temps réel.",
-      "imgAlt": "Page d'un article OpenMind avec son auteur, ses mots-clés, sa photo de couverture, ses réactions et son nombre de commentaires",
       "role": "Conception, développement et mise en production",
       "overview": "Pour tous ceux qui veulent partager leurs idées et en discuter avec leurs lecteurs.",
       "features": {
@@ -99,6 +98,20 @@
         "notifications": "Les notifications passent par une file d'attente en base de données, traitée chaque minute, puis sont envoyées par WebSocket.",
         "uploads": "Les images sont envoyées directement sur S3 avec des URL présignées, après vérification des droits.",
         "ci": "GitHub Actions vérifie les types et le lint, puis construit les images Docker."
+      },
+      "images": {
+        "cover": "OpenMind sur téléphone : le fil d'articles, un article, les notifications, un profil et l'éditeur",
+        "feed": "Le fil d'articles d'OpenMind sur ordinateur, avec un article, ses mots-clés, sa photo de couverture et ses réactions",
+        "article": "Un article d'OpenMind sur ordinateur, avec son auteur, ses mots-clés, sa photo de couverture et ses réactions",
+        "editor": "L'éditeur d'OpenMind sur ordinateur, avec un article en cours d'écriture",
+        "notifications": "Les notifications d'OpenMind sur ordinateur : réactions, commentaires, réponses et nouveaux abonnés",
+        "mobile": {
+          "feed": "Le fil d'articles d'OpenMind sur téléphone",
+          "article": "Un article d'OpenMind sur téléphone",
+          "notifications": "Les notifications d'OpenMind sur téléphone",
+          "profile": "Le profil d'une autrice sur téléphone",
+          "editor": "L'éditeur d'OpenMind sur téléphone"
+        }
       }
     },
     "campusFlow": {
@@ -241,7 +254,8 @@
       "screenshots": "Captures d'écran",
       "previous": "Projet précédent",
       "next": "Projet suivant",
-      "otherProjects": "Autres projets"
+      "otherProjects": "Autres projets",
+      "mobileScreens": "Captures d'écran sur téléphone"
     }
   },
   "experiences": {

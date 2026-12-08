@@ -86,7 +86,6 @@
     "openMind": {
       "name": "OpenMind",
       "description": "A blogging platform to write, save and comment on articles and react to them, with real-time notifications.",
-      "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
       "role": "Design, development and deployment",
       "overview": "For anyone who wants to share their ideas and discuss them with their readers.",
       "features": {
@@ -105,6 +104,20 @@
         "notifications": "Notifications go through a database queue, processed every minute and sent over WebSocket.",
         "uploads": "Images are uploaded straight to S3 with presigned URLs, after a permission check.",
         "ci": "GitHub Actions runs typecheck and lint, then builds the Docker images."
+      },
+      "images": {
+        "cover": "OpenMind on a phone: the feed, an article, notifications, a profile and the editor",
+        "feed": "The OpenMind feed on a computer, with an article, its tags, its cover photo and its reactions",
+        "article": "An OpenMind article on a computer, with its author, tags, cover photo and reactions",
+        "editor": "The OpenMind editor on a computer, with an article being written",
+        "notifications": "OpenMind notifications on a computer: reactions, comments, replies and new followers",
+        "mobile": {
+          "feed": "The OpenMind feed on a phone",
+          "article": "An OpenMind article on a phone",
+          "notifications": "OpenMind notifications on a phone",
+          "profile": "An author's profile on a phone",
+          "editor": "The OpenMind editor on a phone"
+        }
       }
     },
     "campusFlow": {
@@ -247,7 +260,8 @@
       "screenshots": "Screenshots",
       "previous": "Previous project",
       "next": "Next project",
-      "otherProjects": "Other projects"
+      "otherProjects": "Other projects",
+      "mobileScreens": "Phone screenshots"
     }
   },
   "experiences": {

@@ -28,7 +28,15 @@ export const useProjects = () => {
       id: project.id,
       images: project.images.map(image => ({
         alt: t(image.alt),
+        height: image.height,
         src: image.src,
+        width: image.width,
+      })),
+      mobileImages: project.mobileImages?.map(image => ({
+        alt: t(image.alt),
+        height: image.height,
+        src: image.src,
+        width: image.width,
       })),
       name: t(project.name),
       source: project.source,

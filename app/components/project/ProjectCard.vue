@@ -6,6 +6,7 @@
         :src="cover.src"
         :alt="cover.alt"
         sizes="sm:100vw md:50vw lg:380px"
+        format="webp"
         class="h-full w-full object-cover object-top"
       />
       <ImagePlaceholder v-else class="h-full" />

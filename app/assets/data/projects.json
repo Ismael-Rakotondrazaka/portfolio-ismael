@@ -31,8 +31,66 @@
     },
     "images": [
       {
-        "src": "/images/illustrations/illustration-openmind.png",
-        "alt": "projects.openMind.imgAlt"
+        "src": "/images/projects/openmind/cover.png",
+        "alt": "projects.openMind.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/openmind/feed.png",
+        "alt": "projects.openMind.images.feed",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/article.png",
+        "alt": "projects.openMind.images.article",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/editor.png",
+        "alt": "projects.openMind.images.editor",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/notifications.png",
+        "alt": "projects.openMind.images.notifications",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/openmind/mobile-feed.png",
+        "alt": "projects.openMind.images.mobile.feed",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-article.png",
+        "alt": "projects.openMind.images.mobile.article",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-notifications.png",
+        "alt": "projects.openMind.images.mobile.notifications",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-profile.png",
+        "alt": "projects.openMind.images.mobile.profile",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-editor.png",
+        "alt": "projects.openMind.images.mobile.editor",
+        "width": 780,
+        "height": 1688
       }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/openmind",
@@ -72,7 +130,9 @@
     "images": [
       {
         "src": "/images/illustrations/illustration-campus-flow.png",
-        "alt": "projects.campusFlow.imgAlt"
+        "alt": "projects.campusFlow.imgAlt",
+        "width": 7680,
+        "height": 4320
       }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/campus-flow",
@@ -188,7 +248,9 @@
     "images": [
       {
         "src": "/images/illustrations/illustration-mi-chat.png",
-        "alt": "projects.miChat.imgAlt"
+        "alt": "projects.miChat.imgAlt",
+        "width": 1920,
+        "height": 1080
       }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/mi-chat",
@@ -227,7 +289,9 @@
     "images": [
       {
         "src": "/images/illustrations/illustration-agendapp.png",
-        "alt": "projects.agendapp.imgAlt"
+        "alt": "projects.agendapp.imgAlt",
+        "width": 1908,
+        "height": 1080
       }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/agendapp",
