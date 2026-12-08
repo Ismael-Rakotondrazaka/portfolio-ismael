@@ -180,6 +180,20 @@
         "admin": "Admin API for offices, photos, services and leads, with admin pages for offices and leads.",
         "geo": "Finds the Paris district of an office from its coordinates.",
         "tests": "Vitest tests for pages, API routes and shared code."
+      },
+      "images": {
+        "cover": "Small Offices on a phone: the home page, the search filters, the map of Paris, an office page and the visit request form",
+        "search": "The office search on a computer, with the results next to a map of Paris and its arrondissements",
+        "office": "An office page on a computer, with its photos, services and location",
+        "adminOfficeEdit": "The admin office editor on a computer, with the office's address and its marker on the map",
+        "adminLeads": "The admin list of visit requests on a computer",
+        "mobile": {
+          "home": "The Small Offices home page on a phone",
+          "searchFilters": "The search filters on a phone",
+          "searchMap": "Offices on the map of Paris on a phone",
+          "office": "An office page on a phone",
+          "lead": "The visit request form on a phone"
+        }
       }
     },
     "portfolio": {

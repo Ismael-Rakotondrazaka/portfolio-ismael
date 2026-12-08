@@ -225,7 +225,70 @@
         "projects.smallOffices.technical.tests"
       ]
     },
-    "images": [],
+    "images": [
+      {
+        "src": "/images/projects/small-offices/cover.png",
+        "alt": "projects.smallOffices.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/small-offices/search.png",
+        "alt": "projects.smallOffices.images.search",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/office.png",
+        "alt": "projects.smallOffices.images.office",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/admin-office-edit.png",
+        "alt": "projects.smallOffices.images.adminOfficeEdit",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/admin-leads.png",
+        "alt": "projects.smallOffices.images.adminLeads",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/small-offices/mobile-home.png",
+        "alt": "projects.smallOffices.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-search-filters.png",
+        "alt": "projects.smallOffices.images.mobile.searchFilters",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-search-map.png",
+        "alt": "projects.smallOffices.images.mobile.searchMap",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-office.png",
+        "alt": "projects.smallOffices.images.mobile.office",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-lead.png",
+        "alt": "projects.smallOffices.images.mobile.lead",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/small-offices-demo",
     "demo": "https://small-offices.onrender.com"
   },

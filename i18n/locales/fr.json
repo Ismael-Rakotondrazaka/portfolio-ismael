@@ -174,6 +174,20 @@
         "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
         "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",
         "tests": "Tests Vitest sur les pages, les routes d'API et le code partagé."
+      },
+      "images": {
+        "cover": "Small Offices sur téléphone : la page d'accueil, les filtres de recherche, la carte de Paris, la fiche d'un bureau et la demande de visite",
+        "search": "La recherche de bureaux sur ordinateur, avec les résultats à côté d'une carte de Paris et de ses arrondissements",
+        "office": "La fiche d'un bureau sur ordinateur, avec ses photos, ses services et son emplacement",
+        "adminOfficeEdit": "L'édition d'un bureau dans l'espace d'administration, avec son adresse et son repère sur la carte",
+        "adminLeads": "La liste des demandes de visite dans l'espace d'administration",
+        "mobile": {
+          "home": "La page d'accueil de Small Offices sur téléphone",
+          "searchFilters": "Les filtres de recherche sur téléphone",
+          "searchMap": "Les bureaux sur la carte de Paris sur téléphone",
+          "office": "La fiche d'un bureau sur téléphone",
+          "lead": "Le formulaire de demande de visite sur téléphone"
+        }
       }
     },
     "portfolio": {
