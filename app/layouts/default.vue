@@ -9,7 +9,19 @@
     <HeaderComponent />
     <main id="main-content" tabindex="-1" class="outline-none">
       <slot />
+
+      <ContactBand v-if="showContactBand" />
     </main>
     <FooterComponent />
   </div>
 </template>
+
+<script lang="ts" setup>
+const route = useRoute();
+const getRouteBaseName = useRouteBaseName();
+
+// The contact page is the contact itself; the legal notice is not a place to pitch.
+const showContactBand = computed(
+  () => !['contact', 'legal'].includes(String(getRouteBaseName(route) ?? ''))
+);
+</script>

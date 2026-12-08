@@ -11,8 +11,6 @@
     <SkillsSection />
 
     <AboutSection />
-
-    <ContactBand />
   </div>
 </template>
 
