@@ -43,10 +43,10 @@
     },
     "groupTexts": {
       "frontend": "Fast, accessible web and mobile interfaces.",
-      "backend": "Reliable APIs: validation, payments and real-time features.",
+      "backend": "Reliable, secure APIs, from the data model to real-time features.",
       "data": "Clear data models and controlled migrations.",
       "devops": "Automated releases and monitored production.",
-      "tools": "Testing, version control and modelling, to ship with confidence."
+      "tools": "Testing, version control and modeling, to ship with confidence."
     },
     "languages": {
       "title": "Spoken languages",

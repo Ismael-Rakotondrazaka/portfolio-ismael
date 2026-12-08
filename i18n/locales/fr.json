@@ -37,7 +37,7 @@
     },
     "groupTexts": {
       "frontend": "Des interfaces web et mobiles rapides et accessibles.",
-      "backend": "Des API fiables : validation, paiements et temps réel.",
+      "backend": "Des API fiables et sécurisées, du modèle de données au temps réel.",
       "data": "Des modèles de données clairs et des migrations maîtrisées.",
       "devops": "Des livraisons automatisées et une production surveillée.",
       "tools": "Tests, versionnement et modélisation, pour livrer sereinement."

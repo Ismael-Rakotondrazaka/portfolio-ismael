@@ -4,7 +4,7 @@
 
     <CvDownloadButton v-if="cvUrl" class="-mt-4 mb-10" :url="cvUrl" />
 
-    <div class="grid gap-x-10 gap-y-8 md:grid-cols-2">
+    <div class="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
       <SkillGroupItem
         v-for="group in skillGroups"
         :key="group.title"
@@ -12,6 +12,10 @@
         heading-tag="h2"
       />
     </div>
+
+    <ArrowLink :to="{ name: 'projects' }" class="mt-10">
+      {{ $t('projects.allProjects') }}
+    </ArrowLink>
 
     <section class="mt-16 md:mt-20">
       <SectionHeading>{{ $t('skills.languages.title') }}</SectionHeading>
