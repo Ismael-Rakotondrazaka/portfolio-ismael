@@ -408,7 +408,6 @@
           "text": "Send",
           "loadingText": "Sending..."
         },
-        "replyTime": "I reply within 24 hours.",
         "optional": "(optional)",
         "privacy": "Your name, email, phone and message are only used to reply to you. This form is protected by reCAPTCHA, and the Google {privacyPolicy} and {terms} apply.",
         "privacyPolicy": "Privacy Policy",
@@ -444,7 +443,7 @@
   },
   "contact": {
     "title": "Contact",
-    "lead": "A role or a project? Tell me about it here, I reply within 24 hours. You can also reach me by email, phone or LinkedIn.",
+    "lead": "A role or a project? Tell me about it, I reply within 24 hours.",
     "channels": {
       "title": "Other ways to reach me",
       "email": "Email",

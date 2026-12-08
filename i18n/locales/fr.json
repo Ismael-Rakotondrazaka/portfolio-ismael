@@ -408,7 +408,6 @@
           "text": "Envoyer",
           "loadingText": "Envoi en cours..."
         },
-        "replyTime": "Je réponds sous 24 heures.",
         "optional": "(facultatif)",
         "privacy": "Votre nom, votre e-mail, votre téléphone et votre message ne servent qu'à vous répondre. Ce formulaire est protégé par reCAPTCHA : les {privacyPolicy} et les {terms} de Google s'appliquent.",
         "privacyPolicy": "Règles de confidentialité",
@@ -444,7 +443,7 @@
   },
   "contact": {
     "title": "Contact",
-    "lead": "Un poste ou un projet ? Décrivez-le-moi ici, je réponds sous 24 heures. Vous pouvez aussi m'écrire par e-mail, par téléphone ou sur LinkedIn.",
+    "lead": "Un poste ou un projet ? Décrivez-le-moi, je réponds sous 24 heures.",
     "channels": {
       "title": "Autres moyens de me joindre",
       "email": "E-mail",

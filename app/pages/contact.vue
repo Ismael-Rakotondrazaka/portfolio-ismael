@@ -13,7 +13,7 @@
         </CardHeader>
         <CardContent>
           <ContactChannels
-            :ids="['email', 'phone', 'linkedin', 'github', 'website']"
+            :ids="['email', 'phone', 'linkedin', 'github']"
             location="contact_page"
           />
         </CardContent>

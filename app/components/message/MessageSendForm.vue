@@ -129,9 +129,6 @@ const createMessageHandler = handleSubmit(async values => {
       <CardTitle class="text-foreground text-lg font-bold">
         {{ $t('messages.store.form.title') }}
       </CardTitle>
-      <p class="text-muted-foreground text-sm">
-        {{ $t('messages.store.form.replyTime') }}
-      </p>
     </CardHeader>
 
     <CardContent v-if="sentToEmail" class="space-y-4">
