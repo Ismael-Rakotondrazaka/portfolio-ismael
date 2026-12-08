@@ -1,183 +1,227 @@
 <template>
-  <PageSection v-if="project">
-    <ArrowLink :to="{ name: 'projects' }" back class="mb-8">
-      {{ $t('projects.detail.back') }}
-    </ArrowLink>
-
-    <PageHeader
-      :label="
-        [project.caseStudy.role, project.context, project.years]
-          .filter(Boolean)
-          .join(' · ')
-      "
-      :title="project.name"
-      :lead="project.summary"
-    />
-
-    <div class="-mt-4 mb-10 flex flex-col gap-4 md:mb-14">
-      <TechnoList :technos="project.technos" />
-      <div class="flex flex-wrap gap-3">
-        <Button v-if="project.demo" as-child size="lg">
-          <NuxtLink
-            :to="project.demo"
-            target="_blank"
-            external
-            data-track="project_link_clicked"
-            :data-track-project_name="project.id"
-            data-track-link_type="demo"
-          >
-            {{ $t('projects.demo') }}
-            <Icon name="mdi:arrow-top-right" size="1rem" aria-hidden="true" />
-            <span class="sr-only">{{ $t('common.newTab') }}</span>
-          </NuxtLink>
-        </Button>
-        <Button as-child size="lg" variant="outline">
-          <NuxtLink
-            :to="project.source"
-            target="_blank"
-            external
-            data-track="project_link_clicked"
-            :data-track-project_name="project.id"
-            data-track-link_type="source"
-          >
-            <Icon name="mdi:github" size="1.125rem" aria-hidden="true" />
-            {{ $t('projects.source') }}
-            <span class="sr-only">{{ $t('common.newTab') }}</span>
-          </NuxtLink>
-        </Button>
-      </div>
-    </div>
-
-    <div class="bg-muted mb-12 overflow-hidden rounded-lg border md:mb-16">
-      <NuxtImg
-        v-if="cover"
-        :src="cover.src"
-        :alt="cover.alt"
-        sizes="sm:100vw lg:1100px"
-        class="w-full object-cover"
-      />
-      <ImagePlaceholder v-else />
-    </div>
-
-    <div class="max-w-3xl space-y-12">
-      <section
-        v-if="project.caseStudy.overview || project.caseStudy.features?.length"
-      >
-        <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.overview') }}
-        </h2>
-        <p
-          v-if="project.caseStudy.overview"
-          class="text-foreground/90 text-lg leading-relaxed"
-        >
-          {{ project.caseStudy.overview }}
-        </p>
-        <ul
-          v-if="project.caseStudy.features?.length"
-          class="text-foreground/90 mt-5 list-disc space-y-2 pl-5 text-lg leading-relaxed"
-        >
-          <li v-for="feature in project.caseStudy.features" :key="feature">
-            {{ feature }}
-          </li>
-        </ul>
-      </section>
-
-      <section v-if="project.caseStudy.responsibilities?.length">
-        <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-          {{ $t('projects.detail.responsibilities') }}
-        </h2>
-        <ol class="space-y-3">
-          <li
-            v-for="(item, i) in project.caseStudy.responsibilities"
-            :key="item"
-            class="bg-card flex gap-4 rounded-lg border p-4 text-lg"
-          >
-            <span class="text-primary font-bold tabular-nums">{{ i + 1 }}</span>
-            <span class="text-foreground/90">{{ item }}</span>
-          </li>
-        </ol>
-      </section>
-    </div>
-
-    <section v-if="screenshots.length" class="mt-12">
-      <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-        {{ $t('projects.detail.screenshots') }}
-      </h2>
-      <ul class="grid gap-6 md:grid-cols-2">
-        <li
-          v-for="image in screenshots"
-          :key="image.src"
-          class="bg-muted overflow-hidden rounded-lg border"
-        >
-          <NuxtImg
-            :src="image.src"
-            :alt="image.alt"
-            sizes="sm:100vw md:50vw lg:540px"
-            class="w-full"
-          />
-        </li>
-      </ul>
-    </section>
-
-    <section v-if="project.caseStudy.technical.length" class="mt-12 max-w-3xl">
-      <h2 class="text-foreground mb-4 text-2xl font-bold tracking-tight">
-        {{ $t('projects.detail.technical') }}
-      </h2>
-      <ul
-        class="text-muted-foreground list-disc space-y-2 pl-5 leading-relaxed"
-      >
-        <li v-for="item in project.caseStudy.technical" :key="item">
-          {{ item }}
-        </li>
-      </ul>
-    </section>
-
-    <nav
-      :aria-label="$t('projects.detail.otherProjects')"
-      class="mt-16 grid gap-4 md:grid-cols-2"
+  <div
+    v-if="project"
+    class="lg:grid lg:grid-cols-[minmax(0,1fr)_26rem] xl:grid-cols-[minmax(0,1fr)_30rem]"
+  >
+    <aside
+      class="bg-card border-b lg:sticky lg:top-16 lg:col-start-2 lg:row-start-1 lg:flex lg:h-[calc(100dvh-4rem)] lg:flex-col lg:border-b-0 lg:border-l"
     >
-      <NuxtLinkLocale
-        v-if="previous"
-        :to="projectRoute(previous.id)"
-        class="group bg-card hover:border-primary/40 rounded-lg border p-5"
-      >
-        <span
-          class="text-muted-foreground flex items-center gap-1 text-sm font-medium"
+      <div class="border-b px-4 py-3 md:px-5">
+        <ArrowLink :to="{ name: 'projects' }" back>
+          {{ $t('projects.detail.back') }}
+        </ArrowLink>
+      </div>
+
+      <div class="space-y-8 px-4 py-6 md:px-5 lg:flex-1 lg:overflow-y-auto">
+        <div>
+          <p class="text-muted-foreground mb-2 text-sm font-medium">
+            {{
+              [project.caseStudy.role, project.context, project.years]
+                .filter(Boolean)
+                .join(' · ')
+            }}
+          </p>
+          <h1
+            class="text-foreground text-4xl leading-tight font-extrabold tracking-tight"
+          >
+            {{ project.name }}
+          </h1>
+          <p class="text-muted-foreground mt-4 text-lg leading-relaxed">
+            {{ project.summary }}
+          </p>
+          <TechnoList class="mt-5" :technos="project.technos" />
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Button v-if="project.demo" as-child size="lg">
+              <NuxtLink
+                :to="project.demo"
+                target="_blank"
+                external
+                data-track="project_link_clicked"
+                :data-track-project_name="project.id"
+                data-track-link_type="demo"
+              >
+                {{ $t('projects.demo') }}
+                <Icon
+                  name="mdi:arrow-top-right"
+                  size="1rem"
+                  aria-hidden="true"
+                />
+                <span class="sr-only">{{ $t('common.newTab') }}</span>
+              </NuxtLink>
+            </Button>
+            <Button as-child size="lg" variant="outline">
+              <NuxtLink
+                :to="project.source"
+                target="_blank"
+                external
+                data-track="project_link_clicked"
+                :data-track-project_name="project.id"
+                data-track-link_type="source"
+              >
+                <Icon name="mdi:github" size="1.125rem" aria-hidden="true" />
+                {{ $t('projects.source') }}
+                <span class="sr-only">{{ $t('common.newTab') }}</span>
+              </NuxtLink>
+            </Button>
+          </div>
+        </div>
+
+        <section
+          v-if="
+            project.caseStudy.overview || project.caseStudy.features?.length
+          "
         >
-          <Icon
-            name="mdi:arrow-left"
-            size="1rem"
-            class="motion-safe:transition-transform motion-safe:group-hover:-translate-x-0.5"
-            aria-hidden="true"
-          />
-          {{ $t('projects.detail.previous') }}
-        </span>
-        <span class="text-foreground mt-1 block font-bold">
-          {{ previous.name }}
-        </span>
-      </NuxtLinkLocale>
-      <NuxtLinkLocale
-        v-if="next"
-        :to="projectRoute(next.id)"
-        class="group bg-card hover:border-primary/40 rounded-lg border p-5 text-right md:col-start-2"
+          <h2 class="text-foreground mb-3 text-xl font-bold tracking-tight">
+            {{ $t('projects.detail.overview') }}
+          </h2>
+          <p
+            v-if="project.caseStudy.overview"
+            class="text-foreground/90 leading-relaxed"
+          >
+            {{ project.caseStudy.overview }}
+          </p>
+          <ul
+            v-if="project.caseStudy.features?.length"
+            class="text-foreground/90 mt-4 list-disc space-y-1.5 pl-5 leading-relaxed"
+          >
+            <li v-for="feature in project.caseStudy.features" :key="feature">
+              {{ feature }}
+            </li>
+          </ul>
+        </section>
+
+        <section v-if="project.caseStudy.responsibilities?.length">
+          <h2 class="text-foreground mb-3 text-xl font-bold tracking-tight">
+            {{ $t('projects.detail.responsibilities') }}
+          </h2>
+          <ol class="space-y-2">
+            <li
+              v-for="(item, i) in project.caseStudy.responsibilities"
+              :key="item"
+              class="bg-background flex gap-3 rounded-lg border p-3"
+            >
+              <span class="text-primary font-bold tabular-nums">{{
+                i + 1
+              }}</span>
+              <span class="text-foreground/90">{{ item }}</span>
+            </li>
+          </ol>
+        </section>
+
+        <section v-if="project.caseStudy.technical.length">
+          <h2 class="text-foreground mb-3 text-xl font-bold tracking-tight">
+            {{ $t('projects.detail.technical') }}
+          </h2>
+          <ul
+            class="text-muted-foreground list-disc space-y-1.5 pl-5 text-sm leading-relaxed"
+          >
+            <li v-for="item in project.caseStudy.technical" :key="item">
+              {{ item }}
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <nav
+        :aria-label="$t('projects.detail.otherProjects')"
+        class="grid grid-cols-2 gap-2 border-t px-4 py-3 md:px-5"
       >
-        <span
-          class="text-muted-foreground flex items-center justify-end gap-1 text-sm font-medium"
+        <NuxtLinkLocale
+          v-if="previous"
+          :to="projectRoute(previous.id)"
+          class="group bg-background hover:border-primary/40 min-w-0 rounded-md border px-3 py-2"
         >
-          {{ $t('projects.detail.next') }}
-          <Icon
-            name="mdi:arrow-right"
-            size="1rem"
-            class="motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5"
-            aria-hidden="true"
-          />
-        </span>
-        <span class="text-foreground mt-1 block font-bold">
-          {{ next.name }}
-        </span>
-      </NuxtLinkLocale>
-    </nav>
-  </PageSection>
+          <span
+            class="text-muted-foreground flex items-center gap-1 text-xs font-medium"
+          >
+            <Icon
+              name="mdi:arrow-left"
+              size="0.875rem"
+              class="motion-safe:transition-transform motion-safe:group-hover:-translate-x-0.5"
+              aria-hidden="true"
+            />
+            {{ $t('projects.detail.previous') }}
+          </span>
+          <span class="text-foreground block truncate text-sm font-bold">
+            {{ previous.name }}
+          </span>
+        </NuxtLinkLocale>
+        <NuxtLinkLocale
+          v-if="next"
+          :to="projectRoute(next.id)"
+          class="group bg-background hover:border-primary/40 col-start-2 min-w-0 rounded-md border px-3 py-2 text-right"
+        >
+          <span
+            class="text-muted-foreground flex items-center justify-end gap-1 text-xs font-medium"
+          >
+            {{ $t('projects.detail.next') }}
+            <Icon
+              name="mdi:arrow-right"
+              size="0.875rem"
+              class="motion-safe:transition-transform motion-safe:group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
+          </span>
+          <span class="text-foreground block truncate text-sm font-bold">
+            {{ next.name }}
+          </span>
+        </NuxtLinkLocale>
+      </nav>
+    </aside>
+
+    <div
+      ref="gallery"
+      class="space-y-4 px-4 py-6 md:px-5 lg:col-start-1 lg:row-start-1"
+    >
+      <ul
+        v-if="project.mobileImages?.length"
+        :aria-label="$t('projects.detail.mobileScreens')"
+        class="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-5"
+      >
+        <li v-for="image in project.mobileImages" :key="image.src">
+          <a
+            :href="fullSize(image.src)"
+            :data-pswp-width="image.width"
+            :data-pswp-height="image.height"
+            target="_blank"
+            class="block rounded-2xl"
+          >
+            <NuxtImg
+              :src="image.src"
+              :alt="image.alt"
+              sizes="sm:50vw md:33vw xl:20vw"
+              format="webp"
+              class="w-full rounded-2xl border shadow-lg motion-safe:transition-transform motion-safe:hover:-translate-y-1"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <ul
+        v-if="desktopImages.length"
+        :aria-label="$t('projects.detail.screenshots')"
+        class="space-y-4"
+      >
+        <li v-for="image in desktopImages" :key="image.src">
+          <a
+            :href="fullSize(image.src)"
+            :data-pswp-width="image.width"
+            :data-pswp-height="image.height"
+            target="_blank"
+            class="block rounded-lg"
+          >
+            <NuxtImg
+              :src="image.src"
+              :alt="image.alt"
+              sizes="sm:100vw lg:70vw"
+              format="webp"
+              class="w-full rounded-lg border"
+            />
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
 </template>
 
 <script lang="ts" setup>
@@ -195,8 +239,17 @@ if (index.value === -1) {
 const project = computed(() => projects.value[index.value]);
 const previous = computed(() => projects.value[index.value - 1]);
 const next = computed(() => projects.value[index.value + 1]);
-const cover = computed(() => project.value?.images[0]);
-const screenshots = computed(() => project.value?.images.slice(1) ?? []);
+// Desktop screenshots first, then the cover as the last image.
+const desktopImages = computed(() => {
+  const [cover, ...screenshots] = project.value?.images ?? [];
+  return cover ? [...screenshots, cover] : screenshots;
+});
+
+const img = useImage();
+const fullSize = (src: string) => img(src, { format: 'webp' });
+
+const gallery = useTemplateRef<HTMLElement>('gallery');
+useLightbox(gallery);
 
 useSeoMeta({
   description: () => project.value?.summary,

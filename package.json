@@ -37,6 +37,7 @@
     "nuxt": "^4.7.0",
     "nuxt-security": "^2.7.0",
     "nuxt-zod-i18n": "^1.12.1",
+    "photoswipe": "^5.4.4",
     "pino": "^10.4.0",
     "reka-ui": "^2.12.0",
     "shadcn-nuxt": "^2.9.0",
