@@ -16,7 +16,7 @@
               <NuxtLinkLocale
                 :to="{ name: 'contact' }"
                 data-track="contact_cta_clicked"
-                data-track-location="home_contact"
+                :data-track-location="trackLocation"
               >
                 {{ $t('welcome.cta.text') }}
               </NuxtLinkLocale>
@@ -28,7 +28,7 @@
 
         <ContactChannels
           :ids="['email', 'phone', 'linkedin', 'github']"
-          location="home_contact"
+          :location="trackLocation"
         />
       </div>
     </Card>
@@ -37,4 +37,13 @@
 
 <script lang="ts" setup>
 const cvUrl = useCvUrl();
+
+const route = useRoute();
+const getRouteBaseName = useRouteBaseName();
+
+// Tag clicks with the page the band is on; the home page keeps its old name.
+const trackLocation = computed(() => {
+  const page = String(getRouteBaseName(route) ?? '');
+  return `${page === 'index' ? 'home' : page}_contact`;
+});
 </script>
