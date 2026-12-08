@@ -45,7 +45,7 @@
           </span>
           <span
             v-if="entry.current"
-            class="inline-flex items-center gap-1.5 text-green-700"
+            class="inline-flex items-center gap-1.5 text-green-700 dark:text-green-400"
           >
             <span
               class="size-1.5 rounded-full bg-green-600"

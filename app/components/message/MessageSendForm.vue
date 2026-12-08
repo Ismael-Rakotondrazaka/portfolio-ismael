@@ -137,7 +137,10 @@ const createMessageHandler = handleSubmit(async values => {
         tabindex="-1"
         class="text-foreground flex items-start gap-2 text-base outline-none"
       >
-        <Icon name="mdi:check-circle" class="mt-1 shrink-0 text-green-700" />
+        <Icon
+          name="mdi:check-circle"
+          class="mt-1 shrink-0 text-green-700 dark:text-green-400"
+        />
         {{ $t('messages.store.sent', { email: sentToEmail }) }}
       </p>
       <Button variant="outline" @click="sendAnotherHandler">

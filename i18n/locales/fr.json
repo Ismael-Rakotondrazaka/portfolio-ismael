@@ -24,7 +24,11 @@
     "openMenu": "Ouvrir le menu",
     "mainNav": "Navigation principale",
     "career": "Parcours",
-    "skills": "Compétences"
+    "skills": "Compétences",
+    "colorMode": {
+      "toDark": "Passer en mode sombre",
+      "toLight": "Passer en mode clair"
+    }
   },
   "skills": {
     "title": "Compétences",

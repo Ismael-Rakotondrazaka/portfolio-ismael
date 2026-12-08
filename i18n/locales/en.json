@@ -14,7 +14,11 @@
     "openMenu": "Open the menu",
     "mainNav": "Main navigation",
     "career": "Career",
-    "skills": "Skills"
+    "skills": "Skills",
+    "colorMode": {
+      "toDark": "Switch to dark mode",
+      "toLight": "Switch to light mode"
+    }
   },
   "welcome": {
     "cta": {

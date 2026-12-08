@@ -5,7 +5,7 @@
     >
       <NuxtLinkLocale
         :to="{ name: 'index' }"
-        class="text-navy flex items-center gap-2 font-bold tracking-tight"
+        class="text-navy dark:text-foreground flex items-center gap-2 font-bold tracking-tight"
       >
         <Icon name="internal:logo-ismael" size="1.75rem" aria-hidden="true" />
         <span>{{ $t('author.fullName') }}</span>
@@ -34,6 +34,7 @@
 
       <div class="flex items-center gap-1">
         <LocaleSwitcher />
+        <ColorModeToggle />
 
         <Sheet v-model:open="menuOpen">
           <SheetTrigger as-child>

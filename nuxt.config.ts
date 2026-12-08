@@ -40,6 +40,12 @@ export default defineNuxtConfig({
     },
   },
 
+  colorMode: {
+    classSuffix: '',
+    fallback: 'light',
+    preference: 'light',
+  },
+
   compatibilityDate: '2025-07-15',
 
   components: {
@@ -55,8 +61,8 @@ export default defineNuxtConfig({
       '~/components',
     ],
   },
-
   css: ['~/assets/css/tailwind.css'],
+
   devtools: { enabled: true },
 
   fonts: {
@@ -109,6 +115,7 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxt/icon',
     '@nuxt/image',
+    '@nuxtjs/color-mode',
     'nuxt-zod-i18n',
     '@nuxtjs/i18n',
     '@vee-validate/nuxt',
