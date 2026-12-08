@@ -224,7 +224,6 @@
     "miChat": {
       "name": "Mi-Chat",
       "description": "An instant messaging app to chat one-to-one or in groups, and share photos and videos.",
-      "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
       "role": "Design, development and deployment",
       "overview": "A free messaging app, to stay in touch with friends.",
       "features": {
@@ -243,6 +242,20 @@
       "technical": {
         "tokens": "Reusing a rotated refresh token revokes every session of that user.",
         "presence": "Presence tracks several connections per user, so closing one tab does not show them offline."
+      },
+      "images": {
+        "cover": "Mi-Chat on a phone: the chat list, a one-to-one chat, a group chat, the photo gallery and the friends list",
+        "chat": "Mi-Chat on a computer: the chat list next to an open conversation",
+        "groupChat": "A group chat on a computer, with messages and shared photos",
+        "media": "A conversation's photo and file gallery on a computer",
+        "friendRequests": "Friend requests on a computer, with buttons to accept or delete them",
+        "mobile": {
+          "conversations": "The chat list on a phone",
+          "chat": "A one-to-one chat on a phone",
+          "groupChat": "A group chat with a shared photo on a phone",
+          "media": "A conversation's photo gallery on a phone",
+          "friends": "The friends list on a phone, showing who is online"
+        }
       }
     },
     "agendapp": {

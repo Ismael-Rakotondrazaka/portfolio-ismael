@@ -366,10 +366,66 @@
     },
     "images": [
       {
-        "src": "/images/illustrations/illustration-mi-chat.png",
-        "alt": "projects.miChat.imgAlt",
-        "width": 1920,
-        "height": 1080
+        "src": "/images/projects/mi-chat/cover.png",
+        "alt": "projects.miChat.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/mi-chat/chat.png",
+        "alt": "projects.miChat.images.chat",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/group-chat.png",
+        "alt": "projects.miChat.images.groupChat",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/media.png",
+        "alt": "projects.miChat.images.media",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/friends.png",
+        "alt": "projects.miChat.images.friendRequests",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/mi-chat/mobile-conversations.png",
+        "alt": "projects.miChat.images.mobile.conversations",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-chat.png",
+        "alt": "projects.miChat.images.mobile.chat",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-group-chat.png",
+        "alt": "projects.miChat.images.mobile.groupChat",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-media.png",
+        "alt": "projects.miChat.images.mobile.media",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-friends.png",
+        "alt": "projects.miChat.images.mobile.friends",
+        "width": 780,
+        "height": 1688
       }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/mi-chat",

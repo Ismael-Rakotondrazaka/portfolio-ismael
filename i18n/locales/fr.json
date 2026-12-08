@@ -218,7 +218,6 @@
     "miChat": {
       "name": "Mi-Chat",
       "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
-      "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
       "role": "Conception, développement et mise en production",
       "overview": "Une messagerie gratuite, pour rester en contact avec ses amis.",
       "features": {
@@ -237,6 +236,20 @@
       "technical": {
         "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
         "presence": "La présence gère plusieurs connexions par utilisateur : on reste en ligne après avoir fermé un seul onglet."
+      },
+      "images": {
+        "cover": "Mi-Chat sur téléphone : la liste des discussions, une discussion à deux, une discussion de groupe, la galerie de photos et la liste d'amis",
+        "chat": "Mi-Chat sur ordinateur : la liste des discussions à côté d'une conversation ouverte",
+        "groupChat": "Une discussion de groupe sur ordinateur, avec des messages et des photos partagées",
+        "media": "La galerie de photos et de fichiers d'une conversation sur ordinateur",
+        "friendRequests": "Les demandes d'ami sur ordinateur, avec les boutons pour les accepter ou les supprimer",
+        "mobile": {
+          "conversations": "La liste des discussions sur téléphone",
+          "chat": "Une discussion à deux sur téléphone",
+          "groupChat": "Une discussion de groupe avec une photo partagée sur téléphone",
+          "media": "La galerie de photos d'une conversation sur téléphone",
+          "friends": "La liste d'amis sur téléphone, avec ceux qui sont en ligne"
+        }
       }
     },
     "agendapp": {
