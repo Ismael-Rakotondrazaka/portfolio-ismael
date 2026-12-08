@@ -500,5 +500,17 @@
         }
       }
     }
+  },
+  "errorPage": {
+    "notFound": {
+      "title": "Cette page n'existe pas",
+      "text": "Le lien est peut-être ancien ou mal saisi."
+    },
+    "generic": {
+      "title": "Une erreur est survenue",
+      "text": "Réessayez dans un instant."
+    },
+    "home": "Retour à l'accueil",
+    "projects": "Voir les projets"
   }
 }

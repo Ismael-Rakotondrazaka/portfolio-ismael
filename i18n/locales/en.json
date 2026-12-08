@@ -500,5 +500,17 @@
         }
       }
     }
+  },
+  "errorPage": {
+    "notFound": {
+      "title": "This page doesn't exist",
+      "text": "The link may be outdated or mistyped."
+    },
+    "generic": {
+      "title": "Something went wrong",
+      "text": "Please try again in a moment."
+    },
+    "home": "Back to home",
+    "projects": "See the projects"
   }
 }
