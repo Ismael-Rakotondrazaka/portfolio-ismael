@@ -117,7 +117,6 @@
     "campusFlow": {
       "name": "CampusFlow",
       "description": "Un outil en ligne pour le service du logement d'une université et ses résidents : candidatures, renouvellements et maintenance.",
-      "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
       "role": "Conception, développement et mise en production",
       "overview": "CampusFlow remplace le papier : chaque demande est déposée en ligne, puis traitée par l'équipe concernée.",
       "features": {
@@ -137,6 +136,20 @@
         "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
         "audit": "Les changements de statut des candidatures sont enregistrés dans un journal d'audit.",
         "roles": "Plusieurs rôles d'administration et un rôle résident, chacun avec ses propres accès."
+      },
+      "images": {
+        "cover": "CampusFlow sur téléphone : la page d'accueil, le formulaire de candidature, le tableau de bord d'un résident et les demandes de réparation",
+        "adminDashboard": "Le tableau de bord du service du logement sur ordinateur, avec les réservations, renouvellements et réparations en attente et les dernières candidatures",
+        "applications": "La liste des candidatures au logement sur ordinateur, avec le statut de chaque candidat",
+        "applicationDetail": "Une candidature en cours d'examen sur ordinateur, avec les informations du candidat, ses documents et l'attribution d'une chambre",
+        "maintenances": "La liste des demandes de réparation de l'équipe de maintenance sur ordinateur",
+        "mobile": {
+          "home": "La page d'accueil de CampusFlow sur téléphone",
+          "apply": "Le formulaire de candidature au logement sur téléphone",
+          "residentDashboard": "Le tableau de bord d'un résident sur téléphone",
+          "maintenanceCreate": "Le signalement d'un problème dans une chambre sur téléphone",
+          "maintenanceDetail": "Le suivi d'une demande de réparation sur téléphone"
+        }
       }
     },
     "smallOffices": {

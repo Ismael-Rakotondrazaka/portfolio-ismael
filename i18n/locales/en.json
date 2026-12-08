@@ -123,7 +123,6 @@
     "campusFlow": {
       "name": "CampusFlow",
       "description": "An online tool for a university's housing office and its residents: applications, renewals and maintenance.",
-      "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
       "role": "Design, development and deployment",
       "overview": "CampusFlow replaces paper: every request is submitted online, then handled by the right team.",
       "features": {
@@ -143,6 +142,20 @@
         "workflow": "Guards control each step of a housing application. Validating one creates the user, identity and resident in a single transaction.",
         "audit": "Status changes on applications are recorded in an audit log.",
         "roles": "Several admin roles and a resident role, each with its own access."
+      },
+      "images": {
+        "cover": "CampusFlow on a phone: the home page, the housing application form, a resident's dashboard and repair requests",
+        "adminDashboard": "The housing service dashboard on a computer, with pending bookings, renewals, repairs and the latest applications",
+        "applications": "The list of housing applications on a computer, with each applicant's status",
+        "applicationDetail": "A housing application being reviewed on a computer, with the applicant's details, documents and room assignment",
+        "maintenances": "The maintenance team's list of repair requests on a computer",
+        "mobile": {
+          "home": "The CampusFlow home page on a phone",
+          "apply": "The housing application form on a phone",
+          "residentDashboard": "A resident's dashboard on a phone",
+          "maintenanceCreate": "Reporting a problem in a room on a phone",
+          "maintenanceDetail": "Following a repair request on a phone"
+        }
       }
     },
     "smallOffices": {
