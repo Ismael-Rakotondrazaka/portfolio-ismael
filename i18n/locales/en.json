@@ -76,8 +76,8 @@
   },
   "projects": {
     "title": "Projects",
-    "source": "Source",
-    "demo": "Demo",
+    "source": "Source code",
+    "demo": "View live",
     "present": "Present",
     "contexts": {
       "personal": "Personal project",
@@ -88,7 +88,7 @@
       "description": "A blogging platform to write, save and comment on articles and react to them, with real-time notifications.",
       "imgAlt": "OpenMind article page with its author, tags, cover photo, reactions and comment count",
       "role": "Design, development and deployment",
-      "overview": "OpenMind is a blogging platform for anyone who wants to share their ideas: people write articles, read them, comment and react.",
+      "overview": "For anyone who wants to share their ideas and discuss them with their readers.",
       "features": {
         "write": "Write articles with a cover photo and keywords, and keep drafts",
         "save": "Bookmark articles to read later",
@@ -112,7 +112,7 @@
       "description": "An online tool for a university's housing office and its residents: applications, renewals and maintenance.",
       "imgAlt": "CampusFlow admin dashboard with request totals, recent booking requests and academic sessions",
       "role": "Design, development and deployment",
-      "overview": "CampusFlow is a platform to manage university housing, for a university's housing office and its residents. It replaces paper: every request is made online, then handled by the right team.",
+      "overview": "CampusFlow replaces paper: every request is submitted online, then handled by the right team.",
       "features": {
         "apply": "Prospective students apply for housing",
         "renew": "Residents request the yearly renewal of their contract",
@@ -136,7 +136,7 @@
       "name": "Small Offices",
       "description": "A platform to find and rent office space in Paris, with map search and an admin area.",
       "role": "Development and deployment",
-      "overview": "Small Offices is an office rental platform in Paris, for companies looking for a workspace. People browse available offices, see them on a map and ask for a visit. The team manages listings and requests from an admin area.",
+      "overview": "For companies looking for a workspace in Paris, and for the team that manages the listings.",
       "features": {
         "search": "Search offices by district, budget, office type and number of desks",
         "map": "See the results on a map of Paris",
@@ -160,7 +160,7 @@
       "name": "This portfolio",
       "description": "The site you're reading: my portfolio, with my projects, my skills and my experience.",
       "role": "Design, development and deployment",
-      "overview": "My portfolio presents my projects, my career and my skills. It's for recruiters and clients, who can contact me directly from the site.",
+      "overview": "For recruiters and clients, who can contact me directly from the site.",
       "features": {
         "projects": "Browse my projects, each with its own page",
         "career": "Follow my career, filtered by work or education",
@@ -186,7 +186,7 @@
       "description": "An instant messaging app to chat one-to-one or in groups, and share photos and videos.",
       "imgAlt": "Mi-Chat conversation view with the navigation menu, the list of chats and messages",
       "role": "Design, development and deployment",
-      "overview": "Mi-Chat is a free instant messaging app to chat with friends, one-to-one or in groups. People share messages, photos, videos and files.",
+      "overview": "A free messaging app, to stay in touch with friends.",
       "features": {
         "friends": "Find people and send them a friend request",
         "chat": "Chat one-to-one or in groups",
@@ -210,7 +210,7 @@
       "description": "A calendar to plan your events, with monthly and yearly statistics on what was done or missed.",
       "imgAlt": "Agendapp calendar with the events of a day, the month view and a chart of completed and failed events",
       "role": "Design, development and deployment",
-      "overview": "Agendapp is an online calendar to organize your days. People plan their events, mark them as done or missed, and follow their statistics over time.",
+      "overview": "For organizing your days and following your habits over time.",
       "features": {
         "plan": "Plan events on a calendar, with a level of importance",
         "status": "Mark an event as done or missed",
@@ -432,7 +432,8 @@
     "close": "Close",
     "language": "Change language",
     "required": "(required)",
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "newTab": "(opens in a new tab)"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",
@@ -465,8 +466,7 @@
     "legal": "Legal notice",
     "location": "Antananarivo, Madagascar (UTC+3)",
     "pages": "Site pages",
-    "contacts": "Reach me",
-    "newTab": "(opens in a new tab)"
+    "contacts": "Reach me"
   },
   "home": {
     "projects": {

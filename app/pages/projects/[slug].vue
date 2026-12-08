@@ -16,26 +16,35 @@
 
     <div class="-mt-4 mb-10 flex flex-col gap-4 md:mb-14">
       <TechnoList :technos="project.technos" />
-      <div class="flex flex-wrap gap-x-6 gap-y-2">
-        <ArrowLink
-          :to="project.source"
-          external
-          data-track="project_link_clicked"
-          :data-track-project_name="project.id"
-          data-track-link_type="source"
-        >
-          {{ $t('projects.source') }}
-        </ArrowLink>
-        <ArrowLink
-          v-if="project.demo"
-          :to="project.demo"
-          external
-          data-track="project_link_clicked"
-          :data-track-project_name="project.id"
-          data-track-link_type="demo"
-        >
-          {{ $t('projects.demo') }}
-        </ArrowLink>
+      <div class="flex flex-wrap gap-3">
+        <Button v-if="project.demo" as-child size="lg">
+          <NuxtLink
+            :to="project.demo"
+            target="_blank"
+            external
+            data-track="project_link_clicked"
+            :data-track-project_name="project.id"
+            data-track-link_type="demo"
+          >
+            {{ $t('projects.demo') }}
+            <Icon name="mdi:arrow-top-right" size="1rem" aria-hidden="true" />
+            <span class="sr-only">{{ $t('common.newTab') }}</span>
+          </NuxtLink>
+        </Button>
+        <Button as-child size="lg" variant="outline">
+          <NuxtLink
+            :to="project.source"
+            target="_blank"
+            external
+            data-track="project_link_clicked"
+            :data-track-project_name="project.id"
+            data-track-link_type="source"
+          >
+            <Icon name="mdi:github" size="1.125rem" aria-hidden="true" />
+            {{ $t('projects.source') }}
+            <span class="sr-only">{{ $t('common.newTab') }}</span>
+          </NuxtLink>
+        </Button>
       </div>
     </div>
 

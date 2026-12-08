@@ -71,7 +71,7 @@
   "projects": {
     "title": "Projets",
     "source": "Code source",
-    "demo": "Démo",
+    "demo": "Voir en ligne",
     "present": "aujourd'hui",
     "contexts": {
       "personal": "Projet personnel",
@@ -82,7 +82,7 @@
       "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir, avec des notifications en temps réel.",
       "imgAlt": "Page d'un article OpenMind avec son auteur, ses mots-clés, sa photo de couverture, ses réactions et son nombre de commentaires",
       "role": "Conception, développement et mise en production",
-      "overview": "OpenMind est une plateforme de blog ouverte à tous ceux qui veulent partager leurs idées : on y écrit des articles, on les lit, on les commente et on y réagit.",
+      "overview": "Pour tous ceux qui veulent partager leurs idées et en discuter avec leurs lecteurs.",
       "features": {
         "write": "Écrire des articles, avec une photo de couverture et des mots-clés, et garder ses brouillons",
         "save": "Enregistrer des articles pour les lire plus tard",
@@ -106,7 +106,7 @@
       "description": "Un outil en ligne pour le service du logement d'une université et ses résidents : candidatures, renouvellements et maintenance.",
       "imgAlt": "Tableau de bord d'administration de CampusFlow avec le total des demandes, les demandes de réservation récentes et les sessions universitaires",
       "role": "Conception, développement et mise en production",
-      "overview": "CampusFlow est une plateforme de gestion des logements universitaires, pour le service du logement d'une université et ses résidents. Elle remplace le papier : chaque demande est déposée en ligne, puis traitée par l'équipe concernée.",
+      "overview": "CampusFlow remplace le papier : chaque demande est déposée en ligne, puis traitée par l'équipe concernée.",
       "features": {
         "apply": "Les futurs étudiants déposent leur candidature à un logement",
         "renew": "Les résidents demandent le renouvellement annuel de leur contrat",
@@ -130,7 +130,7 @@
       "name": "Small Offices",
       "description": "Une plateforme pour trouver et louer des bureaux à Paris, avec une recherche sur carte et un espace d'administration.",
       "role": "Développement et mise en production",
-      "overview": "Small Offices est une plateforme de location de bureaux à Paris, pour les entreprises qui cherchent un espace de travail. On y parcourt les bureaux disponibles, on les situe sur une carte et on demande une visite. L'équipe gère les annonces et les demandes depuis un espace d'administration.",
+      "overview": "Pour les entreprises qui cherchent un espace de travail à Paris, et pour l'équipe qui gère les annonces.",
       "features": {
         "search": "Rechercher des bureaux par arrondissement, budget, type de bureau et nombre de postes",
         "map": "Voir les résultats sur une carte de Paris",
@@ -154,7 +154,7 @@
       "name": "Ce portfolio",
       "description": "Le site que vous consultez : mon portfolio, avec mes projets, mes compétences et mes expériences.",
       "role": "Conception, développement et mise en production",
-      "overview": "Mon portfolio présente mes projets, mon parcours et mes compétences. Il s'adresse aux recruteurs et aux clients, qui peuvent me contacter directement depuis le site.",
+      "overview": "Pour les recruteurs et les clients, qui peuvent me contacter directement depuis le site.",
       "features": {
         "projects": "Parcourir mes projets, chacun avec sa propre page",
         "career": "Suivre mon parcours, filtré par expériences ou formation",
@@ -180,7 +180,7 @@
       "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
       "imgAlt": "Conversation Mi-Chat avec le menu de navigation, la liste des discussions et les messages",
       "role": "Conception, développement et mise en production",
-      "overview": "Mi-Chat est une messagerie instantanée gratuite, pour discuter avec ses amis, seul à seul ou en groupe. On y partage des messages, des photos, des vidéos et des fichiers.",
+      "overview": "Une messagerie gratuite, pour rester en contact avec ses amis.",
       "features": {
         "friends": "Trouver des personnes et leur envoyer une demande d'ami",
         "chat": "Discuter seul à seul ou en groupe",
@@ -204,7 +204,7 @@
       "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
       "imgAlt": "Calendrier Agendapp avec les événements d'une journée, la vue du mois et un graphique des événements terminés et échoués",
       "role": "Conception, développement et mise en production",
-      "overview": "Agendapp est un agenda en ligne pour organiser ses journées. On y planifie ses événements, on les marque comme faits ou manqués, et on suit ses statistiques dans le temps.",
+      "overview": "Pour organiser ses journées et suivre ses habitudes dans le temps.",
       "features": {
         "plan": "Planifier des événements sur un calendrier, avec un niveau d'importance",
         "status": "Marquer un événement comme fait ou manqué",
@@ -432,7 +432,8 @@
     "close": "Fermer",
     "language": "Changer de langue",
     "required": "(obligatoire)",
-    "skipToContent": "Aller au contenu"
+    "skipToContent": "Aller au contenu",
+    "newTab": "(s'ouvre dans un nouvel onglet)"
   },
   "nuxtSiteConfig": {
     "name": "Ismael RAKOTONDRAZAKA",
@@ -465,8 +466,7 @@
     "legal": "Mentions légales",
     "location": "Antananarivo, Madagascar (UTC+3)",
     "pages": "Pages du site",
-    "contacts": "Me joindre",
-    "newTab": "(s'ouvre dans un nouvel onglet)"
+    "contacts": "Me joindre"
   },
   "home": {
     "projects": {

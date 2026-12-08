@@ -53,7 +53,7 @@
               <span class="sr-only">
                 {{ $t(`contact.channels.${link.id}`) }}
                 <template v-if="link.external">
-                  {{ $t('footer.newTab') }}
+                  {{ $t('common.newTab') }}
                 </template>
               </span>
             </NuxtLink>
