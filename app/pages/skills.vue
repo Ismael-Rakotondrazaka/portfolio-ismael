@@ -1,6 +1,6 @@
 <template>
   <PageSection>
-    <PageHeader :title="$t('skills.title')" :lead="$t('skills.page.lead')" />
+    <PageHeader :title="$t('skills.title')" />
 
     <CvDownloadButton v-if="cvUrl" class="-mt-4 mb-10" :url="cvUrl" />
 

@@ -1,9 +1,6 @@
 <template>
   <PageSection>
-    <PageHeader
-      :title="$t('experiences.page.title')"
-      :lead="$t('experiences.page.lead')"
-    />
+    <PageHeader :title="$t('experiences.page.title')" />
 
     <div
       role="group"

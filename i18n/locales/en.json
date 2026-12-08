@@ -69,7 +69,6 @@
       ]
     },
     "page": {
-      "lead": "The tools I use to take an app from idea to launch, and the languages I work in.",
       "seo": {
         "description": "Skills of Ismael RAKOTONDRAZAKA, Full-Stack Developer: TypeScript, Vue/Nuxt, React/Next.js, Node.js, databases and DevOps."
       }
@@ -236,7 +235,6 @@
     },
     "page": {
       "label": "{count} project | {count} projects",
-      "lead": "Products taken from idea to launch. For each one: the need, what I built, and the code.",
       "seo": {
         "description": "Projects by Ismael RAKOTONDRAZAKA, Full-Stack Developer: products taken from idea to launch, built with TypeScript, Vue/Nuxt, Prisma and PostgreSQL."
       }
@@ -333,7 +331,6 @@
     },
     "highlightRole": "Role:",
     "page": {
-      "lead": "Roles where I deliver apps end to end, and a degree in software engineering and databases.",
       "kinds": {
         "work": "Work",
         "education": "Education"

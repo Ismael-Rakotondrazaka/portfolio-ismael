@@ -3,7 +3,6 @@
     <PageHeader
       :label="$t('projects.page.label', projects.length)"
       :title="$t('projects.title')"
-      :lead="$t('projects.page.lead')"
     />
 
     <ProjectGrid :projects="projects" title-tag="h2" />

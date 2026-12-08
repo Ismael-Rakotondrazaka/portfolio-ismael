@@ -1,11 +1,5 @@
 <template>
-  <Card
-    class="h-full gap-0 overflow-hidden py-0"
-    :class="{
-      'border-primary/30 from-primary/10 via-card to-card bg-linear-to-br':
-        project.featured,
-    }"
-  >
+  <Card class="h-full gap-0 overflow-hidden py-0">
     <div class="bg-muted aspect-video border-b">
       <NuxtImg
         v-if="cover"

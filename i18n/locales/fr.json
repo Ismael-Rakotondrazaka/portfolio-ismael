@@ -63,7 +63,6 @@
       ]
     },
     "page": {
-      "lead": "Les outils avec lesquels je mène une application de l'idée à la mise en ligne, et les langues dans lesquelles je travaille.",
       "seo": {
         "description": "Compétences d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : TypeScript, Vue/Nuxt, React/Next.js, Node.js, bases de données et DevOps."
       }
@@ -230,7 +229,6 @@
     },
     "page": {
       "label": "{count} projet | {count} projets",
-      "lead": "Des produits menés de l'idée à la mise en ligne. Pour chacun : le besoin, ce que j'ai construit et le code.",
       "seo": {
         "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : des produits menés de l'idée à la mise en ligne, avec TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
       }
@@ -327,7 +325,6 @@
     },
     "highlightRole": "Rôle :",
     "page": {
-      "lead": "Des missions où je livre des applications de bout en bout, et une formation en génie logiciel et bases de données.",
       "kinds": {
         "work": "Expérience",
         "education": "Formation"
