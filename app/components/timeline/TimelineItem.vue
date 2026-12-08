@@ -17,13 +17,7 @@
       />
     </div>
 
-    <Card
-      class="gap-4"
-      :class="{
-        'border-primary/40 from-primary/10 via-card to-card bg-linear-to-br':
-          entry.kind === 'work',
-      }"
-    >
+    <Card class="gap-4">
       <CardHeader class="gap-1.5">
         <h2 class="text-foreground text-xl font-bold tracking-tight">
           {{ entry.title }}
@@ -37,12 +31,7 @@
         <CardAction
           class="flex flex-wrap items-center justify-end gap-x-3 gap-y-1 text-sm font-medium"
         >
-          <span
-            class="inline-flex items-center gap-1.5"
-            :class="
-              entry.kind === 'work' ? 'text-primary' : 'text-muted-foreground'
-            "
-          >
+          <span class="text-muted-foreground inline-flex items-center gap-1.5">
             <Icon
               :name="
                 entry.kind === 'work'
