@@ -165,7 +165,7 @@ export default defineNuxtConfig({
         addressCountry: 'MG',
         addressLocality: 'Antananarivo',
       },
-      email: 'contact@ismaelrakoto.com',
+      email: 'ismaelrakotondrazaka@gmail.com',
       image: '/images/profiles/profile-circle-150x150.png',
       jobTitle: 'Full-Stack Developer',
       knowsLanguage: ['mg', 'fr', 'en'],
