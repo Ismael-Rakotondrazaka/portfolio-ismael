@@ -137,6 +137,12 @@
     "bullets": [
       {
         "text": "experiences.mit.bullets.ownership"
+      },
+      {
+        "text": "experiences.mit.bullets.learning"
+      },
+      {
+        "text": "experiences.mit.bullets.handover"
       }
     ],
     "technos": [

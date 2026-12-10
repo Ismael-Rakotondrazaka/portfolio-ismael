@@ -61,7 +61,7 @@
         },
         {
           "name": "Anglais",
-          "level": "Niveau professionnel",
+          "level": "À l'aise en contexte professionnel",
           "country": "GB"
         }
       ]
@@ -324,10 +324,10 @@
       "post": "Développeur Full-Stack, Freelance",
       "period": "septembre 2026 – aujourd'hui",
       "bullets": {
-        "features": "Développement de fonctionnalités full-stack pour une plateforme de cautions et de paiements.",
-        "observability": "Mise en place de logs structurés et du traçage des requêtes.",
-        "api": "Mise en place de la supervision des webhooks partenaires et contribution à l'API REST partenaires.",
-        "tests": "Extension de la couverture de tests avec Vitest et Playwright."
+        "features": "Développe de nouvelles fonctionnalités pour une plateforme de cautions et de paiements utilisée par plus de 150 loueurs : recouvrement avec relances de paiement automatiques et déclarations de sinistres à l'assureur.",
+        "observability": "Mis en place le suivi des erreurs et des journaux sur toute la plateforme, avec des alertes sur les incidents de paiement, pour repérer et corriger les erreurs en production.",
+        "api": "Développé l'essentiel de l'API qui permet aux partenaires et aux loueurs de se connecter à Gando, ainsi que sa documentation.",
+        "tests": "Écris des tests automatisés pour chaque nouvelle fonctionnalité, pour livrer une nouvelle version chaque semaine."
       },
       "summary": "Fonctionnalités full-stack d'une plateforme de cautions et de paiements, avec logs et supervision en production."
     },
@@ -335,10 +335,10 @@
       "post": "Développeur Full-Stack, Freelance",
       "period": "septembre 2025 – juin 2026",
       "bullets": {
-        "kyol": "Développement du backend Supabase et des paiements Stripe d'une plateforme de commande de repas, ainsi que d'une bonne partie de son frontend Next.js.",
-        "proKid": "Responsable du backend d'une plateforme de mise en relation entre professionnels et structures de la petite enfance : disponibilités récurrentes, Stripe et suite de tests backend couvrant les règles d'accès, les triggers et les fonctions.",
-        "helloParents": "Développeur principal d'une application React Native disponible sur l'App Store et Google Play. Développement de son tableau de bord de modération.",
-        "fyndr": "Seul développeur d'un SaaS qui trouve des publications pertinentes sur les réseaux sociaux et les évalue avec un LLM, avec des traitements en file d'attente."
+        "kyol": "Développé environ 80 % d'une plateforme de commande de repas, dans une équipe de trois : paiement par carte, retrait par QR code, programme de fidélité et abonnement ; première version livrée en un mois.",
+        "proKid": "Dirigé le développement du serveur, dans une équipe de deux, d'une plateforme qui met en relation des professionnels de la petite enfance avec des structures d'accueil, des abonnements aux rappels automatiques.",
+        "helloParents": "Développé, en tant que développeur principal, une application mobile téléchargée plus de 1 000 fois sur Google Play, aussi disponible sur l'App Store, ainsi que son outil de modération.",
+        "fyndr": "Conçu et développé un outil qui repère des publications pertinentes sur les réseaux sociaux, les note grâce à l'IA et rédige des réponses dans le ton de la marque."
       },
       "highlights": {
         "kyol": {
@@ -368,13 +368,15 @@
       "post": "Développeur Full-Stack, Freelance",
       "period": "septembre 2024 – mars 2025",
       "bullets": {
-        "ownership": "Seul développeur d'une plateforme de formation en ligne pour les enseignants malgaches, de la conception au déploiement sur Google Cloud (App Engine, Cloud SQL)."
+        "ownership": "Conçu, développé et mis en ligne une plateforme de formation pour les enseignants malgaches, avec 5 cours disponibles au lancement.",
+        "learning": "Mis en place un parcours de cours étape par étape, une correction par plusieurs évaluateurs et la remise d'attestations.",
+        "handover": "Rédigé la documentation et formé 4 administrateurs, pour qu'ils gèrent la plateforme en autonomie."
       },
       "highlights": {
         "trainingPlatform": {
           "name": "Plateforme de formation en ligne",
           "context": "Les enseignants suivent un cours étape par étape et rendent leurs travaux pour obtenir une attestation.",
-          "role": "Seul développeur : conception, architecture, développement, déploiement, documentation et formation.",
+          "role": "Conception, architecture, développement, déploiement, documentation et formation.",
           "bullets": {
             "learning": "Chaque étape s'ouvre seulement quand la précédente est terminée : cours, quiz d'entraînement, production guidée, quiz d'évaluation, évaluation finale.",
             "reviews": "Plusieurs correcteurs évaluent le même travail avant une échéance, puis une tâche planifiée combine leurs évaluations en un résultat.",
@@ -385,13 +387,13 @@
           }
         }
       },
-      "summary": "Seul développeur d'une plateforme de formation en ligne pour les enseignants, de la conception au déploiement."
+      "summary": "Une plateforme de formation en ligne pour les enseignants, de la conception au déploiement."
     },
     "oceantrade": {
       "post": "Développeur web stagiaire",
       "period": "septembre 2023 – décembre 2023",
       "bullets": {
-        "redesign": "Refonte et déploiement des sites web du groupe Viseo et d'Oceantrade au sein d'une équipe de deux développeurs."
+        "redesign": "Réalisé la refonte et la mise en ligne de 2 sites web (groupe Viseo et Oceantrade), en équipe de deux développeurs."
       }
     },
     "highlightRole": "Rôle :",
@@ -429,7 +431,7 @@
       },
       "baccalaureate": {
         "title": "Baccalauréat",
-        "description": "Série C (mathématiques et physique)",
+        "description": "Série C",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
@@ -438,7 +440,7 @@
   "about": {
     "title": "Qui je suis",
     "p1": "Je suis développeur full-stack à Antananarivo. Ce qui m'importe : livrer une application qui fonctionne, puis faire en sorte qu'elle continue de fonctionner.",
-    "p2": "J'ai conçu et livré seul une plateforme de formation pour enseignants, de la conception au déploiement, puis j'ai formé ses administrateurs. Pour des startups, j'ai développé des produits web et mobiles, dont une application disponible sur l'App Store et Google Play.",
+    "p2": "J'ai conçu et livré une plateforme de formation pour enseignants, de la conception au déploiement, puis j'ai formé ses administrateurs. Pour des startups, j'ai développé des produits web et mobiles, dont une application disponible sur l'App Store et Google Play.",
     "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Vous avez un poste ou un projet ? Écrivez-moi."
   },
   "errors": {

@@ -33,7 +33,7 @@
   "about": {
     "title": "About me",
     "p1": "I'm a full-stack developer in Antananarivo. What matters to me: shipping an app that works, then keeping it working.",
-    "p2": "I designed and shipped a training platform for teachers on my own, from design to deployment, then trained its administrators. For startups, I built web and mobile products, including an app available on the App Store and Google Play.",
+    "p2": "I designed and shipped a training platform for teachers, from design to deployment, then trained its administrators. For startups, I built web and mobile products, including an app available on the App Store and Google Play.",
     "p3": "I'm open to a full-stack role, remote or with relocation, and to freelance projects. Have a role or a project? Write to me."
   },
   "skills": {
@@ -67,7 +67,7 @@
         },
         {
           "name": "English",
-          "level": "Professional",
+          "level": "Comfortable in a work setting",
           "country": "GB"
         }
       ]
@@ -330,10 +330,10 @@
       "post": "Full-Stack Developer, Freelance",
       "period": "September 2026 – Present",
       "bullets": {
-        "features": "Develop full-stack features for a deposit and payment platform.",
-        "observability": "Built structured logging and request tracing.",
-        "api": "Built monitoring for partner webhooks and contributed to the REST Partner API.",
-        "tests": "Extended Vitest and Playwright coverage."
+        "features": "Develop new features for a deposit and payment platform used by 150+ rental businesses: debt collection with automatic payment retries and insurance claims.",
+        "observability": "Set up error tracking and logs across the platform, with alerts on payment incidents, to spot and fix production errors.",
+        "api": "Built most of the API that lets partners and rental businesses connect to Gando, along with its documentation.",
+        "tests": "Write automated tests for every new feature, to keep a weekly release pace."
       },
       "summary": "Full-stack features for a deposit and payment platform, with logging and monitoring in production."
     },
@@ -341,10 +341,10 @@
       "post": "Full-Stack Developer, Freelance",
       "period": "September 2025 – June 2026",
       "bullets": {
-        "kyol": "Built the Supabase backend and Stripe payments of a meal-ordering platform, and much of its Next.js frontend.",
-        "proKid": "Led the backend of a childcare staffing platform: recurring availability, Stripe, and a backend test suite covering access rules, triggers and functions.",
-        "helloParents": "Main developer on a React Native app available on the App Store and Google Play. Built its moderation dashboard.",
-        "fyndr": "Sole developer of a SaaS that finds relevant social posts and scores them with an LLM, using queued processing."
+        "kyol": "Developed about 80% of a meal-ordering platform, in a team of three: card payment, QR-code pickup, loyalty points and a subscription; first version delivered in one month.",
+        "proKid": "Led the server development, in a team of two, of a platform that connects early-childhood professionals with childcare facilities, from subscriptions to automatic reminders.",
+        "helloParents": "Built, as the main developer, a mobile app with 1,000+ downloads on Google Play, also on the App Store, along with its moderation tool.",
+        "fyndr": "Designed and built a tool that finds relevant social media posts, scores them with AI and drafts replies in the brand's tone."
       },
       "highlights": {
         "kyol": {
@@ -374,13 +374,15 @@
       "post": "Full-Stack Developer, Freelance",
       "period": "September 2024 – March 2025",
       "bullets": {
-        "ownership": "Sole developer of an online training platform for Malagasy teachers, from design to deployment on Google Cloud (App Engine, Cloud SQL)."
+        "ownership": "Designed, built and launched an online training platform for Malagasy teachers, with 5 courses available at launch.",
+        "learning": "Set up a step-by-step course path, grading by several reviewers, and certificates.",
+        "handover": "Wrote the documentation and trained 4 administrators, so they can run the platform on their own."
       },
       "highlights": {
         "trainingPlatform": {
           "name": "Online training platform",
           "context": "Teachers follow a course step by step and submit their work to earn a certificate.",
-          "role": "Sole developer: design, architecture, development, deployment, documentation and training.",
+          "role": "Design, architecture, development, deployment, documentation and training.",
           "bullets": {
             "learning": "Each step opens only when the previous one is done: course, practice quiz, guided production, assessment quiz, final assessment.",
             "reviews": "Several reviewers assess the same work before a deadline, and a scheduled job combines their reviews into a result.",
@@ -391,13 +393,13 @@
           }
         }
       },
-      "summary": "Sole developer of an online training platform for teachers, from design to deployment."
+      "summary": "An online training platform for teachers, from design to deployment."
     },
     "oceantrade": {
       "post": "Web Developer Intern",
       "period": "September 2023 – December 2023",
       "bullets": {
-        "redesign": "Redesigned and deployed the Viseo Group and Oceantrade websites in a team of two developers."
+        "redesign": "Redesigned and launched 2 websites, for the Viseo Group and Oceantrade, in a team of two developers."
       }
     },
     "highlightRole": "Role:",
@@ -435,7 +437,7 @@
       },
       "baccalaureate": {
         "title": "Baccalauréat (high school diploma)",
-        "description": "Series C (Mathematics and Physics)",
+        "description": "Series C",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
