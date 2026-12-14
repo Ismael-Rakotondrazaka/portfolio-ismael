@@ -369,7 +369,8 @@
             "orders": "Prices and discounts are calculated on the server, and stock is checked, when an order is created.",
             "payments": "Stripe webhooks have their signature verified and confirm the order, then database triggers award points and rewards.",
             "stock": "Stock moves through reserved, ready and not picked up states with Postgres triggers."
-          }
+          },
+          "imageAlt": "The Kyol poke bowl menu on a computer, with the order basket on the right"
         },
         "proKid": {
           "name": "ProKid",
@@ -379,7 +380,8 @@
             "availability": "Recurring availability follows calendar rules (RRULE) and is split automatically when a mission is accepted.",
             "reminders": "Reminders go through a queue, and subscriptions are kept in sync through Stripe webhooks.",
             "tests": "A Deno test suite exercises row-level security policies, triggers and edge functions."
-          }
+          },
+          "imageAlt": "A professional's weekly agenda in ProKid on a computer: free slots, accepted missions and pending ones"
         }
       },
       "summary": "Four products for startups, including a mobile app published on the App Store and Google Play."
@@ -404,7 +406,8 @@
             "access": "Learners, organizations and administrators have their own areas, with several admin roles and email or Facebook login.",
             "reminders": "Scheduled email and SMS reminders follow the dates of each group.",
             "handover": "Wrote the admin documentation and trained the administrators."
-          }
+          },
+          "imageAlt": "A cohort's step-by-step path on a computer: the course, the practice quiz and the guided production, each with its dates and status"
         }
       },
       "summary": "An online training platform for teachers, from design to deployment."

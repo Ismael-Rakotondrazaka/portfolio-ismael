@@ -17,6 +17,10 @@ export const useExperiences = () => {
       highlights: experience.highlights?.map(highlight => ({
         bullets: highlight.bullets.map(bullet => t(bullet)),
         context: t(highlight.context),
+        image: highlight.image && {
+          ...highlight.image,
+          alt: t(highlight.image.alt),
+        },
         name: t(highlight.name),
         role: t(highlight.role),
         technos: highlight.technos,

@@ -1,3 +1,5 @@
+import type { ProjectImage } from './projects';
+
 export type Experience = {
   bullets: ExperienceBullet[];
   company: LinkedName;
@@ -26,6 +28,8 @@ export type ExperienceData = {
 export type ExperienceHighlight = {
   bullets: string[];
   context: string;
+  /** A screen of the product, opened full screen on click. */
+  image?: ProjectImage;
   name: string;
   role: string;
   technos: string[];

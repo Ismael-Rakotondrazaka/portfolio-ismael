@@ -363,7 +363,8 @@
             "orders": "Les prix et les remises sont calculés côté serveur, et le stock est vérifié, à la création de la commande.",
             "payments": "La signature des webhooks Stripe est vérifiée et la commande confirmée, puis des triggers en base attribuent les points et les récompenses.",
             "stock": "Le stock passe par les états réservé, prêt et non retiré grâce à des triggers Postgres."
-          }
+          },
+          "imageAlt": "Le menu de poke bowls de Kyol sur ordinateur, avec le panier de commande à droite"
         },
         "proKid": {
           "name": "ProKid",
@@ -373,7 +374,8 @@
             "availability": "Les disponibilités récurrentes suivent des règles de calendrier (RRULE) et sont découpées automatiquement quand une mission est acceptée.",
             "reminders": "Les rappels passent par une file d'attente et les abonnements restent synchronisés grâce aux webhooks Stripe.",
             "tests": "Une suite de tests Deno vérifie des politiques de sécurité au niveau des lignes (RLS), des triggers et des edge functions."
-          }
+          },
+          "imageAlt": "L'agenda de la semaine d'un professionnel dans ProKid sur ordinateur : créneaux disponibles, missions acceptées et en attente"
         }
       },
       "summary": "Quatre produits pour des startups, dont une application mobile publiée sur l'App Store et Google Play."
@@ -398,7 +400,8 @@
             "access": "Les apprenants, les organisations et les administrateurs ont leur propre espace, avec plusieurs rôles d'administration et une connexion par email ou Facebook.",
             "reminders": "Des rappels planifiés par email et SMS suivent les dates de chaque groupe.",
             "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
-          }
+          },
+          "imageAlt": "Le parcours étape par étape d'une cohorte sur ordinateur : le cours, le quiz d'entraînement et la production guidée, chacun avec ses dates et son statut"
         }
       },
       "summary": "Une plateforme de formation en ligne pour les enseignants, de la conception au déploiement."

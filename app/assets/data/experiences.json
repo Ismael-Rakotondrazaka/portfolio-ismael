@@ -87,6 +87,12 @@
       {
         "name": "experiences.elano.highlights.kyol.name",
         "context": "experiences.elano.highlights.kyol.context",
+        "image": {
+          "src": "/images/career/kyol.png",
+          "alt": "experiences.elano.highlights.kyol.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
         "role": "experiences.elano.highlights.kyol.role",
         "bullets": [
           "experiences.elano.highlights.kyol.bullets.orders",
@@ -106,6 +112,12 @@
       {
         "name": "experiences.elano.highlights.proKid.name",
         "context": "experiences.elano.highlights.proKid.context",
+        "image": {
+          "src": "/images/career/prokid.png",
+          "alt": "experiences.elano.highlights.proKid.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
         "role": "experiences.elano.highlights.proKid.role",
         "bullets": [
           "experiences.elano.highlights.proKid.bullets.availability",
@@ -157,6 +169,12 @@
       {
         "name": "experiences.mit.highlights.trainingPlatform.name",
         "context": "experiences.mit.highlights.trainingPlatform.context",
+        "image": {
+          "src": "/images/career/mit-training-platform.png",
+          "alt": "experiences.mit.highlights.trainingPlatform.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
         "role": "experiences.mit.highlights.trainingPlatform.role",
         "bullets": [
           "experiences.mit.highlights.trainingPlatform.bullets.learning",
