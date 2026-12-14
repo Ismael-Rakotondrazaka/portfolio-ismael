@@ -23,7 +23,14 @@ watch(
   () => (hasError.value = false)
 );
 
+// Flags shown on every page are served locally, so most pages make no call to flagcdn;
+// the phone field's long country list still uses it.
+const LOCAL_FLAGS = new Set(['fr', 'gb', 'mg']);
+
 const flagUrl = computed(() => {
-  return `https://flagcdn.com/w40/${props.country.toLowerCase()}.png`;
+  const code = props.country.toLowerCase();
+  return LOCAL_FLAGS.has(code)
+    ? `/images/flags/${code}.png`
+    : `https://flagcdn.com/w40/${code}.png`;
 });
 </script>
