@@ -462,20 +462,34 @@
         "title": "Écrivez-moi",
         "name": {
           "label": "Nom",
-          "placeholder": "Votre nom"
+          "placeholder": "Votre nom",
+          "errors": {
+            "required": "Indiquez votre nom.",
+            "tooLong": "Votre nom peut contenir jusqu'à {nameMax} caractères."
+          }
         },
         "email": {
           "label": "Email",
-          "placeholder": "votreemail{'@'}exemple.com"
+          "placeholder": "votreemail{'@'}exemple.com",
+          "errors": {
+            "invalid": "Indiquez une adresse e-mail valide, par exemple nom{'@'}exemple.com."
+          }
         },
         "phoneNumber": {
           "label": "Téléphone",
-          "placeholder": "+33 6 39 98 12 34"
+          "placeholder": "+33 6 39 98 12 34",
+          "errors": {
+            "invalid": "Vérifiez ce numéro de téléphone, ou laissez le champ vide."
+          }
         },
         "content": {
           "label": "Message",
           "placeholder": "Votre message",
-          "counter": "{count}/{max} caractères"
+          "counter": "{count}/{max} caractères",
+          "errors": {
+            "required": "Écrivez votre message.",
+            "tooLong": "Votre message peut contenir jusqu'à {contentMax} caractères."
+          }
         },
         "cta": {
           "text": "Envoyer",

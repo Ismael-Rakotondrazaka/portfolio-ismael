@@ -24,7 +24,10 @@ import {
   InputGroupText,
   InputGroupTextarea,
 } from '@/components/ui/input-group';
-import { MESSAGE_CONTENT_MAX_LENGTH } from '#shared/utils/schemas/messages/storeMessage';
+import {
+  MESSAGE_CONTENT_MAX_LENGTH,
+  MESSAGE_NAME_MAX_LENGTH,
+} from '#shared/utils/schemas/messages/storeMessage';
 import contacts from '~/assets/data/contacts.json';
 
 const RECAPTCHA_TIMEOUT_MS = 10_000;
@@ -32,9 +35,20 @@ const COUNTER_VISIBLE_FROM_LENGTH = MESSAGE_CONTENT_MAX_LENGTH * 0.9;
 const contactEmail =
   contacts.find(contact => contact.id === 'email')?.text ?? '';
 
-const { t } = useI18n({
+const { n, t, te } = useI18n({
   useScope: 'global',
 });
+
+// The schema's messages are i18n keys (see storeMessage.ts); other messages pass through.
+const translateErrors = (errors: string[]) =>
+  errors.map(error =>
+    te(error)
+      ? t(error, {
+          contentMax: n(MESSAGE_CONTENT_MAX_LENGTH),
+          nameMax: n(MESSAGE_NAME_MAX_LENGTH),
+        })
+      : error
+  );
 
 const sentToEmail = ref<null | string>(null);
 
@@ -172,7 +186,10 @@ const createMessageHandler = handleSubmit(async values => {
                   :placeholder="$t('messages.store.form.name.placeholder')"
                   :aria-invalid="!!errors.length"
                 />
-                <FieldError v-if="errors.length" :errors="errors" />
+                <FieldError
+                  v-if="errors.length"
+                  :errors="translateErrors(errors)"
+                />
               </Field>
             </VeeField>
 
@@ -191,7 +208,10 @@ const createMessageHandler = handleSubmit(async values => {
                   :placeholder="$t('messages.store.form.email.placeholder')"
                   :aria-invalid="!!errors.length"
                 />
-                <FieldError v-if="errors.length" :errors="errors" />
+                <FieldError
+                  v-if="errors.length"
+                  :errors="translateErrors(errors)"
+                />
               </Field>
             </VeeField>
 
@@ -208,7 +228,10 @@ const createMessageHandler = handleSubmit(async values => {
                   :aria-invalid="!!errors.length"
                   @on-update:model-value="field['onUpdate:modelValue']"
                 />
-                <FieldError v-if="errors.length" :errors="errors" />
+                <FieldError
+                  v-if="errors.length"
+                  :errors="translateErrors(errors)"
+                />
               </Field>
             </VeeField>
 
@@ -244,7 +267,10 @@ const createMessageHandler = handleSubmit(async values => {
                     </InputGroupText>
                   </InputGroupAddon>
                 </InputGroup>
-                <FieldError v-if="errors.length" :errors="errors" />
+                <FieldError
+                  v-if="errors.length"
+                  :errors="translateErrors(errors)"
+                />
               </Field>
             </VeeField>
           </FieldGroup>

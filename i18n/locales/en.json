@@ -462,20 +462,34 @@
         "title": "Send me a message",
         "name": {
           "label": "Name",
-          "placeholder": "Your name"
+          "placeholder": "Your name",
+          "errors": {
+            "required": "Please enter your name.",
+            "tooLong": "Your name can be up to {nameMax} characters."
+          }
         },
         "email": {
           "label": "Email",
-          "placeholder": "youremail{'@'}example.com"
+          "placeholder": "youremail{'@'}example.com",
+          "errors": {
+            "invalid": "Please enter a valid email address, like name{'@'}example.com."
+          }
         },
         "phoneNumber": {
           "label": "Phone",
-          "placeholder": "+44 7700 900123"
+          "placeholder": "+44 7700 900123",
+          "errors": {
+            "invalid": "Please check this phone number, or leave the field empty."
+          }
         },
         "content": {
           "label": "Message",
           "placeholder": "Your message",
-          "counter": "{count}/{max} characters"
+          "counter": "{count}/{max} characters",
+          "errors": {
+            "required": "Please write your message.",
+            "tooLong": "Your message can be up to {contentMax} characters."
+          }
         },
         "cta": {
           "text": "Send",
