@@ -331,7 +331,70 @@
         "projects.portfolio.technical.agents"
       ]
     },
-    "images": [],
+    "images": [
+      {
+        "src": "/images/projects/portfolio/cover.png",
+        "alt": "projects.portfolio.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/portfolio/home.png",
+        "alt": "projects.portfolio.images.home",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/project.png",
+        "alt": "projects.portfolio.images.project",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/career.png",
+        "alt": "projects.portfolio.images.career",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/contact.png",
+        "alt": "projects.portfolio.images.contact",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/portfolio/mobile-home.png",
+        "alt": "projects.portfolio.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-projects.png",
+        "alt": "projects.portfolio.images.mobile.projects",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-project.png",
+        "alt": "projects.portfolio.images.mobile.project",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-career.png",
+        "alt": "projects.portfolio.images.mobile.career",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-skills.png",
+        "alt": "projects.portfolio.images.mobile.skills",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/portfolio-ismael"
   },
   {

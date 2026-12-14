@@ -217,6 +217,20 @@
         "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
         "deployment": "GitHub Actions construit une image Docker et la déploie sur un VPS derrière Traefik.",
         "agents": "Les pages sont aussi servies en Markdown aux agents IA, avec un fichier llms.txt."
+      },
+      "images": {
+        "cover": "Le portfolio sur téléphone : la page d'accueil, les projets, une page projet, le parcours et les compétences",
+        "home": "La page d'accueil du portfolio sur ordinateur",
+        "project": "Une page projet sur ordinateur : les captures à gauche, la description à droite",
+        "career": "Le parcours sur ordinateur",
+        "contact": "La page de contact sur ordinateur, en mode sombre : le formulaire et les moyens de me joindre",
+        "mobile": {
+          "home": "La page d'accueil sur téléphone",
+          "projects": "La liste des projets sur téléphone",
+          "project": "Une page projet sur téléphone",
+          "career": "Le parcours sur téléphone",
+          "skills": "Les compétences sur téléphone"
+        }
       }
     },
     "miChat": {
