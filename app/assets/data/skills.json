@@ -25,10 +25,7 @@
       "Deno",
       "Prisma",
       "Socket.IO",
-      "Zod",
-      "Stripe",
-      "PHP",
-      "Laravel"
+      "Stripe"
     ]
   },
   {
