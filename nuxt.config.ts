@@ -143,13 +143,15 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
-    '/': { prerender: true },
-    '/en': { prerender: true },
-    '/fr': { prerender: true },
+    // csurf off: a prerendered page would hand every visitor the same build-time CSRF cookie.
+    // The contact form asks /api/csrf for a token when it sends instead.
     ...Object.fromEntries(
-      prerenderedPages
-        .flatMap(path => [path, `/en${path}`, `/fr${path}`])
-        .map(path => [path, { prerender: true }])
+      [
+        '/',
+        '/en',
+        '/fr',
+        ...prerenderedPages.flatMap(path => [path, `/en${path}`, `/fr${path}`]),
+      ].map(path => [path, { csurf: false, prerender: true }])
     ),
   },
 

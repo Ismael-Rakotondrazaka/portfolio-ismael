@@ -11,11 +11,14 @@ export const useStoreMessage = async () => {
   const { locale } = useI18n({
     useScope: 'global',
   });
+  const { headerName } = useRuntimeConfig().public.csurf;
+  const csrfToken = ref('');
   const headers = computed(() => ({
     'accept-language': locale.value,
+    [headerName ?? 'csrf-token']: csrfToken.value,
   }));
 
-  const { data, error, execute, status } = await useCsrfFetch<
+  const { data, error, execute, status } = await useFetch<
     StoreMessageData,
     FetchError<StoreMessageError>
   >('/api/messages', {
@@ -28,8 +31,13 @@ export const useStoreMessage = async () => {
 
   const formattedError = useFormatFetchErrorData(readonly(error));
 
-  const _execute = (body: StoreMessageBody, opts?: AsyncDataExecuteOptions) => {
+  const _execute = async (
+    body: StoreMessageBody,
+    opts?: AsyncDataExecuteOptions
+  ) => {
     formattedBody.value = body;
+    // Not useCsrfFetch: its meta-tag token is stale after arriving from a prerendered page.
+    csrfToken.value = (await $fetch('/api/csrf')).token;
 
     return execute(opts);
   };
