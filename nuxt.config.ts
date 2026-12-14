@@ -92,13 +92,13 @@ export default defineNuxtConfig({
       {
         code: 'en',
         file: 'en.json',
-        iso: 'en-US',
+        language: 'en-US',
         name: 'English',
       },
       {
         code: 'fr',
         file: 'fr.json',
-        iso: 'fr-FR',
+        language: 'fr-FR',
         name: 'Français',
       },
     ],
