@@ -1,22 +1,26 @@
 <template>
-  <main class="min-h-screen">
+  <div>
     <WelcomeSection />
-
-    <AboutSection />
-
-    <SkillsSection />
 
     <ProjectsSection />
 
+    <HomeProcess />
+
     <ExperienceSection />
 
-    <EducationSection />
-  </main>
+    <SkillsSection />
+
+    <AboutSection />
+  </div>
 </template>
 
 <script lang="ts" setup>
-definePageMeta({
-  title: 'RAKOTONDRAZAKA Fitia Ismael',
+const { t } = useI18n({ useScope: 'global' });
+
+// The title already contains the name, so skip the "| site name" template.
+useHead({
+  title: () => t('seo.title'),
+  titleTemplate: '%s',
 });
 </script>
 

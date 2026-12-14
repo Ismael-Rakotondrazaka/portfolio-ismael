@@ -1,185 +1,464 @@
 {
   "author": {
-    "fullName": "RAKOTONDRAZAKA Fitia Ismael",
-    "status": "Un développeur Full-Stack"
+    "fullName": "Ismael RAKOTONDRAZAKA",
+    "status": "Développeur Full-Stack",
+    "pitch": "Je transforme vos {idea} en {highlight}.",
+    "availability": "Disponible · remote / freelance",
+    "pitchHighlight": "produits fiables, simples à utiliser",
+    "pitchIdea": "idées"
   },
   "welcome": {
-    "greeting": "Bonjour, je suis",
     "cta": {
       "text": "Me contacter"
     },
-    "cv": {
-      "text": "Télécharger mon CV"
-    },
-    "professions": {
-      "list": [
-        "Un Développeur Web",
-        "Un Ingénieur en Informatique",
-        "Un Développeur Full Stack",
-        "Un Expert Backend",
-        "Un Spécialiste Frontend",
-        "Un Innovateur Technologique",
-        "Un Architecte de Solutions",
-        "Un Apprenant Continu",
-        "Un Collaborateur d'Équipe"
-      ]
-    }
+    "imgAlt": "Portrait de {name}"
+  },
+  "cv": {
+    "download": "Télécharger mon CV",
+    "opensInNewTab": "(PDF, s'ouvre dans un nouvel onglet)"
   },
   "header": {
-    "home": "Accueil",
-    "about": "À propos",
-    "skills": "Compétences",
     "projects": "Projets",
-    "experience": "Éxperience",
-    "education": "Éducation",
-    "contact": "Contact"
-  },
-  "quote": {
-    "content": "Puisque les codes sont des arts,\nje suis aussi un artiste...\nC'est comme la peinture et la littérature, on crée quelque chose de beau à partir de pas grand-chose, d'une toile vide, de pages blanches, de fichiers vides."
+    "contact": "Contact",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "mainNav": "Navigation principale",
+    "career": "Parcours",
+    "skills": "Compétences",
+    "colorMode": {
+      "toDark": "Passer en mode sombre",
+      "toLight": "Passer en mode clair"
+    }
   },
   "skills": {
     "title": "Compétences",
-    "technicalSkills": {
-      "title": "Compétences Techniques",
-      "programmingLanguages": {
-        "title": "Langages de Programmation"
-      },
-      "frameworksLibraries": {
-        "title": "Frameworks et Bibliothèques"
-      },
-      "databases": {
-        "title": "Bases de Données"
-      },
-      "toolsExtra": {
-        "title": "Outils et Extras"
-      }
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "data": "Données",
+      "devops": "DevOps et cloud",
+      "tools": "Outils"
     },
-    "softSkills": {
-      "title": "Compétences Relationnelles",
+    "groupTexts": {
+      "frontend": "Des interfaces web et mobiles rapides et accessibles.",
+      "backend": "Des API fiables et sécurisées, du modèle de données au temps réel.",
+      "data": "Des modèles de données clairs et des migrations maîtrisées.",
+      "devops": "Des livraisons automatisées et une production surveillée.",
+      "tools": "Tests, versionnement et modélisation, pour livrer sereinement."
+    },
+    "languages": {
+      "title": "Langues",
       "list": [
         {
-          "title": "Dynamique et Organisé",
-          "description": "Je suis très actif lorsqu'une tâche m'est assignée. Cependant, cela ne signifie pas que je travaille de manière désordonnée ; je suis capable de réaliser les tâches 'dans les règles de l'art'."
+          "name": "Malgache",
+          "level": "Langue maternelle",
+          "country": "MG"
         },
         {
-          "title": "Travail d'Équipe et Collaboration",
-          "description": "Je comprends l'importance du travail d'équipe et je peux contribuer efficacement à toute équipe dont je fais partie. Je suis également capable de travailler de manière autonome lorsque cela est nécessaire."
+          "name": "Français",
+          "level": "Courant",
+          "country": "FR"
         },
         {
-          "title": "Adaptabilité",
-          "description": "Je suis comme l'eau qui peut s'adapter à n'importe quelle forme de contenant, ce qui signifie que je peux m'adapter à toute situation. Si quelque chose est nouveau pour moi, je peux l'apprendre facilement."
+          "name": "Anglais",
+          "level": "À l'aise en contexte professionnel",
+          "country": "GB"
         }
       ]
+    },
+    "page": {
+      "seo": {
+        "description": "Compétences d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : TypeScript, Vue/Nuxt, React/Next.js, Node.js, bases de données et DevOps."
+      }
     }
   },
   "projects": {
     "title": "Projets",
-    "OpenMind": {
-      "description": "OpenMind est une application de blog en ligne dynamique qui transforme la manière de partager et d'interagir avec le contenu. Créez des articles captivants sur une grande variété de sujets et connectez-vous avec une communauté vibrante. Enregistrez des articles pour les lire plus tard, laissez des commentaires réfléchis, suivez des auteurs inspirants et exprimez vos sentiments avec une variété de réactions (j'aime, j'adore, et plus encore). OpenMind rend chaque interaction significative et donne la parole à chacun."
+    "source": "Code source",
+    "demo": "Voir en ligne",
+    "present": "aujourd'hui",
+    "contexts": {
+      "personal": "Projet personnel",
+      "academic": "Projet universitaire"
     },
-    "CampusFlow": {
-      "description": "CampusFlow est une application web complète conçue pour améliorer la gestion de la vie sur le campus. Elle gère efficacement diverses demandes d'étudiants, y compris ceux qui souhaitent rejoindre les logements du campus et ceux qui cherchent à renouveler leurs contrats. L'application prend également en charge la gestion de la maintenance, permettant aux résidents de signaler des problèmes et aux administrateurs d'assigner des mainteneurs. De plus, les administrateurs peuvent créer des annonces pour tenir les résidents informés et à jour."
+    "openMind": {
+      "name": "OpenMind",
+      "description": "Une plateforme de blog pour écrire, enregistrer et commenter des articles, et y réagir, avec des notifications en temps réel.",
+      "role": "Conception, développement et mise en production",
+      "overview": "Pour tous ceux qui veulent partager leurs idées et en discuter avec leurs lecteurs.",
+      "features": {
+        "write": "Écrire des articles, avec une photo de couverture et des mots-clés, et garder ses brouillons",
+        "save": "Enregistrer des articles pour les lire plus tard",
+        "discuss": "Commenter les articles et y réagir",
+        "notifications": "Recevoir des notifications en temps réel"
+      },
+      "responsibilities": {
+        "design": "Concevoir le produit et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Mettre en place les notifications en temps réel et l'envoi d'images",
+        "run": "Mettre le site en ligne, puis le maintenir et le faire évoluer"
+      },
+      "technical": {
+        "notifications": "Les notifications passent par une file d'attente en base de données, traitée chaque minute, puis sont envoyées par WebSocket.",
+        "uploads": "Les images sont envoyées directement sur S3 avec des URL présignées, après vérification des droits.",
+        "ci": "GitHub Actions vérifie les types et le lint, puis construit les images Docker."
+      },
+      "images": {
+        "cover": "OpenMind sur téléphone : le fil d'articles, un article, les notifications, un profil et l'éditeur",
+        "feed": "Le fil d'articles d'OpenMind sur ordinateur, avec un article, ses mots-clés, sa photo de couverture et ses réactions",
+        "article": "Un article d'OpenMind sur ordinateur, avec son auteur, ses mots-clés, sa photo de couverture et ses réactions",
+        "editor": "L'éditeur d'OpenMind sur ordinateur, avec un article en cours d'écriture",
+        "notifications": "Les notifications d'OpenMind sur ordinateur : réactions, commentaires, réponses et nouveaux abonnés",
+        "mobile": {
+          "feed": "Le fil d'articles d'OpenMind sur téléphone",
+          "article": "Un article d'OpenMind sur téléphone",
+          "notifications": "Les notifications d'OpenMind sur téléphone",
+          "profile": "Le profil d'une autrice sur téléphone",
+          "editor": "L'éditeur d'OpenMind sur téléphone"
+        }
+      }
     },
-    "EduPay": {
-      "description": "EduPay est une application web complète conçue pour simplifier la gestion des bourses des étudiants universitaires. De la gestion des paiements à la génération de factures PDF, EduPay s'occupe de tout avec aisance. L'application envoie également des rappels par e-mail aux étudiants qui n'ont pas récupéré leurs paiements à temps, garantissant que tout le monde reste informé et à jour."
+    "campusFlow": {
+      "name": "CampusFlow",
+      "description": "Un outil en ligne pour le service du logement d'une université et ses résidents : candidatures, renouvellements et maintenance.",
+      "role": "Conception, développement et mise en production",
+      "overview": "CampusFlow remplace le papier : chaque demande est déposée en ligne, puis traitée par l'équipe concernée.",
+      "features": {
+        "apply": "Les futurs étudiants déposent leur candidature à un logement",
+        "renew": "Les résidents demandent le renouvellement annuel de leur contrat",
+        "repair": "Les résidents signalent un problème dans leur logement et suivent sa réparation",
+        "teams": "Chaque équipe ne voit que les demandes qu'elle traite",
+        "dashboard": "Le service du logement voit toutes les demandes d'un coup d'œil"
+      },
+      "responsibilities": {
+        "design": "Concevoir le parcours des candidatures, des renouvellements et de la maintenance",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "access": "Donner à chaque équipe et à chaque résident les bons accès",
+        "launch": "Mettre l'application en ligne"
+      },
+      "technical": {
+        "workflow": "Des règles contrôlent chaque étape d'une candidature. Sa validation crée l'utilisateur, l'identité et le résident dans une seule transaction.",
+        "audit": "Les changements de statut des candidatures sont enregistrés dans un journal d'audit.",
+        "roles": "Plusieurs rôles d'administration et un rôle résident, chacun avec ses propres accès."
+      },
+      "images": {
+        "cover": "CampusFlow sur téléphone : la page d'accueil, le formulaire de candidature, le tableau de bord d'un résident et les demandes de réparation",
+        "adminDashboard": "Le tableau de bord du service du logement sur ordinateur, avec les réservations, renouvellements et réparations en attente et les dernières candidatures",
+        "applications": "La liste des candidatures au logement sur ordinateur, avec le statut de chaque candidat",
+        "applicationDetail": "Une candidature en cours d'examen sur ordinateur, avec les informations du candidat, ses documents et l'attribution d'une chambre",
+        "maintenances": "La liste des demandes de réparation de l'équipe de maintenance sur ordinateur",
+        "mobile": {
+          "home": "La page d'accueil de CampusFlow sur téléphone",
+          "apply": "Le formulaire de candidature au logement sur téléphone",
+          "residentDashboard": "Le tableau de bord d'un résident sur téléphone",
+          "maintenanceCreate": "Le signalement d'un problème dans une chambre sur téléphone",
+          "maintenanceDetail": "Le suivi d'une demande de réparation sur téléphone"
+        }
+      }
+    },
+    "smallOffices": {
+      "name": "Small Offices",
+      "description": "Une plateforme pour trouver et louer des bureaux à Paris, avec une recherche sur carte et un espace d'administration.",
+      "role": "Développement et mise en production",
+      "overview": "Pour les entreprises qui cherchent un espace de travail à Paris, et pour l'équipe qui gère les annonces.",
+      "features": {
+        "search": "Rechercher des bureaux par arrondissement, budget, type de bureau et nombre de postes",
+        "map": "Voir les résultats sur une carte de Paris",
+        "details": "Consulter la fiche d'un bureau, avec ses photos et ses services",
+        "contact": "Demander une visite en laissant ses coordonnées",
+        "admin": "Publier et modifier des bureaux, avec leurs photos, leurs services et leur position sur la carte, et suivre les demandes de visite"
+      },
+      "responsibilities": {
+        "search": "Développer la recherche publique, avec la carte et les filtres",
+        "admin": "Développer l'espace d'administration des bureaux et des demandes de visite",
+        "tests": "Couvrir les pages et le serveur par des tests automatisés",
+        "launch": "Mettre l'application en ligne"
+      },
+      "technical": {
+        "admin": "API d'administration pour les bureaux, les photos, les services et les demandes de contact, avec des pages d'administration pour les bureaux et les demandes.",
+        "geo": "Retrouve l'arrondissement de Paris d'un bureau à partir de ses coordonnées.",
+        "tests": "Tests Vitest sur les pages, les routes d'API et le code partagé."
+      },
+      "images": {
+        "cover": "Small Offices sur téléphone : la page d'accueil, les filtres de recherche, la carte de Paris, la fiche d'un bureau et la demande de visite",
+        "search": "La recherche de bureaux sur ordinateur, avec les résultats à côté d'une carte de Paris et de ses arrondissements",
+        "office": "La fiche d'un bureau sur ordinateur, avec ses photos, ses services et son emplacement",
+        "adminOfficeEdit": "L'édition d'un bureau dans l'espace d'administration, avec son adresse et son repère sur la carte",
+        "adminLeads": "La liste des demandes de visite dans l'espace d'administration",
+        "mobile": {
+          "home": "La page d'accueil de Small Offices sur téléphone",
+          "searchFilters": "Les filtres de recherche sur téléphone",
+          "searchMap": "Les bureaux sur la carte de Paris sur téléphone",
+          "office": "La fiche d'un bureau sur téléphone",
+          "lead": "Le formulaire de demande de visite sur téléphone"
+        }
+      }
+    },
+    "portfolio": {
+      "name": "Ce portfolio",
+      "description": "Le site que vous consultez : mon portfolio, avec mes projets, mes compétences et mes expériences.",
+      "role": "Conception, développement et mise en production",
+      "overview": "Pour les recruteurs et les clients, qui peuvent me contacter directement depuis le site.",
+      "features": {
+        "projects": "Parcourir mes projets, chacun avec sa propre page",
+        "career": "Suivre mon parcours, filtré par expériences ou formation",
+        "skills": "Voir mes compétences et les langues que je parle",
+        "contact": "Me contacter par un formulaire protégé contre le spam",
+        "languages": "Lire le site en français ou en anglais"
+      },
+      "responsibilities": {
+        "design": "Concevoir le site et son identité visuelle",
+        "content": "Écrire les contenus en français et en anglais",
+        "build": "Développer le site et le formulaire de contact",
+        "run": "Mettre le site en production sur mon propre serveur, et le maintenir"
+      },
+      "technical": {
+        "validation": "Le formulaire de contact partage ses schémas Zod entre le client et le serveur.",
+        "operations": "Logs structurés, suivi des erreurs avec Sentry et Content Security Policy.",
+        "deployment": "GitHub Actions construit une image Docker et la déploie sur un VPS derrière Traefik.",
+        "agents": "Les pages sont aussi servies en Markdown aux agents IA, avec un fichier llms.txt."
+      },
+      "images": {
+        "cover": "Le portfolio sur téléphone : la page d'accueil, les projets, une page projet, le parcours et les compétences",
+        "home": "La page d'accueil du portfolio sur ordinateur",
+        "project": "Une page projet sur ordinateur : les captures à gauche, la description à droite",
+        "career": "Le parcours sur ordinateur",
+        "contact": "La page de contact sur ordinateur, en mode sombre : le formulaire et les moyens de me joindre",
+        "mobile": {
+          "home": "La page d'accueil sur téléphone",
+          "projects": "La liste des projets sur téléphone",
+          "project": "Une page projet sur téléphone",
+          "career": "Le parcours sur téléphone",
+          "skills": "Les compétences sur téléphone"
+        }
+      }
     },
     "miChat": {
-      "description": "mi-chat est une application web de messagerie instantanée. Elle offre des fonctionnalités avancées telles que l'envoi de messages texte, de vidéos et d'images. Les messages peuvent être supprimés. Les utilisateurs peuvent envoyer et recevoir des demandes d'amis. La création de discussions de groupe est une autre fonctionnalité intéressante, permettant à plusieurs utilisateurs de discuter ensemble. Une fonction de recherche est disponible dans chaque fonctionnalité de l'application."
+      "name": "Mi-Chat",
+      "description": "Une messagerie instantanée pour discuter seul à seul ou en groupe, et partager photos et vidéos.",
+      "role": "Conception, développement et mise en production",
+      "overview": "Une messagerie gratuite, pour rester en contact avec ses amis.",
+      "features": {
+        "friends": "Trouver des personnes et leur envoyer une demande d'ami",
+        "chat": "Discuter seul à seul ou en groupe",
+        "media": "Partager des photos, des vidéos et des fichiers, et les retrouver dans la galerie de la conversation",
+        "groups": "Gérer un groupe : ajouter des membres, nommer des administrateurs, donner des surnoms",
+        "presence": "Voir qui est en ligne"
+      },
+      "responsibilities": {
+        "design": "Concevoir l'application et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Faire arriver les messages en temps réel et afficher qui est en ligne",
+        "launch": "Mettre l'application en ligne"
+      },
+      "technical": {
+        "tokens": "Réutiliser un refresh token déjà remplacé révoque toutes les sessions de l'utilisateur.",
+        "presence": "La présence gère plusieurs connexions par utilisateur : on reste en ligne après avoir fermé un seul onglet."
+      },
+      "images": {
+        "cover": "Mi-Chat sur téléphone : la liste des discussions, une discussion à deux, une discussion de groupe, la galerie de photos et la liste d'amis",
+        "chat": "Mi-Chat sur ordinateur : la liste des discussions à côté d'une conversation ouverte",
+        "groupChat": "Une discussion de groupe sur ordinateur, avec des messages et des photos partagées",
+        "media": "La galerie de photos et de fichiers d'une conversation sur ordinateur",
+        "friendRequests": "Les demandes d'ami sur ordinateur, avec les boutons pour les accepter ou les supprimer",
+        "mobile": {
+          "conversations": "La liste des discussions sur téléphone",
+          "chat": "Une discussion à deux sur téléphone",
+          "groupChat": "Une discussion de groupe avec une photo partagée sur téléphone",
+          "media": "La galerie de photos d'une conversation sur téléphone",
+          "friends": "La liste d'amis sur téléphone, avec ceux qui sont en ligne"
+        }
+      }
     },
     "agendapp": {
-      "description": "Agendapp est une application web de gestion des emplois du temps. Les utilisateurs peuvent créer, mettre à jour et supprimer de nombreux événements. Elle offre une vue d'ensemble par mois et par an, avec des statistiques."
+      "name": "Agendapp",
+      "description": "Un agenda pour planifier ses événements, avec des statistiques mensuelles et annuelles sur ce qui a été fait ou manqué.",
+      "role": "Conception, développement et mise en production",
+      "overview": "Pour organiser ses journées et suivre ses habitudes dans le temps.",
+      "features": {
+        "plan": "Planifier des événements sur un calendrier, avec un niveau d'importance",
+        "status": "Marquer un événement comme fait ou manqué",
+        "stats": "Voir ses statistiques mensuelles et annuelles",
+        "sync": "Retrouver son agenda à jour en temps réel"
+      },
+      "responsibilities": {
+        "design": "Concevoir l'application et ses écrans",
+        "build": "Développer toute l'application, de l'interface au serveur",
+        "realtime": "Mettre en place la mise à jour en temps réel",
+        "tests": "Écrire des tests automatisés pour le serveur",
+        "launch": "Mettre l'application en ligne"
+      },
+      "technical": {
+        "realtime": "Les connexions Socket.IO sont authentifiées et chaque utilisateur rejoint son propre canal.",
+        "tests": "Des tests Jest couvrent les endpoints d'authentification, de tokens et d'événements."
+      },
+      "images": {
+        "cover": "Agendapp sur téléphone : la page d'accueil, les événements du jour, le calendrier du mois, un nouvel événement et les statistiques",
+        "dashboard": "Le tableau de bord d'Agendapp sur ordinateur : le choix de la date, les événements du jour et le calendrier du mois",
+        "createEvent": "La création d'un événement sur ordinateur, avec son titre, son niveau d'importance, son jour et son horaire",
+        "stats": "Les statistiques mensuelles et annuelles sur ordinateur : événements faits, manqués et à venir",
+        "home": "La page d'accueil d'Agendapp sur ordinateur",
+        "mobile": {
+          "home": "La page d'accueil d'Agendapp sur téléphone",
+          "day": "Les événements du jour sur téléphone",
+          "calendar": "Le calendrier du mois sur téléphone",
+          "createEvent": "La création d'un événement sur téléphone",
+          "stats": "Les statistiques du mois sur téléphone"
+        }
+      }
     },
-    "portfolio-ismael": {
-      "description": "Mon portfolio est une vitrine de mes compétences, de mes projets et de mon parcours professionnel en tant que développeur. Il met en avant mon expertise en développement informatique à travers divers projets interactifs et visuellement attrayants. Le portfolio comprend également des descriptions détaillées de chaque projet, mon stack technique et les technologies que je maîtrise. Il est conçu pour offrir une vue d'ensemble de mes capacités et de mes réalisations dans le domaine du développement informatique."
+    "allProjects": "Tous les projets",
+    "card": {
+      "cta": "Voir le projet"
     },
-    "quizwiz": {
-      "description": "QuizWiz est une application web éducative et engageante qui combine apprentissage et plaisir grâce à Vue.js, un framework JavaScript populaire. Conçue pour les débutants comme pour les développeurs expérimentés, QuizWiz offre un moyen interactif et amusant d'approfondir votre compréhension des concepts de Vue.js tout en vous amusant."
+    "page": {
+      "label": "{count} projet | {count} projets",
+      "seo": {
+        "description": "Projets d'Ismael RAKOTONDRAZAKA, développeur Full-Stack : des produits menés de l'idée à la mise en ligne, avec TypeScript, Vue/Nuxt, Prisma et PostgreSQL."
+      }
     },
-    "minili": {
-      "description": "minili est une application web qui fournit une version courte de n'importe quel lien. Les liens fournis peuvent être inversés si nécessaire."
-    },
-    "hackerrankBadge": {
-      "description": "L'API Hackerrank Badge est un outil qui permet aux utilisateurs d'obtenir les images de leurs badges Hackerrank via une URL spécifique. Les utilisateurs peuvent demander des images de badge en fournissant leur nom d'utilisateur Hackerrank et en spécifiant le format d'image souhaité."
-    },
-    "carSalesManagement": {
-      "description": "Cette application web conviviale simplifie les ventes de voitures pour les concessionnaires et les professionnels de la vente. Elle gère efficacement l'inventaire des voitures, les données des clients et les transactions d'achat. La plateforme offre le suivi des stocks, une base de données clients et des factures téléchargeables pour chaque transaction. Avec des analyses de données faciles à comprendre et une compatibilité mobile, l'application web rationalise les ventes de voitures et améliore la satisfaction des clients."
-    },
-    "materialsCrud": {
-      "description": "Une application efficace et pratique conçue pour une gestion transparente des matériaux. Cet outil puissant vous permet d'ajouter, de modifier et de supprimer des entrées de données sans effort. Restez organisé avec un affichage structuré de toutes les fiches de matériaux. L'application fournit également un résumé clair de la quantité totale de matériaux, catégorisée pour votre commodité."
-    },
-    "DHTML2022": {
-      "description": "DHTML-2022 a été créé pour pratiquer les bases de JavaScript pour le web : fonctions, gestionnaires d'événements, manipulation du DOM, etc. Il est réactif et a un look tendance en glassmorphism."
-    },
-    "coffeeAroma": {
-      "description": "Inspiré par un design monochrome captivant découvert en ligne, je l'ai réalisé en utilisant React et Tailwind CSS. Le projet met en valeur l'élégance des tons bruns sur l'ensemble de l'interface."
-    },
-    "foodies": {
-      "description": "Ceci est une intégration d'un modèle que j'ai trouvé sur Dribble. Le but est de tester Tailwind CSS, et il est très facile de l'associer à la syntaxe de Vue."
-    },
-    "naturePortfolio": {
-      "description": "Ce site web est une intégration d'un modèle de W3Schools. J'ai utilisé Bootstrap et Vue pour le créer."
-    },
-    "fiber": {
-      "description": "J'ai aimé le design, alors j'ai décidé de l'intégrer avec Vue et Bootstrap."
+    "detail": {
+      "back": "Tous les projets",
+      "overview": "Le projet",
+      "responsibilities": "Mon rôle",
+      "technical": "Détails techniques",
+      "screenshots": "Captures d'écran",
+      "previous": "Projet précédent",
+      "next": "Projet suivant",
+      "otherProjects": "Autres projets",
+      "mobileScreens": "Captures d'écran sur téléphone"
     }
   },
   "experiences": {
-    "title": "Experiences",
-    "elano": {
-      "description": "En tant que développeur Full-Stack, je contribue à des projets à impact réel, aidant des startups et des scaleups à transformer leurs idées en solutions concrètes.",
+    "locations": {
+      "remote": "Télétravail",
+      "antananarivo": "Antananarivo, Madagascar"
+    },
+    "gando": {
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2025 – Présent"
+      "period": "septembre 2026 – aujourd'hui",
+      "bullets": {
+        "features": "Développe de nouvelles fonctionnalités pour une plateforme de cautions et de paiements utilisée par plus de 150 loueurs : recouvrement avec relances de paiement automatiques et déclarations de sinistres à l'assureur.",
+        "observability": "Mis en place le suivi des erreurs et des journaux sur toute la plateforme, avec des alertes sur les incidents de paiement, pour repérer et corriger les erreurs en production.",
+        "api": "Développé l'essentiel de l'API qui permet aux partenaires et aux loueurs de se connecter à Gando, ainsi que sa documentation.",
+        "tests": "Écris des tests automatisés pour chaque nouvelle fonctionnalité, pour livrer une nouvelle version chaque semaine."
+      },
+      "summary": "Fonctionnalités full-stack d'une plateforme de cautions et de paiements, avec logs et supervision en production."
+    },
+    "elano": {
+      "post": "Développeur Full-Stack, Freelance",
+      "period": "septembre 2025 – juin 2026",
+      "bullets": {
+        "kyol": "Développé environ 80 % d'une plateforme de commande de repas, dans une équipe de trois : paiement par carte, retrait par QR code, programme de fidélité et abonnement ; première version livrée en un mois.",
+        "proKid": "Dirigé le développement du serveur, dans une équipe de deux, d'une plateforme qui met en relation des professionnels de la petite enfance avec des structures d'accueil, des abonnements aux rappels automatiques.",
+        "helloParents": "Développé, en tant que développeur principal, une application mobile téléchargée plus de 1 000 fois sur Google Play, aussi disponible sur l'App Store, ainsi que son outil de modération.",
+        "fyndr": "Conçu et développé un outil qui repère des publications pertinentes sur les réseaux sociaux, les note grâce à l'IA et rédige des réponses dans le ton de la marque."
+      },
+      "highlights": {
+        "kyol": {
+          "name": "Kyol",
+          "context": "Les clients commandent leurs repas en ligne, paient par carte et les retirent dans un point de distribution avec un QR code.",
+          "role": "Backend, base de données et paiements, ainsi qu'une bonne partie du frontend.",
+          "bullets": {
+            "orders": "Les prix et les remises sont calculés côté serveur, et le stock est vérifié, à la création de la commande.",
+            "payments": "La signature des webhooks Stripe est vérifiée et la commande confirmée, puis des triggers en base attribuent les points et les récompenses.",
+            "stock": "Le stock passe par les états réservé, prêt et non retiré grâce à des triggers Postgres."
+          },
+          "imageAlt": "Le menu de poke bowls de Kyol sur ordinateur, avec le panier de commande à droite"
+        },
+        "proKid": {
+          "name": "ProKid",
+          "context": "Les professionnels de la petite enfance partagent leurs disponibilités et acceptent des missions proposées par des structures d'accueil.",
+          "role": "Responsable du backend.",
+          "bullets": {
+            "availability": "Les disponibilités récurrentes suivent des règles de calendrier (RRULE) et sont découpées automatiquement quand une mission est acceptée.",
+            "reminders": "Les rappels passent par une file d'attente et les abonnements restent synchronisés grâce aux webhooks Stripe.",
+            "tests": "Une suite de tests Deno vérifie des politiques de sécurité au niveau des lignes (RLS), des triggers et des edge functions."
+          },
+          "imageAlt": "L'agenda de la semaine d'un professionnel dans ProKid sur ordinateur : créneaux disponibles, missions acceptées et en attente"
+        }
+      },
+      "summary": "Quatre produits pour des startups, dont une application mobile publiée sur l'App Store et Google Play."
     },
     "mit": {
-      "description": "Projet réalisé en autonomie, de la conception à la mise en production. Plateforme complète de formation en ligne pour les enseignants malgaches avec gestion des modules, quizz, productions guidées, évaluations corrigées, attestations automatiques, forum instantané et rappels par email/SMS.",
       "post": "Développeur Full-Stack, Freelance",
-      "period": "Septembre 2024 – Mars 2025"
+      "period": "septembre 2024 – mars 2025",
+      "bullets": {
+        "ownership": "Conçu, développé et mis en ligne une plateforme de formation pour les enseignants malgaches, avec 5 cours disponibles au lancement.",
+        "learning": "Mis en place un parcours de cours étape par étape, une correction par plusieurs évaluateurs et la remise d'attestations.",
+        "handover": "Rédigé la documentation et formé 4 administrateurs, pour qu'ils gèrent la plateforme en autonomie."
+      },
+      "highlights": {
+        "trainingPlatform": {
+          "name": "Plateforme de formation en ligne",
+          "context": "Les enseignants suivent un cours étape par étape et rendent leurs travaux pour obtenir une attestation.",
+          "role": "Conception, architecture, développement, déploiement, documentation et formation.",
+          "bullets": {
+            "learning": "Chaque étape s'ouvre seulement quand la précédente est terminée : cours, quiz d'entraînement, production guidée, quiz d'évaluation, évaluation finale.",
+            "reviews": "Plusieurs correcteurs évaluent le même travail avant une échéance, puis une tâche planifiée combine leurs évaluations en un résultat.",
+            "media": "Les commentaires arrivent en direct par WebSocket. Les vidéos et documents privés nécessitent une vérification des droits avant l'émission d'une URL signée.",
+            "access": "Les apprenants, les organisations et les administrateurs ont leur propre espace, avec plusieurs rôles d'administration et une connexion par email ou Facebook.",
+            "reminders": "Des rappels planifiés par email et SMS suivent les dates de chaque groupe.",
+            "handover": "Rédaction de la documentation d'administration et formation des administrateurs."
+          },
+          "imageAlt": "Le parcours étape par étape d'une cohorte sur ordinateur : le cours, le quiz d'entraînement et la production guidée, chacun avec ses dates et son statut"
+        }
+      },
+      "summary": "Une plateforme de formation en ligne pour les enseignants, de la conception au déploiement."
     },
     "oceantrade": {
-      "description": "Refonte des sites web du groupe Viseo et d'Oceantrade, de la conception initiale au déploiement final.",
-      "post": "Développeur stagiaire",
-      "period": "Septembre 2023 - Décembre 2023"
+      "post": "Développeur web stagiaire",
+      "period": "septembre 2023 – décembre 2023",
+      "bullets": {
+        "redesign": "Réalisé la refonte et la mise en ligne de 2 sites web (groupe Viseo et Oceantrade), en équipe de deux développeurs."
+      }
+    },
+    "highlightRole": "Rôle :",
+    "page": {
+      "kinds": {
+        "work": "Expérience",
+        "education": "Formation"
+      },
+      "current": "En cours",
+      "seo": {
+        "description": "Parcours d'Ismael RAKOTONDRAZAKA, développeur Full-Stack à Antananarivo : produits web et mobiles pour des startups, missions freelance et formation en génie logiciel."
+      },
+      "title": "Parcours",
+      "filters": {
+        "label": "Afficher les entrées",
+        "all": "Tout",
+        "work": "Expérience",
+        "education": "Formation"
+      }
     }
   },
   "educations": {
-    "title": "Éducation",
-    "list": [
-      {
+    "items": {
+      "master": {
         "title": "Master professionnel",
-        "description": "\"Software Engineering and Database\" course",
-        "location": "École Nationale d'Informatique - University of Fianarantsoa",
-        "period": "2024 - Present"
-      },
-      {
-        "title": "Licence professionnelle",
-        "description": "Génie Logicielle et Base de Données",
+        "description": "Parcours Génie Logiciel et Base de Données",
         "location": "École Nationale d'Informatique - Université de Fianarantsoa",
-        "period": "2022 - 2024"
+        "period": "2024 – 2026"
       },
-      {
-        "title": "Obtention du baccalauréat",
-        "description": "Série C avec mention \"Assez-Bien\"",
+      "licence": {
+        "title": "Licence professionnelle",
+        "description": "Parcours Génie Logiciel et Base de Données, mention \"Très Bien\"",
+        "location": "École Nationale d'Informatique - Université de Fianarantsoa",
+        "period": "2021 – 2024"
+      },
+      "baccalaureate": {
+        "title": "Baccalauréat",
+        "description": "Série C",
         "location": "Lycée Moderne Ampefiloha - Antananarivo",
         "period": "2019"
       }
-    ]
+    }
   },
   "about": {
-    "title": "À Propos de Moi",
-    "p1": "Je suis un jeune développeur de Madagascar avec de solides compétences en développement backend et frontend. Mon objectif est de créer des services web robustes.",
-    "p2": "J'ai commencé avec les bases de HTML et CSS à l'âge de 15 ans et j'ai écrit mon premier {helloWorld} {codingStart}. Maintenant, je peux créer n'importe quelle application web avec facilité, quelle que soit sa complexité.",
-    "p2Args": {
-      "helloWorld": "\"Hello world\"",
-      "codingStart": "à 17 ans"
-    },
-    "p3": "Je suis ouvert à toute opportunité où je peux contribuer et évoluer. Si vous avez un emploi ou un stage correspondant à mes compétences, n'hésitez pas à me contacter.",
-    "storyBegunTitle": "L'Histoire Ne Fait Que Commencer...",
-    "p4": "J'ai développé une passion pour le développement web. Actuellement, je suis également attiré par la {competitiveProgramming}, l'{artificialIntelligence}, et leurs {promises}. J'en suis encore en train d'apprendre et je trouve intéressant de les combiner avec le développement web.",
-    "p4Args": {
-      "competitiveProgramming": "Programmation Compétitive",
-      "artificialIntelligence": "Intelligence Artificielle",
-      "promises": "promesses"
-    }
+    "title": "Qui je suis",
+    "p1": "Je suis développeur full-stack à Antananarivo. Ce qui m'importe : livrer une application qui fonctionne, puis faire en sorte qu'elle continue de fonctionner.",
+    "p2": "J'ai conçu et livré une plateforme de formation pour enseignants, de la conception au déploiement, puis j'ai formé ses administrateurs. Pour des startups, j'ai développé des produits web et mobiles, dont une application disponible sur l'App Store et Google Play.",
+    "p3": "Je suis ouvert à un poste full-stack, en télétravail ou avec mobilité internationale, ainsi qu'à des missions freelance. Vous avez un poste ou un projet ? Écrivez-moi."
   },
   "errors": {
     "default": "Quelque chose ne fonctionne pas correctement. Veuillez réessayer.",
@@ -197,31 +476,192 @@
   "messages": {
     "store": {
       "form": {
-        "title": "Vous pouvez m'envoyer un message ici",
+        "title": "Écrivez-moi",
         "name": {
-          "label": "Nom :",
-          "placeholder": "Votre nom"
+          "label": "Nom",
+          "placeholder": "Votre nom",
+          "errors": {
+            "required": "Indiquez votre nom.",
+            "tooLong": "Votre nom peut contenir jusqu'à {nameMax} caractères."
+          }
         },
         "email": {
-          "label": "Email :",
-          "placeholder": "votreemail{'@'}exemple.com"
+          "label": "Email",
+          "placeholder": "votreemail{'@'}exemple.com",
+          "errors": {
+            "invalid": "Indiquez une adresse e-mail valide, par exemple nom{'@'}exemple.com."
+          }
         },
         "phoneNumber": {
-          "label": "Téléphone :",
-          "placeholder": "+261 34 00 00 00"
+          "label": "Téléphone",
+          "placeholder": "+33 6 39 98 12 34",
+          "errors": {
+            "invalid": "Vérifiez ce numéro de téléphone, ou laissez le champ vide."
+          }
         },
         "content": {
-          "label": "Message :",
-          "placeholder": "Votre message"
+          "label": "Message",
+          "placeholder": "Votre message",
+          "counter": "{count}/{max} caractères",
+          "errors": {
+            "required": "Écrivez votre message.",
+            "tooLong": "Votre message peut contenir jusqu'à {contentMax} caractères."
+          }
         },
         "cta": {
           "text": "Envoyer",
           "loadingText": "Envoi en cours..."
-        }
+        },
+        "optional": "(facultatif)",
+        "privacy": "Votre message m'est envoyé par e-mail et n'est pas conservé sur ce site. {legal}. Ce site est protégé par reCAPTCHA.",
+        "legalLink": "En savoir plus"
       },
       "success": "Message envoyé avec succès.",
       "error": "Une erreur est survenue lors de l'envoi du message.",
-      "recaptchaFailed": "La vérification reCAPTCHA a échoué. Veuillez réessayer."
+      "recaptchaFailed": "La vérification reCAPTCHA a échoué. Veuillez réessayer.",
+      "sent": "Merci, votre message a bien été envoyé. Je vous répondrai à {email}.",
+      "sendAnother": "Envoyer un autre message",
+      "recaptchaUnavailable": "La vérification anti-spam ne s'est pas chargée. Réessayez, ou écrivez à {email}."
     }
+  },
+  "common": {
+    "search": {
+      "country": "Rechercher un pays"
+    },
+    "empty": {
+      "noCountry": "Aucun pays trouvé"
+    },
+    "close": "Fermer",
+    "language": "Changer de langue",
+    "required": "(obligatoire)",
+    "skipToContent": "Aller au contenu",
+    "newTab": "(s'ouvre dans un nouvel onglet)"
+  },
+  "nuxtSiteConfig": {
+    "name": "Ismael RAKOTONDRAZAKA",
+    "description": "Développeur Full-Stack à Antananarivo. Je transforme vos idées en produits fiables, simples à utiliser. Disponible en remote ou en freelance."
+  },
+  "seo": {
+    "title": "Ismael RAKOTONDRAZAKA – Développeur Full-Stack"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Un poste ou un projet ? Décrivez-le-moi, je réponds sous 24 heures.",
+    "channels": {
+      "title": "Autres moyens de me joindre",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "website": "Site web"
+    },
+    "band": {
+      "title": "Travaillons ensemble",
+      "text": "Un poste ou un projet en tête ? Écrivez-moi, je réponds sous 24 heures."
+    },
+    "seo": {
+      "title": "Contact",
+      "description": "Contactez Ismael RAKOTONDRAZAKA, développeur Full-Stack, pour un poste ou un projet. Réponse sous 24 heures, par formulaire, e-mail, téléphone ou LinkedIn."
+    }
+  },
+  "footer": {
+    "legal": "Mentions légales",
+    "location": "Antananarivo, Madagascar (UTC+3)",
+    "pages": "Pages du site",
+    "contacts": "Me joindre"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "lead": "Qui édite ce site, ce que deviennent vos données et quels services il utilise.",
+    "updated": "Dernière mise à jour : 14 décembre 2026",
+    "seo": {
+      "description": "Éditeur du site, données personnelles du formulaire de contact, services utilisés et cookies."
+    },
+    "publisher": {
+      "title": "Éditeur",
+      "text": "Ce site est édité par Fitia Ismael RAKOTONDRAZAKA, développeur full-stack freelance, à Antananarivo, Madagascar.",
+      "contact": "Contact : {email} ou la {contactPage}.",
+      "contactPage": "page Contact"
+    },
+    "data": {
+      "title": "Données personnelles",
+      "collected": "Quand vous m'écrivez avec le formulaire de contact, je reçois votre nom, votre e-mail, votre téléphone si vous l'indiquez et votre message. Je les utilise pour répondre à votre demande et en discuter avec vous, rien d'autre.",
+      "sent": "Votre message m'est envoyé par e-mail via Brevo, un service d'envoi d'e-mails, et arrive dans ma boîte Gmail. Il n'est pas enregistré sur ce site.",
+      "kept": "Je le conserve jusqu'à 3 ans après notre dernier échange, puis je le supprime.",
+      "rights": "Vous pouvez à tout moment me demander de consulter, corriger ou supprimer vos données, ou refuser leur utilisation, en m'écrivant à l'adresse ci-dessus. Vous pouvez aussi vous adresser à l'autorité de protection des données de votre pays."
+    },
+    "services": {
+      "title": "Services utilisés",
+      "recaptcha": {
+        "name": "reCAPTCHA (Google)",
+        "text": "chargé uniquement quand vous ouvrez la page Contact, pour bloquer les envois automatiques."
+      },
+      "statistics": {
+        "name": "Statistiques de visite (OpenPanel)",
+        "text": "hébergées par moi, sans cookie. Elles comptent les pages vues, les liens cliqués et le site d'où vous venez, sans vous identifier."
+      },
+      "errors": {
+        "name": "Suivi des erreurs",
+        "text": "hébergé par moi. Les rapports d'erreur ne contiennent ni votre adresse IP ni le contenu des formulaires."
+      },
+      "flags": {
+        "name": "flagcdn.com",
+        "text": "affiche les drapeaux dans le champ téléphone de la page Contact."
+      }
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "Ce site n'utilise aucun cookie publicitaire ni de mesure d'audience. Il utilise seulement :",
+      "security": "un cookie de sécurité qui protège le formulaire de contact ;",
+      "version": "un cookie qui vous garde sur la même version du site pendant une mise à jour (7 jours) ;",
+      "theme": "votre choix de thème clair ou sombre, enregistré dans votre navigateur.",
+      "consent": "Ils sont nécessaires au fonctionnement du site, ils ne demandent donc pas votre accord."
+    }
+  },
+  "home": {
+    "projects": {
+      "title": "Projets phares"
+    },
+    "experience": {
+      "title": "Parcours récent",
+      "link": "Tout le parcours"
+    },
+    "skills": {
+      "title": "Ce que j'utilise",
+      "link": "Toutes les compétences"
+    },
+    "process": {
+      "title": "Ma façon de travailler",
+      "steps": {
+        "understand": {
+          "title": "Comprendre et proposer",
+          "text": "On cerne le problème ensemble, puis je vous propose des solutions."
+        },
+        "design": {
+          "title": "Concevoir",
+          "text": "On valide ensemble la solution retenue avant de la construire."
+        },
+        "build": {
+          "title": "Construire et mettre en ligne",
+          "text": "Des livraisons régulières, que vous pouvez essayer à chaque étape."
+        },
+        "follow": {
+          "title": "Suivre en production",
+          "text": "Après la mise en ligne, je reste présent pour que tout continue de bien fonctionner."
+        }
+      }
+    }
+  },
+  "errorPage": {
+    "notFound": {
+      "title": "Cette page n'existe pas",
+      "text": "Le lien est peut-être ancien ou mal saisi."
+    },
+    "generic": {
+      "title": "Une erreur est survenue",
+      "text": "Réessayez dans un instant."
+    },
+    "home": "Retour à l'accueil",
+    "projects": "Voir les projets"
   }
 }

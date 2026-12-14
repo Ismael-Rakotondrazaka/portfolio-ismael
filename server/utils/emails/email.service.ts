@@ -1,20 +1,13 @@
 import type { Brevo } from '@getbrevo/brevo';
 
+import type { StoreMessageBody } from '#shared/utils/schemas/messages/storeMessage';
+
+import { logger } from '../loggers/logger';
 import { useBrevo } from './brevo.client';
 import type { EmailSendResult } from './email.type';
 import { EmailTemplate, EmailTemplateBrevoId } from './email.type';
 
-export type ContactData = {
-  content: string;
-  email: string;
-  name: string;
-  phoneNumber: string;
-};
-
-export type ContactedAcknowledgementData = {
-  email: string;
-  name: string;
-};
+export type ContactData = Omit<StoreMessageBody, 'recaptchaToken'>;
 
 export type SendBrevoTemplateOptions = {
   params?: Record<string, boolean | number | string | undefined>;
@@ -61,22 +54,16 @@ export async function sendBrevoTemplateEmail(
   } catch (error) {
     const errorMsg =
       error instanceof Error ? error.message : 'Failed to send email';
+    logger.error(
+      { err: error, event: 'email.send.failed', template },
+      `Brevo email failed: ${errorMsg}`
+    );
     return {
       error: errorMsg,
       sentAt,
       success: false,
     };
   }
-}
-
-export async function sendContactedAcknowledgementEmail(
-  data: ContactedAcknowledgementData
-): Promise<EmailSendResult> {
-  return sendBrevoTemplateEmail({
-    params: { name: data.name },
-    template: EmailTemplate.CONTACTED_ACKNOWLEDGEMENT,
-    to: { email: data.email, name: data.name },
-  });
 }
 
 export async function sendContactEmail(
@@ -89,7 +76,7 @@ export async function sendContactEmail(
       content: data.content.trim(),
       email: data.email.trim(),
       name: data.name.trim(),
-      phoneNumber: data.phoneNumber.trim(),
+      phoneNumber: data.phoneNumber?.trim(),
       sentAt: new Date().toISOString(),
     },
     template: EmailTemplate.CONTACT,

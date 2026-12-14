@@ -1,62 +1,41 @@
 <template>
-  <div
-    id="experience"
-    class="relative flex min-h-screen flex-row items-center justify-center py-20"
-  >
-    <div
-      class="absolute right-[20%] bottom-[1%] w-7 md:w-12 lg:right-auto lg:left-[20%] lg:w-20"
+  <PageSection id="experience">
+    <SectionHeading
+      :link-to="{ name: 'career' }"
+      :link-text="$t('home.experience.link')"
     >
-      <Icon
-        name="mdi:medal"
-        class="text-highlight text-3xl hover:animate-bounce md:text-5xl"
-      />
-    </div>
+      {{ $t('home.experience.title') }}
+    </SectionHeading>
 
-    <div class="absolute top-[10%] left-[50%] w-7 md:w-12 lg:w-20">
-      <Icon
-        name="mdi:briefcase"
-        class="text-highlight text-3xl hover:animate-bounce md:text-5xl"
-      />
-    </div>
-
-    <div
-      class="absolute top-[40%] left-[3%] w-7 md:w-12 lg:right-[3%] lg:left-auto lg:w-20"
-    >
-      <Icon
-        name="mdi:chart-line"
-        class="text-highlight text-3xl hover:animate-ping md:text-5xl"
-      />
-    </div>
-
-    <div class="w-full max-w-5xl">
-      <div class="mx-auto w-full max-w-5xl">
-        <SectionTitle>
-          {{ $t('experiences.title') }}
-        </SectionTitle>
-      </div>
-
-      <ExperienceList :experiences="experiences" />
-    </div>
-  </div>
+    <ul class="bg-card divide-y rounded-lg border">
+      <li
+        v-for="experience in recentExperiences"
+        :key="experience.id"
+        class="grid gap-1 p-5 md:grid-cols-[14rem_1fr] md:gap-6"
+      >
+        <p class="text-muted-foreground text-sm font-medium md:pt-0.5">
+          {{ experience.period }}
+        </p>
+        <div>
+          <h3 class="text-foreground text-lg font-bold">
+            {{ experience.post }}
+          </h3>
+          <p class="text-muted-foreground">{{ experience.company.name }}</p>
+          <p v-if="experience.summary" class="text-foreground/90 mt-2">
+            {{ experience.summary }}
+          </p>
+        </div>
+      </li>
+    </ul>
+  </PageSection>
 </template>
 
 <script lang="ts" setup>
-import experiencesRaw from '~/assets/data/experiences.json';
-import type { Experience } from '~/utils';
+const { experiences } = useExperiences();
 
-const { t } = useI18n({
-  useScope: 'global',
-});
-
-const experiences: ComputedRef<Experience[]> = computed(() => {
-  return experiencesRaw.map(experience => ({
-    company: experience.company,
-    description: t(experience.description),
-    period: t(experience.period),
-    post: t(experience.post),
-    technos: experience.technos,
-  }));
-});
+const recentExperiences = computed(() =>
+  [...experiences.value]
+    .sort((a, b) => b.start.localeCompare(a.start))
+    .slice(0, 3)
+);
 </script>
-
-<style scoped></style>

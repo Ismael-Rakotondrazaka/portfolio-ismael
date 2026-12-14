@@ -1,11 +1,13 @@
 import * as Sentry from '@sentry/nuxt';
 
 Sentry.init({
+  // No personal data in error reports (the legal page says so): no IP or user,
+  // no cookies, no headers and no request bodies such as the contact form.
   dataCollection: {
-    // To disable sending user data and HTTP bodies, uncomment the lines below. For more info visit:
-    // https://docs.sentry.io/platforms/javascript/guides/nuxt/configuration/options/#dataCollection
-    // userInfo: false,
-    // httpBodies: [],
+    cookies: false,
+    httpBodies: [],
+    httpHeaders: false,
+    userInfo: false,
   },
 
   // Setting this option to true will print useful information to the console while you're setting up Sentry.

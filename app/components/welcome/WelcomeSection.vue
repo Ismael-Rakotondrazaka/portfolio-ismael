@@ -1,163 +1,115 @@
 <template>
-  <div class="relative">
-    <div class="absolute top-10 left-[2%] w-7 md:w-12 lg:top-1/5 lg:w-20">
-      <Icon
-        name="mdi:code-tags"
-        class="text-highlight text-3xl hover:animate-spin md:text-5xl"
-      />
-    </div>
-
-    <div class="absolute top-[40%] right-[5%] w-7 rotate-12 md:w-12 lg:w-20">
-      <Icon
-        name="mdi:earth"
-        class="text-highlight text-3xl hover:animate-bounce md:text-5xl"
-      />
-    </div>
-
+  <PageSection id="home">
     <div
-      class="absolute right-[60%] bottom-[10%] w-7 -rotate-12 md:w-12 lg:w-20"
+      class="grid grid-cols-1 items-center gap-10 md:py-6 lg:grid-cols-[3fr_2fr] lg:gap-16"
     >
-      <Icon
-        name="mdi:code-block-tags"
-        class="text-highlight text-3xl hover:animate-ping md:text-5xl"
-      />
-    </div>
+      <div>
+        <p
+          class="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-700 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-300"
+        >
+          <span class="size-2 rounded-full bg-emerald-500" aria-hidden="true" />
+          {{ $t('author.availability') }}
+        </p>
 
-    <div
-      id="home"
-      class="mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl grid-cols-1 items-center justify-items-center xl:grid-cols-2 xl:justify-items-stretch"
-    >
-      <div class="mb-10 w-full p-3 md:mb-0 lg:w-auto">
-        <div class="mb-5">
-          <p
-            id="welcome.greeting"
-            v-motion="{
-              initial: {
-                x: -20,
-                opacity: 0,
-              },
-              visibleOnce: {
-                x: 0,
-                opacity: 1,
-                transition: {
-                  duration: 500,
-                },
-              },
-            }"
-            class="text-muted-foreground text-base tracking-wide uppercase md:text-lg"
-          >
-            {{ $t('welcome.greeting') }}
-          </p>
+        <i18n-t
+          keypath="author.pitch"
+          tag="h1"
+          scope="global"
+          class="text-foreground max-w-3xl text-4xl leading-[1.1] font-extrabold tracking-tight md:text-5xl lg:text-6xl"
+        >
+          <template #idea>
+            <span class="relative inline-block">
+              {{ $t('author.pitchIdea') }}
+              <!-- Hand-drawn double stroke, drawn once on load. -->
+              <svg
+                class="text-primary pointer-events-none absolute -bottom-[0.28em] -left-[4%] h-[0.42em] w-[108%] overflow-visible"
+                viewBox="0 0 200 24"
+                preserveAspectRatio="none"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  class="swoosh"
+                  d="M4 15 C 45 5, 120 2, 196 9"
+                  pathLength="1"
+                />
+                <path
+                  class="swoosh swoosh--second"
+                  d="M28 21 C 75 13, 135 12, 182 16"
+                  pathLength="1"
+                />
+              </svg>
+            </span>
+          </template>
+          <template #highlight>
+            <span class="text-primary">{{ $t('author.pitchHighlight') }}</span>
+          </template>
+        </i18n-t>
 
-          <br />
-
-          <h1
-            v-motion="{
-              initial: {
-                x: -100,
-                opacity: 0,
-              },
-              visibleOnce: {
-                x: 0,
-                opacity: 1,
-                transition: {
-                  delay: 400,
-                  duration: 500,
-                },
-              },
-            }"
-            class="text-highlight mt-2 text-3xl leading-tight font-bold tracking-tight md:text-5xl lg:text-6xl"
-          >
+        <p class="mt-6 text-base md:text-lg">
+          <span class="text-foreground font-semibold">
             {{ $t('author.fullName') }}
-          </h1>
-        </div>
+          </span>
+          <span class="text-muted-foreground">
+            · {{ $t('author.status') }}
+          </span>
+        </p>
 
-        <WelcomeProfessionAutoTyped />
-
-        <div class="flex flex-wrap items-center justify-start gap-5">
-          <Button
-            v-motion="{
-              initial: {
-                scale: 0,
-                opacity: 0,
-              },
-              visibleOnce: {
-                scale: 1,
-                opacity: 1,
-                transition: {
-                  delay: 700 + 500,
-                },
-              },
-            }"
-            @click="onContactClickHandler"
-          >
-            <Icon name="mdi:phone" />
-
-            {{ $t('welcome.cta.text') }}
-          </Button>
-
-          <Button variant="outline" as-child>
-            <NuxtLink
-              v-motion="{
-                initial: {
-                  scale: 0,
-                  opacity: 0,
-                },
-                visibleOnce: {
-                  scale: 1,
-                  opacity: 1,
-                  transition: {
-                    delay: 700 + 500,
-                  },
-                },
-              }"
-              target="_blank"
-              to="/documents/cv-rakotondrazaka-fitia-ismael.pdf"
-              :external="true"
-              class="text-nowrap"
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <Button as-child size="lg">
+            <NuxtLinkLocale
+              :to="{ name: 'contact' }"
+              data-track="contact_cta_clicked"
+              data-track-location="hero"
             >
-              <Icon name="mdi:file-pdf" />
-              {{ $t('welcome.cv.text') }}
-            </NuxtLink>
+              {{ $t('welcome.cta.text') }}
+            </NuxtLinkLocale>
           </Button>
+
+          <CvDownloadButton v-if="cvUrl" size="lg" :url="cvUrl" />
         </div>
       </div>
 
       <NuxtImg
-        v-motion="{
-          initial: {
-            scale: 0,
-          },
-          visibleOnce: {
-            scale: 1,
-            transition: {
-              type: 'spring',
-              stiffness: 300,
-              damping: 20,
-              mass: 1,
-              delay: 500,
-            },
-          },
-        }"
-        class="w-56 justify-self-center md:w-72 lg:w-80"
+        class="w-56 justify-self-center md:w-72 lg:w-80 lg:justify-self-end"
         sizes="sm:70vw md:40vw lg:320px"
         src="/images/profiles/profile-320x365.png"
         format="webp"
-        alt="Ismael profile image"
+        :alt="$t('welcome.imgAlt', { name: $t('author.fullName') })"
       />
     </div>
-  </div>
+  </PageSection>
 </template>
 
 <script lang="ts" setup>
-const onContactClickHandler = () => {
-  const element = document?.getElementById('contact');
-  if (element) {
-    element.scrollIntoView({
-      behavior: 'smooth',
-    });
-  }
-};
+const cvUrl = useCvUrl();
 </script>
 
-<style scoped></style>
+<style scoped>
+.swoosh {
+  stroke: currentColor;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: swoosh-draw 0.6s ease-out 0.3s forwards;
+}
+
+.swoosh--second {
+  stroke-width: 3;
+  animation-delay: 0.75s;
+}
+
+@keyframes swoosh-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swoosh {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+</style>

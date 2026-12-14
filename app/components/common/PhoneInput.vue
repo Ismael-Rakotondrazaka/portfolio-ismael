@@ -2,16 +2,17 @@
   <div class="h-full w-full">
     <PhoneInput_
       no-use-browser-locale
-      fetch-country
       class="flex"
+      :country-code="countryCode"
       :country-locale="countryLocale"
-      placeholder="+33 06 00 00 00 00"
+      :placeholder="$t('messages.store.form.phoneNumber.placeholder')"
       @update="updateValue"
     >
       <template #selector="{ inputValue, updateInputValue, countries }">
         <Popover v-model:open="open">
-          <PopoverTrigger>
+          <PopoverTrigger as-child>
             <Button
+              type="button"
               variant="outline"
               class="flex gap-1 rounded-s-lg rounded-e-none px-3"
             >
@@ -52,13 +53,20 @@
       </template>
       <template #input="{ inputValue, updateInputValue, placeholder }">
         <Input
+          :id="id"
           ref="phoneInput"
           class="rounded-s-none rounded-e-lg"
-          type="text"
+          type="tel"
+          autocomplete="tel"
           :model-value="inputValue"
           :placeholder="placeholder"
           :aria-invalid="ariaInvalid"
-          @input="updateInputValue"
+          @input="
+            (event: Event) => {
+              rawValue = (event.target as HTMLInputElement).value;
+              updateInputValue(event);
+            }
+          "
         />
       </template>
     </PhoneInput_>
@@ -93,6 +101,7 @@ import {
 
 interface Props {
   ariaInvalid?: 'false' | 'true' | boolean;
+  id?: string;
 }
 
 defineProps<Props>();
@@ -120,15 +129,25 @@ type Results = {
 
 const { locale } = useI18n();
 
-const countryLocale = computed(() =>
-  locale.value === 'fr' ? 'fr-FR' : 'en-GB'
+const phoneLocales: Record<string, { country: CountryCode; locale: string }> = {
+  en: { country: 'GB', locale: 'en-GB' },
+  fr: { country: 'FR', locale: 'fr-FR' },
+};
+
+const phoneLocale = computed(
+  () => phoneLocales[locale.value] ?? phoneLocales.en!
 );
+const countryLocale = computed(() => phoneLocale.value.locale);
+const countryCode = computed(() => phoneLocale.value.country);
+
+const rawValue = ref('');
 
 const open = ref<boolean>(false);
 const phoneInput = ref<HTMLInputElement | null>(null);
 const { focused } = useFocus(phoneInput);
 
 const updateValue = (newValue: Results) => {
-  emit('onUpdate:modelValue', newValue.formatInternational ?? '');
+  // Unparseable input is passed on as typed, so validation rejects it instead of dropping it.
+  emit('onUpdate:modelValue', newValue.formatInternational ?? rawValue.value);
 };
 </script>

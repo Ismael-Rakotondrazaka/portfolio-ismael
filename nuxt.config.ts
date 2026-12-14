@@ -2,7 +2,20 @@
 import tailwindcss from '@tailwindcss/vite';
 import type { NuxtConfig } from 'nuxt/schema';
 
+import projects from './app/assets/data/projects.json';
+
 const isDev = process.env.NODE_ENV === 'development';
+
+// Each path is prerendered in both locales; the default locale (fr) is also served unprefixed.
+// Not /contact: its form needs a CSRF token that matches the visitor's own cookie,
+// and a prerendered page would serve the same build-time token to everyone.
+const prerenderedPages = [
+  '/career',
+  '/legal',
+  '/projects',
+  '/skills',
+  ...projects.map(project => `/projects/${project.id}`),
+];
 
 export default defineNuxtConfig({
   $development: {
@@ -17,6 +30,9 @@ export default defineNuxtConfig({
         },
       },
     },
+    security: {
+      rateLimiter: false,
+    },
   },
 
   aiReady: {
@@ -27,6 +43,12 @@ export default defineNuxtConfig({
       aiTrain: true,
       search: true,
     },
+  },
+
+  colorMode: {
+    classSuffix: '',
+    fallback: 'light',
+    preference: 'light',
   },
 
   compatibilityDate: '2025-07-15',
@@ -44,9 +66,20 @@ export default defineNuxtConfig({
       '~/components',
     ],
   },
+  css: ['~/assets/css/tailwind.css'],
 
-  css: ['~/assets/css/tailwind.css', '~/assets/css/main.css'],
   devtools: { enabled: true },
+
+  fonts: {
+    families: [
+      {
+        global: true,
+        name: 'Manrope',
+        provider: 'google',
+        weights: [400, 500, 600, 700, 800],
+      },
+    ],
+  },
 
   i18n: {
     defaultLocale: 'fr',
@@ -87,10 +120,10 @@ export default defineNuxtConfig({
     '@nuxt/fonts',
     '@nuxt/icon',
     '@nuxt/image',
+    '@nuxtjs/color-mode',
     'nuxt-zod-i18n',
     '@nuxtjs/i18n',
     '@vee-validate/nuxt',
-    '@vueuse/motion/nuxt',
     'shadcn-nuxt',
     '@nuxtjs/seo',
     'nuxt-security',
@@ -113,15 +146,18 @@ export default defineNuxtConfig({
     '/': { prerender: true },
     '/en': { prerender: true },
     '/fr': { prerender: true },
+    ...Object.fromEntries(
+      prerenderedPages
+        .flatMap(path => [path, `/en${path}`, `/fr${path}`])
+        .map(path => [path, { prerender: true }])
+    ),
   },
 
   runtimeConfig: {
     brevoSmtpKey: '',
     public: {
-      appVersion: '1.0.0',
       contactEmail: '',
       contactFullName: '',
-      contactPhoneNumber: '',
       sentryDsn: '',
     },
     recaptchaSecretKey: '',
@@ -129,21 +165,22 @@ export default defineNuxtConfig({
 
   schemaOrg: {
     identity: {
-      description:
-        'Développeur Full-Stack spécialisé en applications web et mobile modernes et scalables',
-      email: 'contact@ismaelrakoto.com',
+      address: {
+        '@type': 'PostalAddress',
+        addressCountry: 'MG',
+        addressLocality: 'Antananarivo',
+      },
+      email: 'ismaelrakotondrazaka@gmail.com',
       image: '/images/profiles/profile-circle-150x150.png',
-      name: 'RAKOTONDRAZAKA Fitia Ismael',
+      jobTitle: 'Full-Stack Developer',
+      knowsLanguage: ['mg', 'fr', 'en'],
+      name: 'Ismael RAKOTONDRAZAKA',
       sameAs: [
         'https://www.linkedin.com/in/ismael-rakotondrazaka',
-        'https://www.github.com/Ismael-Rakotondrazaka',
-        'https://www.facebook.com/ismaelrakotondrazaka',
-        'mailto:contact@ismaelrakoto.com',
-        'tel:+261 34 92 989 78',
+        'https://github.com/Ismael-Rakotondrazaka',
       ],
-      telephone: '+261 34 92 989 78',
+      telephone: '+261349298978',
       type: 'Person',
-      url: 'https://ismaelrakoto.com',
     },
   },
 
@@ -154,7 +191,12 @@ export default defineNuxtConfig({
   },
 
   security: {
-    csrf: true,
+    csrf: {
+      addCsrfTokenToEventCtx: true,
+      // A fixed key keeps open pages' tokens valid across restarts and redeploys;
+      // without it, nuxt-csurf picks a random one each time the server starts.
+      encryptSecret: process.env.NUXT_CSURF_ENCRYPT_SECRET,
+    },
     headers: {
       contentSecurityPolicy: {
         'connect-src': [
@@ -162,7 +204,6 @@ export default defineNuxtConfig({
           'wss:',
           'https://www.google.com',
           'https://www.recaptcha.net',
-          'https://ipwho.is',
           'https://ite.ismaelrakoto.com',
           // trailing slash makes this a path-prefix match, covering /api/track etc.
           process.env.NUXT_PUBLIC_OPENPANEL_API_URL
@@ -223,10 +264,8 @@ export default defineNuxtConfig({
 
   site: {
     defaultLocale: 'fr',
-    description:
-      'Développeur Full-Stack spécialisé en applications web et mobile modernes et scalables',
     indexable: true,
-    name: 'Portfolio',
+    name: 'Ismael RAKOTONDRAZAKA',
   },
 
   sitemap: {
@@ -281,7 +320,6 @@ export default defineNuxtConfig({
         '@lucide/vue',
         'reka-ui',
         'tailwind-merge',
-        'typed.js',
         'vee-validate',
         'vue-sonner',
         'zod',

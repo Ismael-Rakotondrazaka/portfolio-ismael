@@ -1,32 +1,217 @@
 [
   {
+    "id": "gando",
+    "start": "2026-09",
+    "end": null,
     "company": {
-      "name": "Elano Tech",
-      "website": "https://elano.io"
+      "name": "Gando Solutions",
+      "website": "https://gando.app"
     },
+    "post": "experiences.gando.post",
+    "period": "experiences.gando.period",
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.gando.bullets.features"
+      },
+      {
+        "text": "experiences.gando.bullets.observability"
+      },
+      {
+        "text": "experiences.gando.bullets.api"
+      },
+      {
+        "text": "experiences.gando.bullets.tests"
+      }
+    ],
+    "technos": [
+      "Next.js",
+      "TypeScript",
+      "Prisma",
+      "Supabase",
+      "Stripe",
+      "Pino",
+      "Sentry",
+      "Vitest",
+      "Playwright"
+    ],
+    "summary": "experiences.gando.summary"
+  },
+  {
+    "id": "elano",
+    "start": "2025-09",
+    "end": "2026-06",
+    "company": {
+      "name": "Elano Tech"
+    },
+    "post": "experiences.elano.post",
     "period": "experiences.elano.period",
-    "description": "experiences.elano.description",
-    "technos": ["Supabase", "Next.js", "React", "Stripe", "React Native"],
-    "post": "experiences.elano.post"
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.elano.bullets.kyol",
+        "project": {
+          "name": "Kyol",
+          "website": "https://kyol-group.com"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.proKid",
+        "project": {
+          "name": "ProKid"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.helloParents",
+        "project": {
+          "name": "HelloParents",
+          "website": "https://helloparents.fr"
+        }
+      },
+      {
+        "text": "experiences.elano.bullets.fyndr",
+        "project": {
+          "name": "Fyndr"
+        }
+      }
+    ],
+    "technos": [
+      "Next.js",
+      "React",
+      "React Native",
+      "TypeScript",
+      "Supabase",
+      "Stripe"
+    ],
+    "highlights": [
+      {
+        "name": "experiences.elano.highlights.kyol.name",
+        "context": "experiences.elano.highlights.kyol.context",
+        "image": {
+          "src": "/images/career/kyol.png",
+          "alt": "experiences.elano.highlights.kyol.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
+        "role": "experiences.elano.highlights.kyol.role",
+        "bullets": [
+          "experiences.elano.highlights.kyol.bullets.orders",
+          "experiences.elano.highlights.kyol.bullets.payments",
+          "experiences.elano.highlights.kyol.bullets.stock"
+        ],
+        "technos": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "PostgreSQL",
+          "Deno",
+          "Stripe"
+        ],
+        "website": "https://kyol-group.com"
+      },
+      {
+        "name": "experiences.elano.highlights.proKid.name",
+        "context": "experiences.elano.highlights.proKid.context",
+        "image": {
+          "src": "/images/career/prokid.png",
+          "alt": "experiences.elano.highlights.proKid.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
+        "role": "experiences.elano.highlights.proKid.role",
+        "bullets": [
+          "experiences.elano.highlights.proKid.bullets.availability",
+          "experiences.elano.highlights.proKid.bullets.reminders",
+          "experiences.elano.highlights.proKid.bullets.tests"
+        ],
+        "technos": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "PostgreSQL",
+          "Deno",
+          "Stripe"
+        ]
+      }
+    ],
+    "summary": "experiences.elano.summary"
   },
   {
+    "id": "mit",
+    "start": "2024-09",
+    "end": "2025-03",
     "company": {
-      "name": "MALAGASY INNOVATIVE TEACHERS",
-      "website": "https://www.innovativeteachers.net"
+      "name": "Malagasy Innovative Teachers"
     },
+    "post": "experiences.mit.post",
     "period": "experiences.mit.period",
-    "description": "experiences.mit.description",
-    "technos": ["Nuxt.js", "Vue.js", "PostgreSQL", "Google Cloud Platforme"],
-    "post": "experiences.mit.post"
+    "location": "experiences.locations.remote",
+    "bullets": [
+      {
+        "text": "experiences.mit.bullets.ownership"
+      },
+      {
+        "text": "experiences.mit.bullets.learning"
+      },
+      {
+        "text": "experiences.mit.bullets.handover"
+      }
+    ],
+    "technos": [
+      "Nuxt",
+      "Vue",
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Google Cloud"
+    ],
+    "highlights": [
+      {
+        "name": "experiences.mit.highlights.trainingPlatform.name",
+        "context": "experiences.mit.highlights.trainingPlatform.context",
+        "image": {
+          "src": "/images/career/mit-training-platform.png",
+          "alt": "experiences.mit.highlights.trainingPlatform.imageAlt",
+          "width": 3080,
+          "height": 2020
+        },
+        "role": "experiences.mit.highlights.trainingPlatform.role",
+        "bullets": [
+          "experiences.mit.highlights.trainingPlatform.bullets.learning",
+          "experiences.mit.highlights.trainingPlatform.bullets.reviews",
+          "experiences.mit.highlights.trainingPlatform.bullets.media",
+          "experiences.mit.highlights.trainingPlatform.bullets.access",
+          "experiences.mit.highlights.trainingPlatform.bullets.reminders",
+          "experiences.mit.highlights.trainingPlatform.bullets.handover"
+        ],
+        "technos": [
+          "Nuxt",
+          "TypeScript",
+          "Prisma",
+          "PostgreSQL",
+          "WebSocket",
+          "Google Cloud"
+        ]
+      }
+    ],
+    "summary": "experiences.mit.summary"
   },
   {
+    "id": "oceantrade",
+    "start": "2023-09",
+    "end": "2023-12",
     "company": {
       "name": "Viseo, Oceantrade",
       "website": "https://oceantrade.mg"
     },
+    "post": "experiences.oceantrade.post",
     "period": "experiences.oceantrade.period",
-    "description": "experiences.oceantrade.description",
-    "technos": ["Nuxt.js", "Vue.js", "MySQL"],
-    "post": "experiences.oceantrade.post"
+    "location": "experiences.locations.antananarivo",
+    "bullets": [
+      {
+        "text": "experiences.oceantrade.bullets.redesign"
+      }
+    ],
+    "technos": ["Nuxt", "Vue", "MySQL"]
   }
 ]

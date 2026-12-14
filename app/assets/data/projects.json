@@ -1,157 +1,594 @@
 [
   {
-    "name": "openmind",
-    "description": "projects.OpenMind.description",
-    "imgSrc": "/images/illustrations/illustration-openmind.png",
-    "technos": [
-      "Nuxt",
-      "Vue",
-      "Shadcn Vue",
-      "Reka UI",
-      "Supabase",
-      "PostgreSQL"
+    "id": "openmind",
+    "featured": true,
+    "name": "projects.openMind.name",
+    "summary": "projects.openMind.description",
+    "context": "projects.contexts.personal",
+    "startYear": 2023,
+    "endYear": 2026,
+    "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL", "S3", "WebSocket"],
+    "caseStudy": {
+      "role": "projects.openMind.role",
+      "overview": "projects.openMind.overview",
+      "features": [
+        "projects.openMind.features.write",
+        "projects.openMind.features.save",
+        "projects.openMind.features.discuss",
+        "projects.openMind.features.notifications"
+      ],
+      "responsibilities": [
+        "projects.openMind.responsibilities.design",
+        "projects.openMind.responsibilities.build",
+        "projects.openMind.responsibilities.realtime",
+        "projects.openMind.responsibilities.run"
+      ],
+      "technical": [
+        "projects.openMind.technical.notifications",
+        "projects.openMind.technical.uploads",
+        "projects.openMind.technical.ci"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/openmind/cover.png",
+        "alt": "projects.openMind.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/openmind/feed.png",
+        "alt": "projects.openMind.images.feed",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/article.png",
+        "alt": "projects.openMind.images.article",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/editor.png",
+        "alt": "projects.openMind.images.editor",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/openmind/notifications.png",
+        "alt": "projects.openMind.images.notifications",
+        "width": 3080,
+        "height": 2020
+      }
     ],
-    "imgAlt": "Illustration openmind",
+    "mobileImages": [
+      {
+        "src": "/images/projects/openmind/mobile-feed.png",
+        "alt": "projects.openMind.images.mobile.feed",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-article.png",
+        "alt": "projects.openMind.images.mobile.article",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-notifications.png",
+        "alt": "projects.openMind.images.mobile.notifications",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-profile.png",
+        "alt": "projects.openMind.images.mobile.profile",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/openmind/mobile-editor.png",
+        "alt": "projects.openMind.images.mobile.editor",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/openmind",
     "demo": "https://openmind.ismaelrakoto.com"
   },
   {
-    "name": "campus-flow",
-    "description": "projects.CampusFlow.description",
-    "imgSrc": "/images/illustrations/illustration-campus-flow.png",
+    "id": "campus-flow",
+    "featured": true,
+    "name": "projects.campusFlow.name",
+    "summary": "projects.campusFlow.description",
+    "context": "projects.contexts.academic",
+    "startYear": 2024,
+    "endYear": 2026,
     "technos": ["Nuxt", "Vue", "Prisma", "PostgreSQL"],
-    "imgAlt": "Illustration campus-flow",
+    "caseStudy": {
+      "role": "projects.campusFlow.role",
+      "overview": "projects.campusFlow.overview",
+      "features": [
+        "projects.campusFlow.features.apply",
+        "projects.campusFlow.features.renew",
+        "projects.campusFlow.features.repair",
+        "projects.campusFlow.features.teams",
+        "projects.campusFlow.features.dashboard"
+      ],
+      "responsibilities": [
+        "projects.campusFlow.responsibilities.design",
+        "projects.campusFlow.responsibilities.build",
+        "projects.campusFlow.responsibilities.access",
+        "projects.campusFlow.responsibilities.launch"
+      ],
+      "technical": [
+        "projects.campusFlow.technical.workflow",
+        "projects.campusFlow.technical.audit",
+        "projects.campusFlow.technical.roles"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/campus-flow/cover.png",
+        "alt": "projects.campusFlow.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/campus-flow/admin-dashboard.png",
+        "alt": "projects.campusFlow.images.adminDashboard",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/campus-flow/applications.png",
+        "alt": "projects.campusFlow.images.applications",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/campus-flow/application-detail.png",
+        "alt": "projects.campusFlow.images.applicationDetail",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/campus-flow/maintenances.png",
+        "alt": "projects.campusFlow.images.maintenances",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/campus-flow/mobile-home.png",
+        "alt": "projects.campusFlow.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/campus-flow/mobile-apply.png",
+        "alt": "projects.campusFlow.images.mobile.apply",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/campus-flow/mobile-resident-dashboard.png",
+        "alt": "projects.campusFlow.images.mobile.residentDashboard",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/campus-flow/mobile-maintenance-create.png",
+        "alt": "projects.campusFlow.images.mobile.maintenanceCreate",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/campus-flow/mobile-maintenance-detail.png",
+        "alt": "projects.campusFlow.images.mobile.maintenanceDetail",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/campus-flow",
     "demo": "https://campus-flow.ismaelrakoto.com"
   },
   {
-    "name": "mi-chat",
-    "description": "projects.miChat.description",
-    "imgSrc": "/images/illustrations/illustration-mi-chat.png",
-    "technos": ["Vue", "Tailwind CSS", "Express", "SocketIO", "MySql"],
-    "imgAlt": "Illustration mi-chat",
+    "id": "small-offices",
+    "featured": true,
+    "name": "projects.smallOffices.name",
+    "summary": "projects.smallOffices.description",
+    "context": "projects.contexts.personal",
+    "startYear": 2025,
+    "endYear": 2025,
+    "technos": ["Nuxt 4", "Prisma", "Vitest"],
+    "caseStudy": {
+      "role": "projects.smallOffices.role",
+      "overview": "projects.smallOffices.overview",
+      "features": [
+        "projects.smallOffices.features.search",
+        "projects.smallOffices.features.map",
+        "projects.smallOffices.features.details",
+        "projects.smallOffices.features.contact",
+        "projects.smallOffices.features.admin"
+      ],
+      "responsibilities": [
+        "projects.smallOffices.responsibilities.search",
+        "projects.smallOffices.responsibilities.admin",
+        "projects.smallOffices.responsibilities.tests",
+        "projects.smallOffices.responsibilities.launch"
+      ],
+      "technical": [
+        "projects.smallOffices.technical.admin",
+        "projects.smallOffices.technical.geo",
+        "projects.smallOffices.technical.tests"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/small-offices/cover.png",
+        "alt": "projects.smallOffices.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/small-offices/search.png",
+        "alt": "projects.smallOffices.images.search",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/office.png",
+        "alt": "projects.smallOffices.images.office",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/admin-office-edit.png",
+        "alt": "projects.smallOffices.images.adminOfficeEdit",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/small-offices/admin-leads.png",
+        "alt": "projects.smallOffices.images.adminLeads",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/small-offices/mobile-home.png",
+        "alt": "projects.smallOffices.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-search-filters.png",
+        "alt": "projects.smallOffices.images.mobile.searchFilters",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-search-map.png",
+        "alt": "projects.smallOffices.images.mobile.searchMap",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-office.png",
+        "alt": "projects.smallOffices.images.mobile.office",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/small-offices/mobile-lead.png",
+        "alt": "projects.smallOffices.images.mobile.lead",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "source": "https://github.com/Ismael-Rakotondrazaka/small-offices-demo",
+    "demo": "https://small-offices.onrender.com"
+  },
+  {
+    "id": "portfolio",
+    "featured": false,
+    "name": "projects.portfolio.name",
+    "summary": "projects.portfolio.description",
+    "context": "projects.contexts.personal",
+    "startYear": 2023,
+    "endYear": null,
+    "technos": [
+      "Nuxt 4",
+      "Zod",
+      "Sentry",
+      "Docker",
+      "GitHub Actions",
+      "Traefik"
+    ],
+    "caseStudy": {
+      "role": "projects.portfolio.role",
+      "overview": "projects.portfolio.overview",
+      "features": [
+        "projects.portfolio.features.projects",
+        "projects.portfolio.features.career",
+        "projects.portfolio.features.skills",
+        "projects.portfolio.features.contact",
+        "projects.portfolio.features.languages"
+      ],
+      "responsibilities": [
+        "projects.portfolio.responsibilities.design",
+        "projects.portfolio.responsibilities.content",
+        "projects.portfolio.responsibilities.build",
+        "projects.portfolio.responsibilities.run"
+      ],
+      "technical": [
+        "projects.portfolio.technical.validation",
+        "projects.portfolio.technical.operations",
+        "projects.portfolio.technical.deployment",
+        "projects.portfolio.technical.agents"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/portfolio/cover.png",
+        "alt": "projects.portfolio.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/portfolio/home.png",
+        "alt": "projects.portfolio.images.home",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/project.png",
+        "alt": "projects.portfolio.images.project",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/career.png",
+        "alt": "projects.portfolio.images.career",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/portfolio/contact.png",
+        "alt": "projects.portfolio.images.contact",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/portfolio/mobile-home.png",
+        "alt": "projects.portfolio.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-projects.png",
+        "alt": "projects.portfolio.images.mobile.projects",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-project.png",
+        "alt": "projects.portfolio.images.mobile.project",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-career.png",
+        "alt": "projects.portfolio.images.mobile.career",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/portfolio/mobile-skills.png",
+        "alt": "projects.portfolio.images.mobile.skills",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "source": "https://github.com/Ismael-Rakotondrazaka/portfolio-ismael"
+  },
+  {
+    "id": "mi-chat",
+    "featured": false,
+    "name": "projects.miChat.name",
+    "summary": "projects.miChat.description",
+    "context": "projects.contexts.personal",
+    "startYear": 2023,
+    "endYear": 2024,
+    "technos": ["Vue", "Express", "Socket.IO", "PostgreSQL"],
+    "caseStudy": {
+      "role": "projects.miChat.role",
+      "overview": "projects.miChat.overview",
+      "features": [
+        "projects.miChat.features.friends",
+        "projects.miChat.features.chat",
+        "projects.miChat.features.media",
+        "projects.miChat.features.groups",
+        "projects.miChat.features.presence"
+      ],
+      "responsibilities": [
+        "projects.miChat.responsibilities.design",
+        "projects.miChat.responsibilities.build",
+        "projects.miChat.responsibilities.realtime",
+        "projects.miChat.responsibilities.launch"
+      ],
+      "technical": [
+        "projects.miChat.technical.tokens",
+        "projects.miChat.technical.presence"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/mi-chat/cover.png",
+        "alt": "projects.miChat.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/mi-chat/chat.png",
+        "alt": "projects.miChat.images.chat",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/group-chat.png",
+        "alt": "projects.miChat.images.groupChat",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/media.png",
+        "alt": "projects.miChat.images.media",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/mi-chat/friends.png",
+        "alt": "projects.miChat.images.friendRequests",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/mi-chat/mobile-conversations.png",
+        "alt": "projects.miChat.images.mobile.conversations",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-chat.png",
+        "alt": "projects.miChat.images.mobile.chat",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-group-chat.png",
+        "alt": "projects.miChat.images.mobile.groupChat",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-media.png",
+        "alt": "projects.miChat.images.mobile.media",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/mi-chat/mobile-friends.png",
+        "alt": "projects.miChat.images.mobile.friends",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "source": "https://github.com/Ismael-Rakotondrazaka/mi-chat",
     "demo": "https://mi-chat.onrender.com"
   },
   {
-    "name": "agendapp",
-    "description": "projects.agendapp.description",
-    "imgSrc": "/images/illustrations/illustration-agendapp.png",
-    "imgAlt": "Illustration agendapp",
-    "technos": [
-      "Vue",
-      "Tailwind CSS",
-      "Typescript",
-      "Express",
-      "SocketIO",
-      "Jest",
-      "MongoDB"
+    "id": "agendapp",
+    "featured": false,
+    "name": "projects.agendapp.name",
+    "summary": "projects.agendapp.description",
+    "context": "projects.contexts.personal",
+    "startYear": 2022,
+    "endYear": 2023,
+    "technos": ["Vue", "TypeScript", "Express", "Socket.IO", "MongoDB", "Jest"],
+    "caseStudy": {
+      "role": "projects.agendapp.role",
+      "overview": "projects.agendapp.overview",
+      "features": [
+        "projects.agendapp.features.plan",
+        "projects.agendapp.features.status",
+        "projects.agendapp.features.stats",
+        "projects.agendapp.features.sync"
+      ],
+      "responsibilities": [
+        "projects.agendapp.responsibilities.design",
+        "projects.agendapp.responsibilities.build",
+        "projects.agendapp.responsibilities.realtime",
+        "projects.agendapp.responsibilities.tests",
+        "projects.agendapp.responsibilities.launch"
+      ],
+      "technical": [
+        "projects.agendapp.technical.realtime",
+        "projects.agendapp.technical.tests"
+      ]
+    },
+    "images": [
+      {
+        "src": "/images/projects/agendapp/cover.png",
+        "alt": "projects.agendapp.images.cover",
+        "width": 3200,
+        "height": 1800
+      },
+      {
+        "src": "/images/projects/agendapp/dashboard.png",
+        "alt": "projects.agendapp.images.dashboard",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/agendapp/create-event.png",
+        "alt": "projects.agendapp.images.createEvent",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/agendapp/stats.png",
+        "alt": "projects.agendapp.images.stats",
+        "width": 3080,
+        "height": 2020
+      },
+      {
+        "src": "/images/projects/agendapp/home.png",
+        "alt": "projects.agendapp.images.home",
+        "width": 3080,
+        "height": 2020
+      }
+    ],
+    "mobileImages": [
+      {
+        "src": "/images/projects/agendapp/mobile-home.png",
+        "alt": "projects.agendapp.images.mobile.home",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/agendapp/mobile-day.png",
+        "alt": "projects.agendapp.images.mobile.day",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/agendapp/mobile-calendar.png",
+        "alt": "projects.agendapp.images.mobile.calendar",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/agendapp/mobile-create-event.png",
+        "alt": "projects.agendapp.images.mobile.createEvent",
+        "width": 780,
+        "height": 1688
+      },
+      {
+        "src": "/images/projects/agendapp/mobile-stats.png",
+        "alt": "projects.agendapp.images.mobile.stats",
+        "width": 780,
+        "height": 1688
+      }
     ],
     "source": "https://github.com/Ismael-Rakotondrazaka/agendapp",
     "demo": "https://agendapp.onrender.com"
-  },
-  {
-    "name": "Portfolio",
-    "description": "projects.portfolio-ismael.description",
-    "imgSrc": "/images/illustrations/illustration-portfolio-ismael.png",
-    "imgAlt": "Illustration Portfolio Ismael",
-    "technos": ["Nuxt", "Shadcn Vue", "Reka UI", "Tailwind CSS"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/portfolio-ismael",
-    "demo": "https://www.ismaelrakoto.com"
-  },
-  {
-    "name": "QuizWiz",
-    "description": "projects.quizwiz.description",
-    "imgSrc": "/images/illustrations/illustration-quizwiz.png",
-    "imgAlt": "Illustration QuizWiz",
-    "technos": ["Vue", "Tailwind CSS", "Laravel", "MySQL"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/quizwiz"
-  },
-  {
-    "name": "edupay",
-    "description": "projects.EduPay.description",
-    "imgSrc": "/images/illustrations/illustration-edupay.png",
-    "technos": ["Java Server Page", "Tailwind CSS", "PostgreSQL"],
-    "imgAlt": "Illustration edupay",
-    "source": "https://github.com/RasolomananaOlivier/edupay"
-  },
-  {
-    "name": "hackerrank-badge",
-    "description": "projects.hackerrankBadge.description",
-    "imgSrc": "/images/illustrations/illustration-hackerrank-badge.webp",
-    "imgAlt": "Illustration hackerrank-badge",
-    "technos": ["Express", "Puppeteer", "node-cache-manager"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/hackerrank-badge"
-  },
-  {
-    "name": "car-sales-management",
-    "description": "projects.carSalesManagement.description",
-    "imgSrc": "/images/illustrations/illustration-car-sales-management.png",
-    "imgAlt": "Illustration car-sales-management",
-    "technos": ["PHP", "MySQL", "Bootstrap"],
-    "source": "https://github.com/code-verse-unity/car-sales-management"
-  },
-  {
-    "name": "materials-crud",
-    "description": "projects.materialsCrud.description",
-    "imgSrc": "/images/illustrations/illustration-materials-crud.png",
-    "imgAlt": "Illustration materials-crud",
-    "technos": ["Vue", "Bootstrap"],
-    "source": "https://github.com/code-verse-unity/materials-crud",
-    "demo": "https://materials-crud.onrender.com"
-  },
-  {
-    "name": "minili",
-    "description": "projects.minili.description",
-    "imgSrc": "/images/illustrations/illustration-minili.png",
-    "imgAlt": "Illustration minili",
-    "technos": ["Vue", "Tailwind CSS", "Express", "MongoDB"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/minili",
-    "demo": "https://minili.onrender.com"
-  },
-  {
-    "name": "DHTML-2022",
-    "description": "projects.DHTML2022.description",
-    "imgSrc": "/images/illustrations/illustration-dhtml-2022.png",
-    "imgAlt": "Illustration DHTML-2022",
-    "technos": ["HTML", "CSS", "Javascript"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/dhtml-2022",
-    "demo": "https://dhtml-2022.ismaelrakoto.com"
-  },
-  {
-    "name": "Coffee Aroma",
-    "description": "projects.coffeeAroma.description",
-    "imgSrc": "/images/illustrations/illustration-coffee-aroma.png",
-    "imgAlt": "Illustration Coffee Aroma",
-    "technos": ["React", "Tailwind CSS"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/coffee-aroma",
-    "demo": "https://template-coffee-aroma.onrender.com/"
-  },
-  {
-    "name": "Foodies",
-    "description": "projects.foodies.description",
-    "imgSrc": "/images/illustrations/illustration-foodies.png",
-    "imgAlt": "Illustration Foodies",
-    "technos": ["Vue", "Tailwind CSS"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/foodies",
-    "demo": "https://template-foodies.onrender.com"
-  },
-  {
-    "name": "Nature Portfolio",
-    "description": "projects.naturePortfolio.description",
-    "imgSrc": "/images/illustrations/illustration-nature-portfolio.png",
-    "imgAlt": "Illustration Nature Portfolio",
-    "technos": ["Vue", "Bootstrap"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/nature-portfolio",
-    "demo": "https://nature-portfolio.onrender.com"
-  },
-  {
-    "name": "Fiber",
-    "description": "projects.fiber.description",
-    "imgSrc": "/images/illustrations/illustration-fiber.png",
-    "imgAlt": "Illustration Fiber",
-    "technos": ["Vue", "Bootstrap"],
-    "source": "https://github.com/Ismael-Rakotondrazaka/fiber",
-    "demo": "https://template-fiber.onrender.com"
   }
 ]
