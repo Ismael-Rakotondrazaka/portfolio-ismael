@@ -57,6 +57,7 @@ Required variables (from `.env.example`):
 - `NUXT_SITE_URL`
 - `NUXT_PUBLIC_SITE_URL`
 - `NUXT_BREVO_SMTP_KEY`
+- `NUXT_CSURF_ENCRYPT_SECRET` (32 characters)
 - `NUXT_PUBLIC_CONTACT_EMAIL`
 - `NUXT_PUBLIC_CONTACT_FULL_NAME`
 

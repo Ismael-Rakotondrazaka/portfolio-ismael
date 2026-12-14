@@ -7,8 +7,9 @@ import projects from './app/assets/data/projects.json';
 const isDev = process.env.NODE_ENV === 'development';
 
 // Each path is prerendered in both locales; the default locale (fr) is also served unprefixed.
+// Not /contact: its form needs a CSRF token that matches the visitor's own cookie,
+// and a prerendered page would serve the same build-time token to everyone.
 const prerenderedPages = [
-  '/contact',
   '/career',
   '/projects',
   '/skills',
@@ -27,6 +28,9 @@ export default defineNuxtConfig({
           siteKey: '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI',
         },
       },
+    },
+    security: {
+      rateLimiter: false,
     },
   },
 
@@ -186,7 +190,12 @@ export default defineNuxtConfig({
   },
 
   security: {
-    csrf: true,
+    csrf: {
+      addCsrfTokenToEventCtx: true,
+      // A fixed key keeps open pages' tokens valid across restarts and redeploys;
+      // without it, nuxt-csurf picks a random one each time the server starts.
+      encryptSecret: process.env.NUXT_CSURF_ENCRYPT_SECRET,
+    },
     headers: {
       contentSecurityPolicy: {
         'connect-src': [
