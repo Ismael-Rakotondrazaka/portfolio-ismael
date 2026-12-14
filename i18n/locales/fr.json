@@ -482,9 +482,8 @@
           "loadingText": "Envoi en cours..."
         },
         "optional": "(facultatif)",
-        "privacy": "Votre nom, votre e-mail, votre téléphone et votre message ne servent qu'à vous répondre. Ce formulaire est protégé par reCAPTCHA : les {privacyPolicy} et les {terms} de Google s'appliquent.",
-        "privacyPolicy": "Règles de confidentialité",
-        "terms": "Conditions d'utilisation"
+        "privacy": "Votre message m'est envoyé par e-mail et n'est pas conservé sur ce site. {legal}. Ce site est protégé par reCAPTCHA.",
+        "legalLink": "En savoir plus"
       },
       "success": "Message envoyé avec succès.",
       "error": "Une erreur est survenue lors de l'envoi du message.",
@@ -539,6 +538,54 @@
     "location": "Antananarivo, Madagascar (UTC+3)",
     "pages": "Pages du site",
     "contacts": "Me joindre"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "lead": "Qui édite ce site, ce que deviennent vos données et quels services il utilise.",
+    "updated": "Dernière mise à jour : 14 décembre 2026",
+    "seo": {
+      "description": "Éditeur du site, données personnelles du formulaire de contact, services utilisés et cookies."
+    },
+    "publisher": {
+      "title": "Éditeur",
+      "text": "Ce site est édité par Fitia Ismael RAKOTONDRAZAKA, développeur full-stack freelance, à Antananarivo, Madagascar.",
+      "contact": "Contact : {email} ou la {contactPage}.",
+      "contactPage": "page Contact"
+    },
+    "data": {
+      "title": "Données personnelles",
+      "collected": "Quand vous m'écrivez avec le formulaire de contact, je reçois votre nom, votre e-mail, votre téléphone si vous l'indiquez et votre message. Je les utilise pour répondre à votre demande et en discuter avec vous, rien d'autre.",
+      "sent": "Votre message m'est envoyé par e-mail via Brevo, un service d'envoi d'e-mails, et arrive dans ma boîte Gmail. Il n'est pas enregistré sur ce site.",
+      "kept": "Je le conserve jusqu'à 3 ans après notre dernier échange, puis je le supprime.",
+      "rights": "Vous pouvez à tout moment me demander de consulter, corriger ou supprimer vos données, ou refuser leur utilisation, en m'écrivant à l'adresse ci-dessus. Vous pouvez aussi vous adresser à l'autorité de protection des données de votre pays."
+    },
+    "services": {
+      "title": "Services utilisés",
+      "recaptcha": {
+        "name": "reCAPTCHA (Google)",
+        "text": "chargé uniquement quand vous ouvrez la page Contact, pour bloquer les envois automatiques."
+      },
+      "statistics": {
+        "name": "Statistiques de visite (OpenPanel)",
+        "text": "hébergées par moi, sans cookie. Elles comptent les pages vues, les liens cliqués et le site d'où vous venez, sans vous identifier."
+      },
+      "errors": {
+        "name": "Suivi des erreurs",
+        "text": "hébergé par moi. Les rapports d'erreur ne contiennent ni votre adresse IP ni le contenu des formulaires."
+      },
+      "flags": {
+        "name": "flagcdn.com",
+        "text": "affiche les drapeaux dans le champ téléphone de la page Contact."
+      }
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "Ce site n'utilise aucun cookie publicitaire ni de mesure d'audience. Il utilise seulement :",
+      "security": "un cookie de sécurité qui protège le formulaire de contact ;",
+      "version": "un cookie qui vous garde sur la même version du site pendant une mise à jour (7 jours) ;",
+      "theme": "votre choix de thème clair ou sombre, enregistré dans votre navigateur.",
+      "consent": "Ils sont nécessaires au fonctionnement du site, ils ne demandent donc pas votre accord."
+    }
   },
   "home": {
     "projects": {

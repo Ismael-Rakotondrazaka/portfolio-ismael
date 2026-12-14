@@ -104,3 +104,9 @@
     @apply bg-background text-foreground antialiased;
   }
 }
+
+/* Google allows hiding the reCAPTCHA badge when the form shows its notice (it does);
+   otherwise the badge stays on every page visited after the contact page. */
+.grecaptcha-badge {
+  visibility: hidden;
+}

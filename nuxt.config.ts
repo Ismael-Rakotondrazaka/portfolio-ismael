@@ -11,6 +11,7 @@ const isDev = process.env.NODE_ENV === 'development';
 // and a prerendered page would serve the same build-time token to everyone.
 const prerenderedPages = [
   '/career',
+  '/legal',
   '/projects',
   '/skills',
   ...projects.map(project => `/projects/${project.id}`),

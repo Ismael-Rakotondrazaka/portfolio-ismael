@@ -482,9 +482,8 @@
           "loadingText": "Sending..."
         },
         "optional": "(optional)",
-        "privacy": "Your name, email, phone and message are only used to reply to you. This form is protected by reCAPTCHA, and the Google {privacyPolicy} and {terms} apply.",
-        "privacyPolicy": "Privacy Policy",
-        "terms": "Terms of Service"
+        "privacy": "Your message is sent to me by email and is not stored on this site. {legal}. This site is protected by reCAPTCHA.",
+        "legalLink": "Learn more"
       },
       "success": "Message sent successfully.",
       "error": "An error occurred while sending the message.",
@@ -539,6 +538,54 @@
     "location": "Antananarivo, Madagascar (UTC+3)",
     "pages": "Site pages",
     "contacts": "Reach me"
+  },
+  "legal": {
+    "title": "Legal notice",
+    "lead": "Who publishes this site, what happens to your data and which services it uses.",
+    "updated": "Last updated: 14 December 2026",
+    "seo": {
+      "description": "Site publisher, personal data from the contact form, services used and cookies."
+    },
+    "publisher": {
+      "title": "Publisher",
+      "text": "This site is published by Fitia Ismael RAKOTONDRAZAKA, freelance full-stack developer, based in Antananarivo, Madagascar.",
+      "contact": "Contact: {email} or the {contactPage}.",
+      "contactPage": "Contact page"
+    },
+    "data": {
+      "title": "Personal data",
+      "collected": "When you write to me with the contact form, I receive your name, your email, your phone number if you give it, and your message. I use them to answer your request and discuss it with you, nothing else.",
+      "sent": "Your message is sent to me by email through Brevo, an email service, and arrives in my Gmail inbox. It is not stored on this site.",
+      "kept": "I keep it for up to 3 years after our last exchange, then delete it.",
+      "rights": "You can ask me at any time to see, correct or delete your data, or to stop using it, by writing to the address above. You can also contact the data protection authority in your country."
+    },
+    "services": {
+      "title": "Services used",
+      "recaptcha": {
+        "name": "reCAPTCHA (Google)",
+        "text": "loaded only when you open the Contact page, to block automated messages."
+      },
+      "statistics": {
+        "name": "Visit statistics (OpenPanel)",
+        "text": "hosted by me, with no cookies. They count the pages viewed, the links clicked and the site you came from, without identifying you."
+      },
+      "errors": {
+        "name": "Error tracking",
+        "text": "hosted by me. Error reports contain neither your IP address nor what you typed in forms."
+      },
+      "flags": {
+        "name": "flagcdn.com",
+        "text": "shows the flags in the phone field on the Contact page."
+      }
+    },
+    "cookies": {
+      "title": "Cookies",
+      "intro": "This site uses no advertising or analytics cookies. It only uses:",
+      "security": "a security cookie that protects the contact form;",
+      "version": "a cookie that keeps you on the same version of the site during an update (7 days);",
+      "theme": "your light or dark theme choice, saved in your browser.",
+      "consent": "They are needed for the site to work, so they don't ask for your consent."
+    }
   },
   "home": {
     "projects": {

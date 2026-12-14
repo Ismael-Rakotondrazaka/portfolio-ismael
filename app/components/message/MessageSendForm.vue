@@ -262,23 +262,10 @@ const createMessageHandler = handleSubmit(async values => {
         </Button>
         <p class="text-muted-foreground text-xs">
           <i18n-t keypath="messages.store.form.privacy" scope="global">
-            <template #privacyPolicy>
-              <a
-                href="https://policies.google.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline"
-                >{{ $t('messages.store.form.privacyPolicy') }}</a
-              >
-            </template>
-            <template #terms>
-              <a
-                href="https://policies.google.com/terms"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline"
-                >{{ $t('messages.store.form.terms') }}</a
-              >
+            <template #legal>
+              <NuxtLinkLocale :to="{ name: 'legal' }" class="underline">
+                {{ $t('messages.store.form.legalLink') }}
+              </NuxtLinkLocale>
             </template>
           </i18n-t>
         </p>
