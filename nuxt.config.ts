@@ -6,7 +6,7 @@ import projects from './app/assets/data/projects.json';
 
 const isDev = process.env.NODE_ENV === 'development';
 
-// Each path is prerendered in both locales; the default locale (fr) is also served unprefixed.
+// Each path is prerendered in both locales; the default locale (en) is also served unprefixed.
 // Not /contact: its form needs a CSRF token that matches the visitor's own cookie,
 // and a prerendered page would serve the same build-time token to everyone.
 const prerenderedPages = [
@@ -82,7 +82,7 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    defaultLocale: 'fr',
+    defaultLocale: 'en',
     detectBrowserLanguage: false,
     experimental: {
       localeDetector: './localeDetector.ts',
@@ -265,7 +265,7 @@ export default defineNuxtConfig({
   },
 
   site: {
-    defaultLocale: 'fr',
+    defaultLocale: 'en',
     indexable: true,
     name: 'Ismael RAKOTONDRAZAKA',
   },
