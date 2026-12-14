@@ -19,7 +19,7 @@ const title = () => t('seo.title');
 const description = () => t('nuxtSiteConfig.description');
 const shareImage = () => `/card-${locale.value}.png`;
 // Set here: the SEO module's defaults gave the English pages the French lang and og:locale.
-const iso = () => localeProperties.value.language ?? 'fr-FR';
+const iso = () => localeProperties.value.language ?? 'en-US';
 
 useSeoMeta({
   ogDescription: description,
